@@ -1,0 +1,14 @@
+{
+  "seq": 20,
+  "head": "15028640d0a99ccf85d06c11c2710c7ccbab54407a2e83db8e62ac856c983ca5",
+  "preregistration": "a7a705a3a444ca1f5d13098a9f470bc7e6b8a8f1",
+  "implementation": "1b1474e0a71b5c01483a19438159e8b28e60ff73",
+  "first_issue_utc": "2026-12-06T18:23:00.856583Z",
+  "last_issue_utc": "2026-12-06T18:23:01.069120Z",
+  "first_kickoff_utc": "2026-12-11T17:30:00.000000Z",
+  "protocol_sha256": "afbd9fa8d29a37cce6b96483150c7b3ba78762edb9256b39df415a7f7e19be4b",
+  "sqlite_at_seal_sha256": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+  "witness": "local UTC and private Git only",
+  "forecast_bundles": 18,
+  "model_records": 180
+}
