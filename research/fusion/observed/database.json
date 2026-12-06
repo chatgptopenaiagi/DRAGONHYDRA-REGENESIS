@@ -1,0 +1,602 @@
+{
+  "schema": 1,
+  "observed_utc": "2026-12-06T19:12:15.034889+00:00",
+  "probes": {
+    "postgresql": {
+      "observed_utc": "2026-12-06T19:11:56.210596+00:00",
+      "result": {
+        "status": "verified",
+        "routine_guard": "dedicated_read_role_required",
+        "calibration": {
+          "status": "verified",
+          "n": 8,
+          "brier": 0.2,
+          "ols_slope": 0.8333333333333329
+        },
+        "version": {
+          "status": "verified",
+          "version": "18.6"
+        },
+        "fixture": {
+          "status": "verified",
+          "rows": [
+            [
+              0.1,
+              0.0
+            ],
+            [
+              0.2,
+              0.0
+            ],
+            [
+              0.3,
+              1.0
+            ],
+            [
+              0.4,
+              0.0
+            ],
+            [
+              0.6,
+              1.0
+            ],
+            [
+              0.7,
+              1.0
+            ],
+            [
+              0.8,
+              0.0
+            ],
+            [
+              0.9,
+              1.0
+            ]
+          ]
+        },
+        "descriptive": {
+          "status": "verified",
+          "values": {
+            "n": 5.0,
+            "mean": 3.0,
+            "var_sample": 2.5,
+            "var_pop": 2.0,
+            "sd_sample": 1.5811388300841898,
+            "sd_pop": 1.4142135623730951
+          }
+        }
+      },
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.45003,
+        "sampled_peak_working_set_bytes": 36085760,
+        "sampled_cpu_s": 0.21875,
+        "samples": 8
+      }
+    },
+    "sqlserver": {
+      "observed_utc": "2026-12-06T19:11:56.504027+00:00",
+      "result": {
+        "status": "verified",
+        "routine_guard": "dedicated_read_role_required",
+        "calibration": {
+          "status": "verified",
+          "n": 8,
+          "brier": 0.2,
+          "ols_slope": 0.8333333333333329
+        },
+        "version": {
+          "status": "verified",
+          "version": "16.0.1000.6"
+        },
+        "fixture": {
+          "status": "verified",
+          "rows": [
+            [
+              0.1,
+              0.0
+            ],
+            [
+              0.2,
+              0.0
+            ],
+            [
+              0.3,
+              1.0
+            ],
+            [
+              0.4,
+              0.0
+            ],
+            [
+              0.6,
+              1.0
+            ],
+            [
+              0.7,
+              1.0
+            ],
+            [
+              0.8,
+              0.0
+            ],
+            [
+              0.9,
+              1.0
+            ]
+          ]
+        },
+        "descriptive": {
+          "status": "verified",
+          "values": {
+            "n": 5.0,
+            "mean": 3.0,
+            "var_sample": 2.5,
+            "var_pop": 2.0,
+            "sd_sample": 1.5811388300841898,
+            "sd_pop": 1.4142135623730951
+          }
+        }
+      },
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.2932,
+        "sampled_peak_working_set_bytes": 41000960,
+        "sampled_cpu_s": 0.17188,
+        "samples": 6
+      }
+    },
+    "psql": {
+      "observed_utc": "2026-12-06T19:11:56.768972+00:00",
+      "result": {
+        "status": "verified",
+        "n": 8,
+        "brier": 0.2,
+        "ols_slope": 0.8333333333333329
+      },
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.26468,
+        "sampled_peak_working_set_bytes": 44191744,
+        "sampled_cpu_s": 0.1875,
+        "samples": 5
+      }
+    },
+    "sqlcmd": {
+      "observed_utc": "2026-12-06T19:11:57.029352+00:00",
+      "result": {
+        "status": "verified",
+        "n": 8,
+        "brier": 0.2,
+        "ols_slope": 0.8333333333333329
+      },
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.26012,
+        "sampled_peak_working_set_bytes": 47874048,
+        "sampled_cpu_s": 0.1875,
+        "samples": 5
+      }
+    },
+    "ODBC Driver 17 for SQL Server": {
+      "observed_utc": "2026-12-06T19:11:57.291747+00:00",
+      "result": {
+        "status": "verified",
+        "n": 8,
+        "brier": 0.2,
+        "ols_slope": 0.8333333333333329,
+        "driver_version": "17.10.0006"
+      },
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.26209,
+        "sampled_peak_working_set_bytes": 38961152,
+        "sampled_cpu_s": 0.17188,
+        "samples": 5
+      }
+    },
+    "ODBC Driver 18 for SQL Server": {
+      "observed_utc": "2026-12-06T19:11:57.546954+00:00",
+      "result": {
+        "status": "verified",
+        "n": 8,
+        "brier": 0.2,
+        "ols_slope": 0.8333333333333329,
+        "driver_version": "18.07.0001"
+      },
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.2549,
+        "sampled_peak_working_set_bytes": 39690240,
+        "sampled_cpu_s": 0.17188,
+        "samples": 5
+      }
+    },
+    "SQL Server": {
+      "observed_utc": "2026-12-06T19:12:06.108049+00:00",
+      "result": {
+        "status": "driver_or_login_unavailable",
+        "category": "invalid connection string attribute",
+        "sqlstate": "08001",
+        "stage": "open"
+      },
+      "resources": {
+        "exit": 1,
+        "timed_out": false,
+        "elapsed_s": 8.56089,
+        "sampled_peak_working_set_bytes": 36794368,
+        "sampled_cpu_s": 0.17188,
+        "samples": 182
+      }
+    },
+    "SQL Server Native Client RDA 11.0": {
+      "observed_utc": "2026-12-06T19:12:06.341198+00:00",
+      "result": {
+        "status": "driver_or_login_unavailable",
+        "category": "driver rejected connection",
+        "sqlstate": "08001",
+        "stage": "open"
+      },
+      "resources": {
+        "exit": 1,
+        "timed_out": false,
+        "elapsed_s": 0.2328,
+        "sampled_peak_working_set_bytes": 36970496,
+        "sampled_cpu_s": 0.15625,
+        "samples": 4
+      }
+    },
+    "PostgreSQL ODBC Driver(ANSI)": {
+      "observed_utc": "2026-12-06T19:12:06.621658+00:00",
+      "result": {
+        "status": "verified",
+        "n": 8,
+        "brier": 0.2,
+        "ols_slope": 0.8333333333333329,
+        "driver_version": "13.02.0000",
+        "libpq": 180006
+      },
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.28015,
+        "sampled_peak_working_set_bytes": 37552128,
+        "sampled_cpu_s": 0.17188,
+        "samples": 5
+      }
+    },
+    "PostgreSQL ODBC Driver(UNICODE)": {
+      "observed_utc": "2026-12-06T19:12:06.919884+00:00",
+      "result": {
+        "status": "verified",
+        "n": 8,
+        "brier": 0.2,
+        "ols_slope": 0.8333333333333329,
+        "driver_version": "13.02.0000",
+        "libpq": 180006
+      },
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.29789,
+        "sampled_peak_working_set_bytes": 37666816,
+        "sampled_cpu_s": 0.25,
+        "samples": 5
+      }
+    },
+    "services": {
+      "observed_utc": "2026-12-06T19:12:07.943397+00:00",
+      "result": {
+        "adapter": "services",
+        "services": [
+          {
+            "name": "MSSQLSERVER",
+            "state": "Running",
+            "startup": "Automatic"
+          },
+          {
+            "name": "SQLSERVERAGENT",
+            "state": "Stopped",
+            "startup": "Manual"
+          },
+          {
+            "name": "MSSQLServerOLAPService",
+            "state": "Running",
+            "startup": "Automatic"
+          },
+          {
+            "name": "MsDtsServer160",
+            "state": "Running",
+            "startup": "Automatic"
+          },
+          {
+            "name": "SSISScaleOutMaster160",
+            "state": "Running",
+            "startup": "Automatic"
+          },
+          {
+            "name": "SSISScaleOutWorker160",
+            "state": "Running",
+            "startup": "Automatic"
+          },
+          {
+            "name": "SQLPBENGINE",
+            "state": "Running",
+            "startup": "Automatic"
+          },
+          {
+            "name": "SQLPBDMS",
+            "state": "Running",
+            "startup": "Automatic"
+          },
+          {
+            "name": "MSSQLFDLauncher",
+            "state": "Running",
+            "startup": "Manual"
+          },
+          {
+            "name": "MSSQLLaunchpad",
+            "state": "Running",
+            "startup": "Automatic"
+          },
+          {
+            "name": "SQLBrowser",
+            "state": "Stopped",
+            "startup": "Disabled"
+          },
+          {
+            "name": "SQLWriter",
+            "state": "Running",
+            "startup": "Automatic"
+          },
+          {
+            "name": "postgresql-x64-18",
+            "state": "Running",
+            "startup": "Automatic"
+          }
+        ],
+        "odbc": [
+          {
+            "name": "SQL Server",
+            "driver": "C:\\WINDOWS\\system32\\SQLSRV32.dll",
+            "version": "10.0.29716.1001 (WinBuild.160101.0800)"
+          },
+          {
+            "name": "ODBC Driver 17 for SQL Server",
+            "driver": "C:\\WINDOWS\\system32\\msodbcsql17.dll",
+            "version": "2017.1710.0006.01 ((DS_Main).170626-2112)"
+          },
+          {
+            "name": "ODBC Driver 18 for SQL Server",
+            "driver": "C:\\WINDOWS\\system32\\msodbcsql18.dll",
+            "version": "2018.0187.0001.01"
+          },
+          {
+            "name": "SQL Server Native Client RDA 11.0",
+            "driver": "C:\\Program Files\\Microsoft SQL Server\\160\\Shared\\sqlnclirda11.dll",
+            "version": "2011.0110.5069.066 ((SQL11_OLEDB_AAD).160321-0812 )"
+          },
+          {
+            "name": "PostgreSQL ODBC Driver(ANSI)",
+            "driver": "C:\\Program Files\\PostgreSQL\\psqlODBC\\bin\\psqlodbc30a.dll",
+            "version": "13.02.0000"
+          },
+          {
+            "name": "PostgreSQL ODBC Driver(UNICODE)",
+            "driver": "C:\\Program Files\\PostgreSQL\\psqlODBC\\bin\\psqlodbc35w.dll",
+            "version": "13.02.0000"
+          }
+        ],
+        "odbc32": [
+          "SQL Server",
+          "ODBC Driver 17 for SQL Server",
+          "ODBC Driver 18 for SQL Server"
+        ],
+        "oledb": [
+          {
+            "provider": "MSOLEDBSQL",
+            "registered": true
+          },
+          {
+            "provider": "MSOLEDBSQL19",
+            "registered": true
+          },
+          {
+            "provider": "MSOLAP",
+            "registered": true
+          },
+          {
+            "provider": "SQLOLEDB",
+            "registered": true
+          }
+        ],
+        "processes": [
+          {
+            "name": "msmdsrv",
+            "count": 1,
+            "oldest_start_utc": "2026-12-06T16:46:15.7443709Z"
+          },
+          {
+            "name": "postgres",
+            "count": 17,
+            "oldest_start_utc": "2026-12-06T15:58:43.2265412Z"
+          },
+          {
+            "name": "sqlservr",
+            "count": 1,
+            "oldest_start_utc": "2026-12-06T16:46:08.4341288Z"
+          }
+        ],
+        "status": "verified"
+      },
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 1.02313,
+        "sampled_peak_working_set_bytes": 117424128,
+        "sampled_cpu_s": 1.04688,
+        "samples": 17
+      }
+    },
+    "catalog": {
+      "observed_utc": "2026-12-06T19:12:08.473006+00:00",
+      "result": {
+        "adapter": "catalog",
+        "version": "16.0.1000.6",
+        "edition": "Developer Edition (64-bit)",
+        "transport": "Shared memory",
+        "authentication": "NTLM",
+        "external_scripts_enabled": 0,
+        "polybase_enabled": 0,
+        "polybase_installed": 1,
+        "fulltext_installed": 1,
+        "external_language_rows": 2,
+        "builtin_admin_disabled": 1,
+        "current_is_sysadmin": 1,
+        "status": "verified"
+      },
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.52923,
+        "sampled_peak_working_set_bytes": 110985216,
+        "sampled_cpu_s": 0.76562,
+        "samples": 10
+      }
+    },
+    "adonet": {
+      "observed_utc": "2026-12-06T19:12:08.957047+00:00",
+      "result": {
+        "adapter": "adonet",
+        "n": 8,
+        "brier": 0.2,
+        "ols_slope": 0.8333333333333329,
+        "status": "verified"
+      },
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.48372,
+        "sampled_peak_working_set_bytes": 107675648,
+        "sampled_cpu_s": 0.64062,
+        "samples": 9
+      }
+    },
+    "oledb18": {
+      "observed_utc": "2026-12-06T19:12:09.435821+00:00",
+      "result": {
+        "adapter": "oledb18",
+        "n": 8,
+        "brier": 0.2,
+        "ols_slope": 0.8333333333333329,
+        "status": "verified"
+      },
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.47838,
+        "sampled_peak_working_set_bytes": 112123904,
+        "sampled_cpu_s": 0.64062,
+        "samples": 9
+      }
+    },
+    "oledb19": {
+      "observed_utc": "2026-12-06T19:12:09.946275+00:00",
+      "result": {
+        "adapter": "oledb19",
+        "n": 8,
+        "brier": 0.2,
+        "ols_slope": 0.8333333333333329,
+        "status": "verified"
+      },
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.51005,
+        "sampled_peak_working_set_bytes": 112500736,
+        "sampled_cpu_s": 0.70312,
+        "samples": 10
+      }
+    },
+    "analysis": {
+      "observed_utc": "2026-12-06T19:12:10.436286+00:00",
+      "result": {
+        "adapter": "analysis",
+        "engine_version": "16.0.42.209",
+        "status": "verified"
+      },
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.48967,
+        "sampled_peak_working_set_bytes": 115793920,
+        "sampled_cpu_s": 0.5625,
+        "samples": 9
+      }
+    },
+    "ssis": {
+      "observed_utc": "2026-12-06T19:12:11.127653+00:00",
+      "result": {
+        "adapter": "ssis",
+        "expression": 0.2,
+        "execution": "Success",
+        "status": "verified"
+      },
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.69108,
+        "sampled_peak_working_set_bytes": 137621504,
+        "sampled_cpu_s": 0.84375,
+        "samples": 14
+      }
+    },
+    "mcp": {
+      "observed_utc": "2026-12-06T19:12:15.033120+00:00",
+      "result": {
+        "protocol": "2025-11-25",
+        "tools": [
+          "postgresql_calibration",
+          "sqlserver_calibration"
+        ],
+        "results": {
+          "postgresql_calibration": {
+            "status": "verified",
+            "n": 8,
+            "brier": 0.2,
+            "ols_slope": 0.8333333333333329
+          },
+          "sqlserver_calibration": {
+            "status": "verified",
+            "n": 8,
+            "brier": 0.2,
+            "ols_slope": 0.8333333333333329
+          }
+        },
+        "status": "verified"
+      },
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 3.90526,
+        "sampled_peak_working_set_bytes": 178507776,
+        "sampled_cpu_s": 3.15625,
+        "samples": 76
+      }
+    }
+  },
+  "exchange": {
+    "origin": [
+      "postgresql",
+      "sqlserver"
+    ],
+    "sha256": "4d59a1804c06656f74060736385177beacc77e307f136ae0c8e4b77a3c5fd3df"
+  },
+  "authorization": "Explicit fixed local read-only diagnostics under current Windows identity. Routine operations have an additional administrative-role guard."
+}
