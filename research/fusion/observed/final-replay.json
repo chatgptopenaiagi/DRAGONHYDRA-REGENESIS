@@ -1,0 +1,109 @@
+{
+  "observed_utc": "2026-12-06T19:39:22.779061+00:00",
+  "command": "pwsh -NoProfile -File InstrumentCenter.ps1 replay",
+  "fresh_run": ".tmp\\runs\\b7db8bb8c4864ae7bb05696b8883cbf5",
+  "passed": true,
+  "engine_comparisons": {
+    "sqlite": {
+      "status_equal": true,
+      "values_equal": true,
+      "translation_equal": true
+    },
+    "scipy": {
+      "status_equal": true,
+      "values_equal": true,
+      "translation_equal": true
+    },
+    "sympy": {
+      "status_equal": true,
+      "values_equal": true,
+      "translation_equal": true
+    },
+    "r": {
+      "status_equal": true,
+      "values_equal": true,
+      "translation_equal": true
+    },
+    "octave": {
+      "status_equal": true,
+      "values_equal": true,
+      "translation_equal": true
+    },
+    "gretl": {
+      "status_equal": true,
+      "values_equal": true,
+      "translation_equal": true
+    },
+    "maxima": {
+      "status_equal": true,
+      "values_equal": true,
+      "translation_equal": true
+    },
+    "cpp": {
+      "status_equal": true,
+      "values_equal": true,
+      "translation_equal": true
+    },
+    "cuda": {
+      "status_equal": true,
+      "values_equal": true,
+      "translation_equal": true
+    },
+    "godot": {
+      "status_equal": true,
+      "values_equal": true,
+      "translation_equal": true
+    },
+    "blender": {
+      "status_equal": true,
+      "values_equal": true,
+      "translation_equal": true
+    },
+    "labplot": {
+      "status_equal": true,
+      "values_equal": true,
+      "translation_equal": true
+    },
+    "duckdb": {
+      "status_equal": true,
+      "values_equal": true,
+      "translation_equal": true
+    },
+    "rust": {
+      "status_equal": true,
+      "values_equal": true,
+      "translation_equal": true
+    },
+    "jamovi": {
+      "status_equal": true,
+      "values_equal": true,
+      "translation_equal": true
+    },
+    "scilab": {
+      "status_equal": true,
+      "values_equal": true,
+      "translation_equal": true
+    }
+  },
+  "db_fixed_results": {
+    "postgresql": true,
+    "sqlserver": true,
+    "psql": true,
+    "sqlcmd": true,
+    "mcp": true
+  },
+  "byte_identical_outputs": {
+    "comparison.csv": true,
+    "exchange.csv": true,
+    "risk.csv": true,
+    "posterior.csv": true,
+    "calibration.csv": true,
+    "distribution.csv": true,
+    "ar_fixture.csv": true
+  },
+  "vendor_tool_schemas_equal": true,
+  "scope": "Compare numerical payloads, outcomes and fixed files. Timestamps, performance and live service counters may legitimately vary.",
+  "provider-inventory_reproduced": true,
+  "driver-matrix_reproduced": true,
+  "exit_code": 0
+}

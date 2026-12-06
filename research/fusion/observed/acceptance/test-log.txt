@@ -1,0 +1,318 @@
+
+InstrumentCenter test
+test_credential_window_uses_test_vault_only (test_fusion.LocalBoundary.test_credential_window_uses_test_vault_only) ... ok
+test_dacfx_assumption (test_fusion.LocalBoundary.test_dacfx_assumption) ... ok
+test_database_guards_observed (test_fusion.LocalBoundary.test_database_guards_observed) ... ok
+test_disabled_sql_features (test_fusion.LocalBoundary.test_disabled_sql_features) ... ok
+test_escaped_driver_fields (test_fusion.LocalBoundary.test_escaped_driver_fields) ... ok
+test_fake_vault_roundtrip (test_fusion.LocalBoundary.test_fake_vault_roundtrip) ... ok
+test_fixed_simulation_held_out_tail (test_fusion.LocalBoundary.test_fixed_simulation_held_out_tail) ... ok
+test_mcp_no_arbitrary_query (test_fusion.LocalBoundary.test_mcp_no_arbitrary_query) ... ok
+test_native_microsoft_provider (test_fusion.LocalBoundary.test_native_microsoft_provider) ... ok
+test_original_seal (test_fusion.LocalBoundary.test_original_seal) ... ok
+test_redacted_adapter_exception (test_fusion.LocalBoundary.test_redacted_adapter_exception) ... ok
+test_registry_cards (test_fusion.LocalBoundary.test_registry_cards) ... ok
+test_routine_default (test_fusion.LocalBoundary.test_routine_default) ... ok
+test_scope (test_fusion.LocalBoundary.test_scope) ... ok
+test_scoped_persistence_across_process (test_fusion.LocalBoundary.test_scoped_persistence_across_process) ... ok
+test_vault_targets (test_fusion.LocalBoundary.test_vault_targets) ... ok
+test_vendor_discovery_only (test_fusion.LocalBoundary.test_vendor_discovery_only) ... ok
+test_cannot_substitute_exchange (test_fusion.Mathematics.test_cannot_substitute_exchange) ... ok
+test_definition_hash (test_fusion.Mathematics.test_definition_hash) ... ok
+test_fixture_hash (test_fusion.Mathematics.test_fixture_hash) ... ok
+test_fractional_count (test_fusion.Mathematics.test_fractional_count) ... ok
+test_fractional_label (test_fusion.Mathematics.test_fractional_label) ... ok
+test_future_shift_does_not_change_early_errors (test_fusion.Mathematics.test_future_shift_does_not_change_early_errors) ... ok
+test_independent_repeatable_stream (test_fusion.Mathematics.test_independent_repeatable_stream) ... ok
+test_inf_rejected (test_fusion.Mathematics.test_inf_rejected) ... ok
+test_integer_tolerance (test_fusion.Mathematics.test_integer_tolerance) ... ok
+test_missing_abstains (test_fusion.Mathematics.test_missing_abstains) ... ok
+test_nan_rejected (test_fusion.Mathematics.test_nan_rejected) ... ok
+test_numeric_type (test_fusion.Mathematics.test_numeric_type) ... ok
+test_offline_exchange (test_fusion.Mathematics.test_offline_exchange) ... ok
+test_risk_ties (test_fusion.Mathematics.test_risk_ties) ... ok
+test_strict_exchange (test_fusion.Mathematics.test_strict_exchange) ... ok
+test_symbolic_exact (test_fusion.Mathematics.test_symbolic_exact) ... ok
+test_three_engine_instability (test_fusion.Mathematics.test_three_engine_instability) ... ok
+test_wrong_labels_same_sum (test_fusion.Mathematics.test_wrong_labels_same_sum) ... ok
+test_wrong_variance_convention (test_fusion.Mathematics.test_wrong_variance_convention) ... ok
+Ran 36 tests in 1.810s
+OK
+
+Research test
+test_adapted_labels (__main__.ExperimentTests.test_adapted_labels) ... ok
+test_capture_predates_event (__main__.ExperimentTests.test_capture_predates_event) ... ok
+test_cutoff_order (__main__.ExperimentTests.test_cutoff_order) ... ok
+test_disjoint_phases (__main__.ExperimentTests.test_disjoint_phases) ... ok
+test_duplicate_id (__main__.ExperimentTests.test_duplicate_id) ... ok
+test_future_outcome_withheld_from_scoring (__main__.ExperimentTests.test_future_outcome_withheld_from_scoring) ... ok
+test_holdout_perturbation (__main__.ExperimentTests.test_holdout_perturbation) ... ok
+test_late_calibration_result (__main__.ExperimentTests.test_late_calibration_result) ... ok
+test_late_training_result (__main__.ExperimentTests.test_late_training_result) ... ok
+test_published_after_cutoff (__main__.ExperimentTests.test_published_after_cutoff) ... ok
+test_reference_hash_mismatch (__main__.ExperimentTests.test_reference_hash_mismatch) ... ok
+test_result_predates_event (__main__.ExperimentTests.test_result_predates_event) ... ok
+test_archives (__main__.FrozenRecoveryTests.test_archives) ... ok
+test_cohort_hash_and_counts (__main__.FrozenRecoveryTests.test_cohort_hash_and_counts) ... ok
+test_historical_dates_distinct (__main__.FrozenRecoveryTests.test_historical_dates_distinct) ... ok
+test_local_archive (__main__.FrozenRecoveryTests.test_local_archive) ... ok
+test_negative_oracle_rejected (__main__.FrozenRecoveryTests.test_negative_oracle_rejected) ... ok
+test_receipt_identity (__main__.FrozenRecoveryTests.test_receipt_identity) ... ok
+test_replay_and_expectations (__main__.FrozenRecoveryTests.test_replay_and_expectations) ... ok
+test_survivor_scope_accounting (__main__.FrozenRecoveryTests.test_survivor_scope_accounting) ... ok
+test_visible_fixture_after_kickoff (__main__.FrozenRecoveryTests.test_visible_fixture_after_kickoff) ... ok
+test_all_row_permutations (__main__.LabelTests.test_all_row_permutations) ... ok
+test_all_wrong_permutations_preserve_total (__main__.LabelTests.test_all_wrong_permutations_preserve_total) ... ok
+test_bad_total (__main__.LabelTests.test_bad_total) ... ok
+test_correct_labels (__main__.LabelTests.test_correct_labels) ... ok
+test_duplicate_json_key (__main__.LabelTests.test_duplicate_json_key) ... ok
+test_duplicate_label (__main__.LabelTests.test_duplicate_label) ... ok
+test_exact_transposition (__main__.LabelTests.test_exact_transposition) ... ok
+test_extra_label (__main__.LabelTests.test_extra_label) ... ok
+test_invalid_numerics (__main__.LabelTests.test_invalid_numerics) ... ok
+test_invalid_source_abstains (__main__.LabelTests.test_invalid_source_abstains) ... ok
+test_missing_evidence (__main__.LabelTests.test_missing_evidence) ... ok
+test_missing_label (__main__.LabelTests.test_missing_label) ... ok
+test_nonfootball_labels (__main__.LabelTests.test_nonfootball_labels) ... ok
+test_nonstandard_json_number (__main__.LabelTests.test_nonstandard_json_number) ... ok
+test_rounding_tolerance_boundary (__main__.LabelTests.test_rounding_tolerance_boundary) ... ok
+test_unknown_label (__main__.LabelTests.test_unknown_label) ... ok
+test_bayes (__main__.MathTests.test_bayes) ... ok
+test_brier_log_loss (__main__.MathTests.test_brier_log_loss) ... ok
+test_calibration (__main__.MathTests.test_calibration) ... ok
+test_conditional (__main__.MathTests.test_conditional) ... ok
+test_dc_closed_form_change (__main__.MathTests.test_dc_closed_form_change) ... ok
+test_dc_negative_cell (__main__.MathTests.test_dc_negative_cell) ... ok
+test_elo (__main__.MathTests.test_elo) ... ok
+test_ensemble (__main__.MathTests.test_ensemble) ... ok
+test_entropy (__main__.MathTests.test_entropy) ... ok
+test_impossible_evidence (__main__.MathTests.test_impossible_evidence) ... ok
+test_mc_seed_and_distribution (__main__.MathTests.test_mc_seed_and_distribution) ... ok
+test_odds (__main__.MathTests.test_odds) ... ok
+test_poisson (__main__.MathTests.test_poisson) ... ok
+test_poisson_invalid (__main__.MathTests.test_poisson_invalid) ... ok
+test_probability_scale (__main__.MathTests.test_probability_scale) ... ok
+test_regression (__main__.MathTests.test_regression) ... ok
+test_scheduler_reference (__main__.MathTests.test_scheduler_reference) ... ok
+test_score_grid_tail (__main__.MathTests.test_score_grid_tail) ... ok
+test_unknown_truth (__main__.MathTests.test_unknown_truth) ... ok
+test_wilson (__main__.MathTests.test_wilson) ... ok
+test_zero_probability_loss (__main__.MathTests.test_zero_probability_loss) ... ok
+test_backwards_capture (__main__.TimeTests.test_backwards_capture) ... ok
+test_exact_instant_and_zone (__main__.TimeTests.test_exact_instant_and_zone) ... ok
+test_explicit_reconstruction (__main__.TimeTests.test_explicit_reconstruction) ... ok
+test_future_publication_hidden_after_capture (__main__.TimeTests.test_future_publication_hidden_after_capture) ... ok
+test_late_capture_hidden (__main__.TimeTests.test_late_capture_hidden) ... ok
+test_mixed_identities (__main__.TimeTests.test_mixed_identities) ... ok
+test_naive_timestamp (__main__.TimeTests.test_naive_timestamp) ... ok
+test_prepublication (__main__.TimeTests.test_prepublication) ... ok
+test_reconstructed_order (__main__.TimeTests.test_reconstructed_order) ... ok
+test_revision_before_observation (__main__.TimeTests.test_revision_before_observation) ... ok
+test_source_mutation_isolated (__main__.TimeTests.test_source_mutation_isolated) ... ok
+test_tampered_revision (__main__.TimeTests.test_tampered_revision) ... ok
+test_unknown_clock (__main__.TimeTests.test_unknown_clock) ... ok
+test_wrong_predecessor (__main__.TimeTests.test_wrong_predecessor) ... ok
+Ran 72 tests in 0.059s
+OK
+test_cold_start (__main__.Algebra.test_cold_start) ... ok
+test_equal_teams_draw_mass (__main__.Algebra.test_equal_teams_draw_mass) ... ok
+test_label_direction (__main__.Algebra.test_label_direction) ... ok
+test_rating_conservation (__main__.Algebra.test_rating_conservation) ... ok
+test_rating_ratio (__main__.Algebra.test_rating_ratio) ... ok
+test_shrinkage_oracle (__main__.Algebra.test_shrinkage_oracle) ... ok
+test_threshold_equality (__main__.Algebra.test_threshold_equality) ... ok
+test_uniform_score_oracle (__main__.Algebra.test_uniform_score_oracle) ... ok
+test_duplicate_identity (__main__.Clocks.test_duplicate_identity) ... ok
+test_future_revision_withheld_from_scoring (__main__.Clocks.test_future_revision_withheld_from_scoring) ... ok
+test_input_order_invariant (__main__.Clocks.test_input_order_invariant) ... ok
+test_invalid_revision (__main__.Clocks.test_invalid_revision) ... ok
+test_late_revision_applies_only_after_availability (__main__.Clocks.test_late_revision_applies_only_after_availability) ... ok
+test_later_game_cannot_change_earlier_forecasts (__main__.Clocks.test_later_game_cannot_change_earlier_forecasts) ... ok
+test_missing_result_scheduled_and_unscored (__main__.Clocks.test_missing_result_scheduled_and_unscored) ... ok
+test_same_day_isolation (__main__.Clocks.test_same_day_isolation) ... ok
+test_scoring_cutoff_inclusive (__main__.Clocks.test_scoring_cutoff_inclusive) ... ok
+test_missing_stored_label (__main__.Persistence.test_missing_stored_label) ... ok
+test_original_checksums (__main__.Persistence.test_original_checksums) ... ok
+test_outcome_truth_tamper (__main__.Persistence.test_outcome_truth_tamper) ... ok
+test_sql_loss_and_json_equivalence (__main__.Persistence.test_sql_loss_and_json_equivalence) ... ok
+test_swapped_stored_labels_detected (__main__.Persistence.test_swapped_stored_labels_detected) ... ok
+test_bootstrap_seed (__main__.Statistics.test_bootstrap_seed) ... ok
+test_closed_form_contrasts (__main__.Statistics.test_closed_form_contrasts) ... ok
+test_empty_retained_mask (__main__.Statistics.test_empty_retained_mask) ... ok
+test_identical_forecast_shared_fixture (__main__.Statistics.test_identical_forecast_shared_fixture) ... ok
+test_linear_percentile (__main__.Statistics.test_linear_percentile) ... ok
+Ran 27 tests in 0.069s
+OK
+
+DynamicLab test
+test_exact_availability_withheld (__main__.ClockTests.test_exact_availability_withheld) ... ok
+test_frozen_earlier_artifacts (__main__.ClockTests.test_frozen_earlier_artifacts) ... ok
+test_later_game_cannot_change_forecast (__main__.ClockTests.test_later_game_cannot_change_forecast) ... ok
+test_later_revision (__main__.ClockTests.test_later_revision) ... ok
+test_outcome_key_swap (__main__.ClockTests.test_outcome_key_swap) ... ok
+test_projection_blind_to_score (__main__.ClockTests.test_projection_blind_to_score) ... ok
+test_projection_no_decode_of_heldout_value (__main__.ClockTests.test_projection_no_decode_of_heldout_value) ... ok
+test_revisions_wrong_or_duplicate_date (__main__.ClockTests.test_revisions_wrong_or_duplicate_date) ... ok
+test_same_day_isolation (__main__.ClockTests.test_same_day_isolation) ... ok
+test_tie_breaks_without_labels (__main__.ClockTests.test_tie_breaks_without_labels) ... ok
+test_unknown_truth_stays_missing (__main__.ClockTests.test_unknown_truth_stays_missing) ... ok
+test_cold_start (__main__.MathTests.test_cold_start) ... ok
+test_dc_zero_and_score_symmetry (__main__.MathTests.test_dc_zero_and_score_symmetry) ... ok
+test_draw_has_no_rating_update (__main__.MathTests.test_draw_has_no_rating_update) ... ok
+test_draw_limiting_behavior (__main__.MathTests.test_draw_limiting_behavior) ... ok
+test_equal_grid_budgets (__main__.MathTests.test_equal_grid_budgets) ... ok
+test_equal_strength (__main__.MathTests.test_equal_strength) ... ok
+test_half_life (__main__.MathTests.test_half_life) ... ok
+test_independent_score_grid_oracle (__main__.MathTests.test_independent_score_grid_oracle) ... ok
+test_js_limit_and_identity (__main__.MathTests.test_js_limit_and_identity) ... ok
+test_malformed_probability (__main__.MathTests.test_malformed_probability) ... ok
+test_shared_decisive_share (__main__.MathTests.test_shared_decisive_share) ... ok
+test_swap_symmetry (__main__.MathTests.test_swap_symmetry) ... ok
+test_tail_and_invalid_correction (__main__.MathTests.test_tail_and_invalid_correction) ... ok
+test_zero_rates (__main__.MathTests.test_zero_rates) ... ok
+Ran 25 tests in 0.102s
+OK
+test_adjusted_interval_percentile (__main__.Controls.test_adjusted_interval_percentile) ... ok
+test_cohort_mismatch (__main__.Controls.test_cohort_mismatch) ... ok
+test_empty_strata (__main__.Controls.test_empty_strata) ... ok
+test_explicit_ft_over_other_fields (__main__.Controls.test_explicit_ft_over_other_fields) ... ok
+test_identical_policy_effect (__main__.Controls.test_identical_policy_effect) ... ok
+test_invalid_nonmissing_score_stops (__main__.Controls.test_invalid_nonmissing_score_stops) ... ok
+test_issuance_rejects_labeled_fixture (__main__.Controls.test_issuance_rejects_labeled_fixture) ... ok
+test_js_and_gap_agree_on_issued (__main__.Controls.test_js_and_gap_agree_on_issued) ... ok
+test_matched_no_skill_control (__main__.Controls.test_matched_no_skill_control) ... ok
+test_missing_issue_seal_before_truth (__main__.Controls.test_missing_issue_seal_before_truth) ... ok
+test_operating_decision_independent_of_outcome (__main__.Controls.test_operating_decision_independent_of_outcome) ... ok
+test_reported_score_is_not_explicit_ft (__main__.Controls.test_reported_score_is_not_explicit_ft) ... ok
+test_sealed_forecasts_have_no_truth (__main__.Controls.test_sealed_forecasts_have_no_truth) ... ok
+test_separate_league_state (__main__.Controls.test_separate_league_state) ... ok
+test_test_state_fixed_across_season (__main__.Controls.test_test_state_fixed_across_season) ... ok
+test_undefined_conditional_effect (__main__.Controls.test_undefined_conditional_effect) ... ok
+Ran 16 tests in 0.207s
+OK
+
+Prospective test
+test_future_capture_and_lock (test_pfo.LedgerTests.test_future_capture_and_lock) ... ok
+test_idempotent_forecast_and_replay (test_pfo.LedgerTests.test_idempotent_forecast_and_replay) ... ok
+test_incomplete_live_snapshot_is_atomic (test_pfo.LedgerTests.test_incomplete_live_snapshot_is_atomic) ... ok
+test_issuance_horizon_edges (test_pfo.LedgerTests.test_issuance_horizon_edges) ... ok
+test_local_checkpoint_exposes_truncated_tail (test_pfo.LedgerTests.test_local_checkpoint_exposes_truncated_tail) ... ok
+test_manual_shadow_only (test_pfo.LedgerTests.test_manual_shadow_only) ... ok
+test_observation_arrival_reordering_is_rejected (test_pfo.LedgerTests.test_observation_arrival_reordering_is_rejected) ... ok
+test_outcome_join_uses_exact_fixture_id (test_pfo.LedgerTests.test_outcome_join_uses_exact_fixture_id) ... ok
+test_pending_reconciliation_never_reuses_old_truth (test_pfo.LedgerTests.test_pending_reconciliation_never_reuses_old_truth) ... ok
+test_resurrected_fixture_blocked (test_pfo.LedgerTests.test_resurrected_fixture_blocked) ... ok
+test_retraction (test_pfo.LedgerTests.test_retraction) ... ok
+test_revised_result_linked_and_first_issue_stable (test_pfo.LedgerTests.test_revised_result_linked_and_first_issue_stable) ... ok
+test_rollback_atomic (test_pfo.LedgerTests.test_rollback_atomic) ... ok
+test_source_published_is_unknown_for_manual_import (test_pfo.LedgerTests.test_source_published_is_unknown_for_manual_import) ... ok
+test_sql_update_and_delete_denied (test_pfo.LedgerTests.test_sql_update_and_delete_denied) ... ok
+test_stale_data (test_pfo.LedgerTests.test_stale_data) ... ok
+test_unbacked_anchor_or_corrupted_blob (test_pfo.LedgerTests.test_unbacked_anchor_or_corrupted_blob) ... ok
+test_void_is_permanent (test_pfo.LedgerTests.test_void_is_permanent) ... ok
+test_all_models_and_repeatability (test_pfo.MathTests.test_all_models_and_repeatability) ... ok
+test_bad_labels_or_numerics (test_pfo.MathTests.test_bad_labels_or_numerics) ... ok
+test_cluster_interval_and_calibration (test_pfo.MathTests.test_cluster_interval_and_calibration) ... ok
+test_empty_is_not_zero_loss (test_pfo.MathTests.test_empty_is_not_zero_loss) ... ok
+test_future_result_cannot_change_model_or_seed (test_pfo.MathTests.test_future_result_cannot_change_model_or_seed) ... ok
+test_history_minimum (test_pfo.MathTests.test_history_minimum) ... ok
+test_label_scoring_oracle (test_pfo.MathTests.test_label_scoring_oracle) ... ok
+test_duplicate_and_wrong_cohort (test_pfo.SourceTests.test_duplicate_and_wrong_cohort) ... ok
+test_exact_ninety_minutes_withheld (test_pfo.SourceTests.test_exact_ninety_minutes_withheld) ... ok
+test_final_type_and_numeric (test_pfo.SourceTests.test_final_type_and_numeric) ... ok
+test_manual_not_primary (test_pfo.SourceTests.test_manual_not_primary) ... ok
+test_missing_data_and_future_revision (test_pfo.SourceTests.test_missing_data_and_future_revision) ... ok
+test_never_use_pregame_scores (test_pfo.SourceTests.test_never_use_pregame_scores) ... ok
+test_offsets (test_pfo.SourceTests.test_offsets) ... ok
+test_reordered_result_types (test_pfo.SourceTests.test_reordered_result_types) ... ok
+test_strict_cutoff_includes_commit_clock (test_pfo.SourceTests.test_strict_cutoff_includes_commit_clock) ... ok
+Ran 34 tests in 1.737s
+OK
+
+ProviderCenter test
+PASS twelve distinct ids and names
+PASS exactly one documented exempt metadata endpoint
+PASS fixed official links
+PASS foreign navigation denied
+PASS legacy identity has no navigation or network route
+PASS reject altered endpoint v3.football.api-sports.io/status
+PASS reject altered endpoint v3.football.api-sports.io.evil.invalid/status
+PASS reject altered endpoint v3.football.api-sports.io/status
+PASS reject altered endpoint v3.football.api-sports.io/status/
+PASS reject altered endpoint v3.football.api-sports.io/status
+PASS reject altered endpoint v3.football.api-sports.io/status
+PASS reject altered endpoint v3.football.api-sports.io/fixtures
+PASS method and provider binding
+PASS header-only direct bounded request
+PASS invalid certificate fails closed
+PASS no request for forbidden transport target
+PASS redirect 301
+PASS redirect 302
+PASS redirect 307
+PASS redirect 308
+PASS authentication denied
+PASS ambiguous forbidden reported
+PASS explicit scope denied
+PASS body-level token error
+PASS rate limited
+PASS provider outage
+PASS expected authenticated shape
+PASS inactive subscription reported separately
+PASS empty account cannot verify
+PASS wrong result count cannot verify
+PASS status response never cached
+PASS public listing cannot verify
+PASS unexpected errors cannot verify
+PASS malformed response
+PASS oversized response
+PASS login HTML cannot verify
+PASS initially untested
+PASS no call on cancellation
+PASS disabled provider never reads secret
+PASS missing key never egresses
+PASS invalid input rejected
+PASS save never connects
+PASS confirmed success stored UTC
+PASS credential read buffer cleared
+PASS state blob excludes secret
+PASS redacted transition AuthDenied
+PASS redacted transition InsufficientScope
+PASS redacted transition Timeout
+PASS redacted transition ProviderUnavailable
+PASS redacted transition RedirectBlocked
+PASS redacted transition TlsFailure
+PASS replace invalidates previous verification
+PASS replace is scoped
+PASS remove isolated
+PASS invalid status record cannot verify
+PASS test vault target isolated and per provider
+
+ProviderCenter smoke
+PASS real native form visible
+PASS twelve keyboard-selectable cards
+PASS all card controls bound to catalog
+PASS startup and card navigation read no key and never connect
+PASS explicit reveal affects only new input
+PASS save clears and remasks
+PASS cancelled click remains offline
+PASS dummy confirmed check reaches fake only
+PASS explicit navigation invokes injected link action
+PASS switch discards unsaved entry
+PASS remove invalidates form status
+
+ProviderCenter vault-test
+PASS test-namespace Windows generic write/read
+PASS test-namespace replace isolated
+PASS test-namespace remove
+PASS test-namespace cleanup verified
+
+Prospective verify
+
+InstrumentCenter reference
+
+InstrumentCenter mcp-smoke
+
+43-card native GUI
+Native card selection verified: 43
+
+Godot native interaction

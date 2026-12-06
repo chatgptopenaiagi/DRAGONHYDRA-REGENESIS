@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "chat": "01a24bf8-b9a9-7893-aa7e-3906d1211488",
+  "host": "DESKTOP-5KFJFVE",
+  "workspace": "C:\\xampp\\DRAGONHYDRA-REGENESIS",
+  "observed_utc": "2026-12-06T19:39:23.332116+00:00",
+  "tested_commit": "3db421eef0c4cbfc433e456b5d3748cd4173dab7",
+  "preregistrations": [
+    "88eeb4d03d65db831a92b0624785147d08d6a5f7",
+    "e5f4a6c4a7a645807d7309d1d59cf1da7d398e97",
+    "019f4c08d451914ab0c4e8f2ac7cec6b690cd008"
+  ],
+  "freeze_manifest": "FROZEN-HASHES.json",
+  "freeze_manifest_sha256": "dc8fb19b0f4b1fc3f272b807b8af37049d08ad31bbbd0c8bcd3b0a59e4803b8d",
+  "frozen_artifacts": 92,
+  "entrypoints": {
+    "InstrumentCenter.cmd": "fad169d5566a1b48d78126c01cac7ccfd0e9e7ec1676669f71c661801c55c3d6",
+    "InstrumentCenter.ps1": "a9c9acda5fca9592312419d3b4259c5cf67a1a16df610879f48359b88995e943"
+  },
+  "academic_scope": "Synthetic software and arithmetic verification; no forecast promotion.",
+  "commands_and_exit_codes": "observed/acceptance/acceptance.json",
+  "test_log": "observed/acceptance/test-log.txt",
+  "total_passed": 281,
+  "new_tests": 36,
+  "prior_tests": 245,
+  "failed_tests": 0,
+  "skipped_unit_tests": 0,
+  "final_full_replay": {
+    "command": "pwsh -NoProfile -File InstrumentCenter.ps1 replay",
+    "exit_code": 0,
+    "result": "observed/final-replay.json"
+  },
+  "human_evidence": "human-evidence.json",
+  "observed_database": "observed/database.json",
+  "science_statuses": {
+    "verified": 11,
+    "execution_failed": 1,
+    "skipped": 4
+  },
+  "database_statuses": {
+    "verified": 16,
+    "driver_or_login_unavailable": 2
+  },
+  "success": [
+    "Native PostgreSQL/SCRAM with exact WinCred target PostgreSQL18",
+    "SQL Server integrated shared memory; sa disabled",
+    "Comparative calibrated probabilities and exact symbolic identities",
+    "DacFx synthetic schema contradiction",
+    "MCP allowlisted DB and offline science",
+    "Interactive Godot sliders and 43 native cards"
+  ],
+  "numerical_contradiction": "Translated binary64 raw variance returned 0 instead of 2 in SciPy/NumPy, R and Octave. Centered variance returned 2 in each.",
+  "vendor": {
+    "binary_version": "3.0.46.1+30d364b561a7919da642f844a4881aa8bbb7e4d8",
+    "display_ssms": "22.12.1",
+    "ssms_build": "22.12.12412.261",
+    "mcp_protocol": "2025-11-25",
+    "schemas": 16,
+    "tool_invocations": 0,
+    "registered": false
+  },
+  "partial": [
+    "Microsoft vendor MCP supports standalone discovery; authenticated functional Codex integration unverified",
+    "LabPlot desktop process and data exports, native image export unverified"
+  ],
+  "failed": [
+    "Installed LabPlot headless export exited 1",
+    "Legacy ODBC or OLE DB local shared-memory probes listed in driver-matrix.json and provider-inventory.json"
+  ],
+  "skipped": [
+    "DuckDB",
+    "Rust",
+    "jamovi",
+    "Scilab",
+    "remote or paid Copilot/BYOM",
+    "disabled external scripts and PolyBase"
+  ],
+  "unresolved": [
+    "Historical exact token/ACL behind Windows error 5 unavailable",
+    "Routine least-privilege identities require separate provisioning and review",
+    "DuckDB/Parquet parity and comparative speedups untested"
+  ],
+  "resources": "Per-run elapsed, CPU, samples, observed process-tree working sets in observed/science.json and database.json; host census in observed/host.json",
+  "human_powershell": "7.7.0",
+  "codex_powershell": "7.6.9",
+  "protected_before": {
+    "pre_fusion_commit": "8e6f1d10f3f1d1cac9f5d6c8bbbbda919c58d96b",
+    "matched_git_blobs": 156,
+    "first_seal_sha256": "639490042e21e183b05f667868a119e5c32a80eff766a04df0451d174c6df9fc",
+    "sealed_database_expected": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+    "observed_database_sha256": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+    "forecasts": 180,
+    "fixtures": 18,
+    "prior": {
+      "pre_pfo_commit": "6e1820411db154bbaf85642e40a504ee9aa40e02",
+      "original_tracked_files_matched": 127,
+      "j_private_files": 45,
+      "j_private_bytes": 434107,
+      "g_private_check": "17 isolated copies, 114572 bytes, matched the anchored capture manifest.",
+      "original_observatory": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+      "bundesliga_observatory": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4",
+      "bundesliga_sqlite": "173512feb6bec2f4dfbda011461f8427770109292f5d6a31d45813fe56558a0c",
+      "dynamic_lab_result": "e489b748e8f3f6a75fc7f2d6137aed316375c5a5c3480d9b303b20f099a5ab3f",
+      "provider_center_receipt": "dcf67a4b6e47a980eb2c2c922b71bca2fd9e9543ea0bde803e4b230d25ed0ac9"
+    }
+  },
+  "protected_after": {
+    "pre_fusion_commit": "8e6f1d10f3f1d1cac9f5d6c8bbbbda919c58d96b",
+    "matched_git_blobs": 156,
+    "first_seal_sha256": "639490042e21e183b05f667868a119e5c32a80eff766a04df0451d174c6df9fc",
+    "sealed_database_expected": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+    "observed_database_sha256": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+    "forecasts": 180,
+    "fixtures": 18,
+    "prior": {
+      "pre_pfo_commit": "6e1820411db154bbaf85642e40a504ee9aa40e02",
+      "original_tracked_files_matched": 127,
+      "j_private_files": 45,
+      "j_private_bytes": 434107,
+      "g_private_check": "17 isolated copies, 114572 bytes, matched the anchored capture manifest.",
+      "original_observatory": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+      "bundesliga_observatory": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4",
+      "bundesliga_sqlite": "173512feb6bec2f4dfbda011461f8427770109292f5d6a31d45813fe56558a0c",
+      "dynamic_lab_result": "e489b748e8f3f6a75fc7f2d6137aed316375c5a5c3480d9b303b20f099a5ab3f",
+      "provider_center_receipt": "dcf67a4b6e47a980eb2c2c922b71bca2fd9e9543ea0bde803e4b230d25ed0ac9"
+    }
+  },
+  "offline_verification": {
+    "command": "pwsh -NoProfile -File InstrumentCenter.ps1 verify",
+    "exit_code": 0,
+    "fusion_sha256_matches": 92,
+    "pre_fusion_git_blob_matches": 156,
+    "private_copies_verified": 62,
+    "sealed_model_records": 180,
+    "sealed_fixtures": 18
+  }
+}
