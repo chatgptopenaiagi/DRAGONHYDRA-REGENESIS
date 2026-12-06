@@ -35,13 +35,30 @@ class WebAPI(unittest.TestCase):
     def test_real_verified_audit(self):
         code,b=self.request("audit",self.f["receipt"]);self.assertEqual(code,200,b[:160]);d=json.loads(b)["audit"];self.assertEqual(d["receipt"],self.f["receipt"]);self.assertEqual(sum(x["status"]=="pass" for r in d["models"].values() for x in r.values()),9)
     def test_absent_is_not_healthy(self):
-        h=next(x["receipt"] for x in self.view["rows"] if x["receipt"]!=self.f["receipt"]);code,b=self.request("audit",h);self.assertEqual(code,200,b[:160]);data=json.loads(b);self.assertEqual(data,dbcall("ms","latest_audit",receipt=h))
+        h=next(x["receipt"] for x in self.view["rows"] if x["receipt"]!=self.f["receipt"]);code,b=self.request("audit",h);self.assertEqual(code,200,b[:160]);data=json.loads(b);self.assertEqual({k:data[k] for k in ("audit","id")},dbcall("ms","latest_audit",receipt=h));self.assertAlmostEqual(data["moments"]["static_poisson"]["visible"]+data["moments"]["static_poisson"]["outside"],1)
     def test_csv_api(self):
         code,b=self.request("csv",self.f["receipt"]);self.assertEqual(code,200,b[:160]);self.assertEqual(b.decode(),self.f["comparison_csv"])
     def test_import_preview(self):
         code,b=self.request("import",self.f["receipt"],"POST",self.f["comparison_csv"].encode());self.assertEqual(code,200,b[:160]);self.assertEqual(json.loads(b)["rows"],10)
     def test_modified_csv(self):
         code,_=self.request("import",self.f["receipt"],"POST",(self.f["comparison_csv"]+"x").encode());self.assertEqual(code,422)
+    def test_history_requires_private_window(self):self.assertEqual(self.request("history",auth=False)[0],403)
+    def test_historical_catalogue(self):
+        status,b=self.request("history&key=menu");self.assertEqual(status,200)
+        m=json.loads(b);self.assertEqual(sum(row[4] for row in m["cohorts"]),m["inventory"]["unique_matches"])
+        self.assertGreater(m["inventory"]["source_observations"],1000)
+    def test_invalid_historical_key(self):self.assertEqual(self.request("history&key=../../dataset")[0],400)
+    def test_edition_change_rejected(self):self.assertEqual(self.request("history&key=menu&edition=old")[0],409)
+    def test_historical_price_math(self):
+        code,b=self.request("history&key=menu");self.assertEqual(code,200);cohort=next(r for r in json.loads(b)["cohorts"] if r[:3]==["England","E0","2024/2025"])
+        _,b=self.request("history&key=page-"+cohort[3]+"-0");row=json.loads(b)[0]
+        code,b=self.request("history&key=odds-"+row[7]+"-"+str(row[8]));self.assertEqual(code,200);data=json.loads(b)
+        self.assertEqual(data["record"],row[8])
+        markets=[v for v in data["markets"] if v["normalized"]];self.assertTrue(markets)
+        for v in markets:
+            inv={k:1/float(v["decimal"][k]) for k in "HDA"}
+            self.assertAlmostEqual(v["overround"],sum(inv.values())-1)
+            for k in "HDA":self.assertAlmostEqual(v["normalized"][k],inv[k]/sum(inv.values()))
     def test_unknown_fixture(self):self.assertEqual(self.request("csv","0"*64)[0],404)
     def test_both_normalized_stores(self):
         a,b=[dbcall(e,"inspect")["counts"] for e in ("pg","ms")];self.assertEqual(a,b)

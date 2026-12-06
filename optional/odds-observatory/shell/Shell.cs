@@ -44,6 +44,6 @@ internal sealed partial class Shell : Window {
         core.PermissionRequested+=(_,e)=>e.State=CoreWebView2PermissionState.Deny;
         core.DownloadStarting+=(_,e)=>e.Cancel=true;
         core.WebMessageReceived+=async(_,e)=>{if(!Allowed(e.Source)||closing)return;await Message(e.WebMessageAsJson);};
-        core.Navigate(Address);if(smoke)await Smoke();
+        core.Navigate(Environment.GetCommandLineArgs().Contains("--history")?Address+"?api=history-home":Address);if(smoke)await Smoke();
     }
 }
