@@ -1,0 +1,642 @@
+{
+  "schema": 1,
+  "scope": "Public tracked source only. Bounded tree-name discovery on 27 DRAGONHYDRA, 4 CHILD, 5 OMNI, 4 SCRAPP and 12 Football Live local refs. No private donor material or historical credential contents opened. Historical UI identity of a particular twelve-card installation is unresolved.",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/chatgptopenaiagi/DRAGONHYDRA-FOOTBALL-LIVE/d25605e38e79305c094bcf9371edd49547122d7e/docs/API-PROVIDERS.md",
+      "path": "docs/API-PROVIDERS.md",
+      "commit": "d25605e38e79305c094bcf9371edd49547122d7e",
+      "size": 1084,
+      "sha256": "3008d2459204d2c277ba765740c7240bfd0560dffe281cbbe5bdeba9a5a54a43",
+      "git_blob": "8b8b4de7f7b3608fb13af1a05af7982dc3ca1165",
+      "occurrences": {
+        "the odds api": [
+          3
+        ],
+        "espn": [
+          3
+        ],
+        "football-data": [
+          3
+        ]
+      },
+      "public_labels": {}
+    },
+    {
+      "url": "https://raw.githubusercontent.com/chatgptopenaiagi/DRAGONHYDRA-FOOTBALL-LIVE/d25605e38e79305c094bcf9371edd49547122d7e/PROVIDER-MANIFEST.json",
+      "path": "PROVIDER-MANIFEST.json",
+      "commit": "d25605e38e79305c094bcf9371edd49547122d7e",
+      "size": 4157,
+      "sha256": "d63e309f4192c1608a4df7baf98d2af46993988d1876bab90108c0fae67dbe86",
+      "git_blob": "69d0b8717a8fc17a5e2d23901748f6315de3de65",
+      "occurrences": {
+        "espn": [
+          3,
+          4,
+          5
+        ],
+        "football-data": [
+          19,
+          20
+        ],
+        "openligadb": [
+          33,
+          34
+        ],
+        "thesportsdb": [
+          50,
+          51
+        ],
+        "apifootball": [
+          66,
+          67,
+          68,
+          69
+        ],
+        "apisports": [
+          84,
+          87
+        ],
+        "api-football": [
+          85,
+          86
+        ],
+        "api-sports": [
+          85
+        ],
+        "highlightly": [
+          102,
+          103,
+          104,
+          105
+        ],
+        "football-data.org": [
+          119,
+          120
+        ],
+        "sportmonks": [
+          135,
+          136,
+          137,
+          138
+        ],
+        "the odds api": [
+          162
+        ]
+      },
+      "public_labels": {
+        "id": [
+          "espn",
+          "uk",
+          "openliga",
+          "sportsdb",
+          "apifootball",
+          "apisports",
+          "highlightly",
+          "footballdata",
+          "sportmonks",
+          "allsports",
+          "theodds"
+        ],
+        "name": [
+          "ESPN Scoreboard",
+          "Football-Data.co.uk",
+          "OpenLigaDB",
+          "TheSportsDB",
+          "APIfootball.com",
+          "API-Football (API-Sports)",
+          "Highlightly",
+          "football-data.org",
+          "Sportmonks",
+          "AllSportsAPI",
+          "The Odds API"
+        ]
+      }
+    },
+    {
+      "url": "https://raw.githubusercontent.com/chatgptopenaiagi/DRAGONHYDRA-FOOTBALL-LIVE/d25605e38e79305c094bcf9371edd49547122d7e/src/dragonhydra_football_live/web/workspace.js",
+      "path": "src/dragonhydra_football_live/web/workspace.js",
+      "commit": "d25605e38e79305c094bcf9371edd49547122d7e",
+      "size": 11077,
+      "sha256": "d519436fd1b3dffb678d0d758e1e5cbaa9cd533c103d0b3b6c94579baa80a359",
+      "git_blob": "cb5659330a8995ed8642386233cd308e8985d440",
+      "occurrences": {},
+      "public_labels": {}
+    },
+    {
+      "url": "https://raw.githubusercontent.com/chatgptopenaiagi/DRAGONHYDRA-SCRAPP-INTELLIGENCE/0594876a2ebd6944b7a44ae54f7603d3790e93cd/docs/mission-006/PROVIDER-CONTRACTS.json",
+      "path": "docs/mission-006/PROVIDER-CONTRACTS.json",
+      "commit": "0594876a2ebd6944b7a44ae54f7603d3790e93cd",
+      "size": 4506,
+      "sha256": "ad97384051ad48155cabdd8cc1eeb485ce5d031581a3b9b2b999bf2d3ce8a2ed",
+      "git_blob": "20d0c7fade797b3fa19b6a968618186ce41a8970",
+      "occurrences": {
+        "openai": [
+          5,
+          6,
+          7,
+          8,
+          49
+        ],
+        "anthropic": [
+          16,
+          17,
+          18
+        ],
+        "xai": [
+          27,
+          28
+        ]
+      },
+      "public_labels": {
+        "id": [
+          "openai",
+          "anthropic",
+          "xai",
+          "foundry",
+          "azure-openai",
+          "manus",
+          "local",
+          "copilot-studio"
+        ],
+        "name": [
+          "OpenAI Responses",
+          "Anthropic Claude",
+          "xAI Grok",
+          "Microsoft Foundry Model Inference",
+          "Azure OpenAI deployment",
+          "Manus asynchronous tasks",
+          "Local compatible Qwen / llama.cpp",
+          "Copilot Studio Direct Line channel"
+        ]
+      }
+    },
+    {
+      "url": "https://raw.githubusercontent.com/chatgptopenaiagi/DRAGONHYDRA-SCRAPP-INTELLIGENCE/0594876a2ebd6944b7a44ae54f7603d3790e93cd/docs/mission-006/AI-COCKPIT.md",
+      "path": "docs/mission-006/AI-COCKPIT.md",
+      "commit": "0594876a2ebd6944b7a44ae54f7603d3790e93cd",
+      "size": 6186,
+      "sha256": "6bebfa5e4e93c681b2ff7b0cd6a74ccdd8b0e4e9276d31f9f19b5444ca0d07ed",
+      "git_blob": "7f54d2980c54d7fbef6373e8aad1b616697ac7f3",
+      "occurrences": {
+        "openai": [
+          5,
+          5,
+          5,
+          27
+        ],
+        "anthropic": [
+          5
+        ],
+        "xai": [
+          5,
+          27
+        ],
+        "api-football": [
+          27
+        ]
+      },
+      "public_labels": {}
+    },
+    {
+      "url": "https://raw.githubusercontent.com/chatgptopenaiagi/DRAGONHYDRA-SCRAPP-INTELLIGENCE/0594876a2ebd6944b7a44ae54f7603d3790e93cd/docs/mission-005/FOOTBALL-PROVIDER-RESEARCH.json",
+      "path": "docs/mission-005/FOOTBALL-PROVIDER-RESEARCH.json",
+      "commit": "0594876a2ebd6944b7a44ae54f7603d3790e93cd",
+      "size": 10490,
+      "sha256": "0f848a1e35f3a9366e0564f182a473a48a1a461971f3cfb33b5aafaeac4ac81d",
+      "git_blob": "8f1d1da74e44ea7e7b7fa4dd766660cc8e496db3",
+      "occurrences": {
+        "apifootball": [
+          8,
+          9,
+          10,
+          11,
+          19
+        ],
+        "api-football": [
+          40,
+          41,
+          42,
+          51,
+          52
+        ],
+        "api-sports": [
+          40,
+          43,
+          56
+        ],
+        "apisports": [
+          46
+        ],
+        "thesportsdb": [
+          72,
+          73,
+          74,
+          75,
+          83
+        ],
+        "highlightly": [
+          104,
+          105,
+          106,
+          107,
+          115
+        ],
+        "rapidapi": [
+          110
+        ],
+        "football-data.org": [
+          136,
+          137,
+          138,
+          139,
+          147
+        ],
+        "openligadb": [
+          168,
+          169,
+          170,
+          171,
+          179
+        ]
+      },
+      "public_labels": {
+        "name": [
+          "APIkey",
+          "x-apisports-key",
+          "x-rapidapi-key",
+          "X-Auth-Token"
+        ]
+      }
+    },
+    {
+      "url": "https://raw.githubusercontent.com/chatgptopenaiagi/DRAGONHYDRA-SCRAPP-INTELLIGENCE/0594876a2ebd6944b7a44ae54f7603d3790e93cd/application/intelligence/providers.py",
+      "path": "application/intelligence/providers.py",
+      "commit": "0594876a2ebd6944b7a44ae54f7603d3790e93cd",
+      "size": 4270,
+      "sha256": "c694c153db10a0826df51b1f89d9dfbc71e92183dbe518827735bfd329de68c4",
+      "git_blob": "e27834b695ae9adb116ac1086389ecacf9142155",
+      "occurrences": {},
+      "public_labels": {}
+    },
+    {
+      "url": "https://raw.githubusercontent.com/chatgptopenaiagi/DRAGONHYDRA/0e5df36704eeeaadbbf2380cc5352473fc2ebf0b/android/dragonhydra_mobile/assets/provider-manifest.json",
+      "path": "android/dragonhydra_mobile/assets/provider-manifest.json",
+      "commit": "0e5df36704eeeaadbbf2380cc5352473fc2ebf0b",
+      "size": 20487,
+      "sha256": "6a899846c1dba4ca7c7f7f03c81d79e5db69d11b80675a536a0e461b99db2391",
+      "git_blob": "d2a9169ebd62ce5585c4bb44fbebfc6dffc1ebac",
+      "occurrences": {
+        "the odds api": [
+          14
+        ],
+        "sportmonks": [
+          51,
+          52,
+          53,
+          54,
+          55
+        ],
+        "sportradar": [
+          83,
+          84,
+          85,
+          86,
+          87
+        ],
+        "api-football": [
+          118,
+          119,
+          120,
+          121
+        ],
+        "api-sports": [
+          118
+        ],
+        "apisports": [
+          122
+        ],
+        "football-data.org": [
+          152,
+          153,
+          154,
+          155
+        ],
+        "sportsdataio": [
+          184,
+          185
+        ],
+        "statsbomb": [
+          306,
+          307,
+          308,
+          309
+        ],
+        "openfootball": [
+          347,
+          348,
+          349,
+          350
+        ],
+        "football-data": [
+          387,
+          388,
+          389
+        ]
+      },
+      "public_labels": {
+        "id": [
+          "the_odds_api",
+          "sportmonks",
+          "sportradar",
+          "api_football",
+          "football_data_org",
+          "sportsdataio",
+          "betfair",
+          "pinnacle",
+          "admiral",
+          "statsbomb_open_data",
+          "openfootball",
+          "football_data_uk",
+          "theoddsapi_com",
+          "nflverse",
+          "moneypuck",
+          "cricsheet"
+        ],
+        "provider": [
+          "The Odds API",
+          "Sportmonks",
+          "Sportradar",
+          "API-FOOTBALL / API-SPORTS",
+          "football-data.org",
+          "SportsDataIO",
+          "Betfair Exchange",
+          "Pinnacle",
+          "ADMIRAL Sportwetten",
+          "StatsBomb Open Data",
+          "OpenFootball",
+          "Football-Data.co.uk",
+          "TheOddsAPI (theoddsapi.com)",
+          "nflverse",
+          "MoneyPuck",
+          "Cricsheet"
+        ]
+      }
+    },
+    {
+      "url": "https://raw.githubusercontent.com/chatgptopenaiagi/DRAGONHYDRA/0e5df36704eeeaadbbf2380cc5352473fc2ebf0b/android/dragonhydra_mobile/lib/connections.dart",
+      "path": "android/dragonhydra_mobile/lib/connections.dart",
+      "commit": "0e5df36704eeeaadbbf2380cc5352473fc2ebf0b",
+      "size": 8440,
+      "sha256": "9b2cc21d1937a2a2329637cd92489fcbdeaa73f9024af9398510684587d66c5f",
+      "git_blob": "4d5b5b0ef64daa66caa63dc4ac366adf1fd15718",
+      "occurrences": {
+        "football-data.org": [
+          88
+        ],
+        "api-sports": [
+          89
+        ],
+        "apisports": [
+          92
+        ]
+      },
+      "public_labels": {}
+    },
+    {
+      "url": "https://raw.githubusercontent.com/chatgptopenaiagi/DRAGONHYDRA/0e5df36704eeeaadbbf2380cc5352473fc2ebf0b/docs/genesis3/PROVIDERS.md",
+      "path": "docs/genesis3/PROVIDERS.md",
+      "commit": "0e5df36704eeeaadbbf2380cc5352473fc2ebf0b",
+      "size": 5035,
+      "sha256": "ead572a27806c6868f722c4b19112950c346b20ae4729a56d975ded3476c5bb2",
+      "git_blob": "fb1a3af8394b5cbf94b4b3354f3b2b4e6a7bd5eb",
+      "occurrences": {
+        "provider-manifest": [
+          3
+        ],
+        "the odds api": [
+          9,
+          46
+        ],
+        "sportmonks": [
+          10,
+          10
+        ],
+        "sportradar": [
+          11,
+          11
+        ],
+        "api-football": [
+          12,
+          12
+        ],
+        "apisports": [
+          12
+        ],
+        "football-data.org": [
+          13,
+          13,
+          42
+        ],
+        "football-data": [
+          13,
+          22,
+          22
+        ],
+        "sportsdataio": [
+          14
+        ],
+        "betfair": [
+          15,
+          15
+        ],
+        "pinnacle": [
+          16,
+          16
+        ],
+        "admiral": [
+          17,
+          17
+        ],
+        "theoddsapi.com": [
+          18
+        ],
+        "statsbomb": [
+          22,
+          22,
+          26
+        ],
+        "openfootball": [
+          22,
+          22,
+          25
+        ],
+        "nflverse": [
+          22,
+          22,
+          22
+        ],
+        "moneypuck": [
+          22,
+          22,
+          22
+        ],
+        "cricsheet": [
+          22,
+          22
+        ],
+        "openai": [
+          51
+        ]
+      },
+      "public_labels": {}
+    },
+    {
+      "url": "https://raw.githubusercontent.com/chatgptopenaiagi/DRAGONHYDRA/0e5df36704eeeaadbbf2380cc5352473fc2ebf0b/client/desktop/web/index.html",
+      "path": "client/desktop/web/index.html",
+      "commit": "0e5df36704eeeaadbbf2380cc5352473fc2ebf0b",
+      "size": 2463,
+      "sha256": "38e81a0faaedf41272e285f081189e5d3112ac13c03f554da56473a267a252c6",
+      "git_blob": "8fe3781e040be8db913106a09430d2ccf45135a7",
+      "occurrences": {},
+      "public_labels": {}
+    },
+    {
+      "url": "https://raw.githubusercontent.com/chatgptopenaiagi/DRAGONHYDRA/0e5df36704eeeaadbbf2380cc5352473fc2ebf0b/server/joomla/com_dragonhydra/site/tmpl/dashboard/section-connections.php",
+      "path": "server/joomla/com_dragonhydra/site/tmpl/dashboard/section-connections.php",
+      "commit": "0e5df36704eeeaadbbf2380cc5352473fc2ebf0b",
+      "size": 2481,
+      "sha256": "02dee028c379f581b29e7913b7c47bf4c3e7ec5f0a9ffd2d42a9fcc38c1200b6",
+      "git_blob": "f67b42027e746b0f1f72fbef1c819683c969dcaf",
+      "occurrences": {},
+      "public_labels": {}
+    },
+    {
+      "url": "https://raw.githubusercontent.com/chatgptopenaiagi/DRAGONHYDRA/0e5df36704eeeaadbbf2380cc5352473fc2ebf0b/tests/ui/connections_journey.py",
+      "path": "tests/ui/connections_journey.py",
+      "commit": "0e5df36704eeeaadbbf2380cc5352473fc2ebf0b",
+      "size": 21637,
+      "sha256": "7349bd138038c61a082c546d617c50e5b7c771d2a2334c913592cce9f98c1a7c",
+      "git_blob": "9e215b038634bc68b34373e15d9e789086bbcd6a",
+      "occurrences": {
+        "openfootball": [
+          27,
+          137
+        ],
+        "football-data": [
+          27,
+          153,
+          234,
+          237,
+          238
+        ],
+        "statsbomb": [
+          27,
+          93,
+          146,
+          150,
+          151
+        ],
+        "nflverse": [
+          28,
+          29
+        ],
+        "moneypuck": [
+          28,
+          29
+        ],
+        "cricsheet": [
+          28,
+          29
+        ],
+        "api-football": [
+          283,
+          286,
+          286,
+          287
+        ]
+      },
+      "public_labels": {}
+    },
+    {
+      "url": "https://raw.githubusercontent.com/chatgptopenaiagi/DRAGONHYDRA-FOOTBALL-LIVE/d25605e38e79305c094bcf9371edd49547122d7e/src/dragonhydra_football_live/web/app.js",
+      "path": "src/dragonhydra_football_live/web/app.js",
+      "commit": "d25605e38e79305c094bcf9371edd49547122d7e",
+      "size": 20334,
+      "sha256": "658a2105695cd82e3366331d1b864f1e83c7a9ba849c9c1cc791e1a15aaa8714",
+      "git_blob": "2593fbf1af4e45513bc4ccd7c68faf8bec1378a2",
+      "occurrences": {},
+      "public_labels": {}
+    }
+  ],
+  "selection": [
+    {
+      "card": "API-Football (API-Sports)",
+      "registry": "football",
+      "historical_id": "apisports"
+    },
+    {
+      "card": "APIfootball.com",
+      "registry": "football",
+      "historical_id": "apifootball"
+    },
+    {
+      "card": "TheSportsDB",
+      "registry": "football",
+      "historical_id": "sportsdb"
+    },
+    {
+      "card": "Highlightly",
+      "registry": "football",
+      "historical_id": "highlightly"
+    },
+    {
+      "card": "football-data.org",
+      "registry": "football",
+      "historical_id": "footballdata"
+    },
+    {
+      "card": "Sportmonks",
+      "registry": "football",
+      "historical_id": "sportmonks"
+    },
+    {
+      "card": "AllSportsAPI",
+      "registry": "football",
+      "historical_id": "allsports"
+    },
+    {
+      "card": "The Odds API",
+      "registry": "football",
+      "historical_id": "theodds"
+    },
+    {
+      "card": "Sportradar",
+      "registry": "mobile",
+      "historical_id": "sportradar"
+    },
+    {
+      "card": "SportsDataIO",
+      "registry": "mobile",
+      "historical_id": "sportsdataio"
+    },
+    {
+      "card": "OpenAI",
+      "registry": "scrapp",
+      "historical_id": "openai"
+    },
+    {
+      "card": "Anthropic",
+      "registry": "scrapp",
+      "historical_id": "anthropic"
+    }
+  ],
+  "counts": {
+    "football_registry": 11,
+    "mobile_manifest": 16,
+    "scrapp_contracts": 8,
+    "selected_historical_definitions": 12,
+    "selected_replacements": 0,
+    "exact_historical_12_card_roster_verified": false
+  }
+}

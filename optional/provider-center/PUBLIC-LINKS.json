@@ -1,0 +1,358 @@
+{
+  "observed_utc": "2026-12-06T17:21:28.545144+00:00",
+  "results": [
+    {
+      "url": "https://www.api-football.com/",
+      "status": 403,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://dashboard.api-football.com/",
+      "status": 403,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://www.api-football.com/documentation-v3",
+      "status": 403,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://www.api-football.com/pricing",
+      "status": 403,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://apifootball.com/",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://apifootball.com/login/",
+      "status": 200,
+      "redirects": [],
+      "login_marker": true
+    },
+    {
+      "url": "https://apifootball.com/documentation/",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://www.thesportsdb.com/",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://www.thesportsdb.com/user_login.php",
+      "status": 200,
+      "redirects": [],
+      "login_marker": true
+    },
+    {
+      "url": "https://www.thesportsdb.com/docs_api",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://www.thesportsdb.com/pricing",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://highlightly.net/",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://highlightly.net/dashboard",
+      "status": 302,
+      "redirects": [
+        [
+          307,
+          "highlightly.net",
+          "/login"
+        ],
+        [
+          302,
+          "auth.highlightly.net",
+          "/authorize"
+        ]
+      ],
+      "login_marker": false
+    },
+    {
+      "url": "https://highlightly.net/football-api/documentation/",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://highlightly.net/football-api/documentation/getting-started/pagination-and-limits/",
+      "status": 404,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://highlightly.net/football-api/",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://www.football-data.org/",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://www.football-data.org/client/login",
+      "status": 200,
+      "redirects": [],
+      "login_marker": true
+    },
+    {
+      "url": "https://docs.football-data.org/general/v4/index.html",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://docs.football-data.org/general/v4/policies.html",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://www.football-data.org/pricing",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://www.sportmonks.com/",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://my.sportmonks.com/login",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://docs.sportmonks.com/v3/welcome/authentication",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://docs.sportmonks.com/v3/api/rate-limit",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://www.sportmonks.com/football-api/plans-pricing/",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://allsportsapi.com/",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://allsportsapi.com/login",
+      "status": 200,
+      "redirects": [],
+      "login_marker": true
+    },
+    {
+      "url": "https://allsportsapi.com/soccer-football-api-documentation",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://allsportsapi.com/soccer-football-api#plans",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://the-odds-api.com/",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://dash.the-odds-api.com/",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://the-odds-api.com/liveapi/guides/v4/",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://the-odds-api.com/manage/troubleshoot-unexpected-usage.html",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://the-odds-api.com/#get-access",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://sportradar.com/",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://marketplace.sportradar.com/login",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://developer.sportradar.com/soccer/reference/overview",
+      "status": 404,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://developer.sportradar.com/getting-started/docs/your-account",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://sportsdata.io/",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://entry.sportsdata.io/user/login",
+      "status": 200,
+      "redirects": [],
+      "login_marker": true
+    },
+    {
+      "url": "https://sportsdata.io/developers/api-documentation/soccer",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://sportsdata.io/pricing",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://openai.com/",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://platform.openai.com/api-keys",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://developers.openai.com/api/docs/",
+      "status": 200,
+      "redirects": [
+        [
+          308,
+          "developers.openai.com",
+          "/api/docs"
+        ]
+      ],
+      "login_marker": false
+    },
+    {
+      "url": "https://platform.openai.com/usage",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://openai.com/api/pricing/",
+      "status": 200,
+      "redirects": [
+        [
+          308,
+          "openai.com",
+          "/business/pricing/"
+        ]
+      ],
+      "login_marker": false
+    },
+    {
+      "url": "https://www.anthropic.com/",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://platform.claude.com/settings/keys",
+      "status": 200,
+      "redirects": [
+        [
+          307,
+          "platform.claude.com",
+          "/keys/api-keys"
+        ]
+      ],
+      "login_marker": false
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/api/overview",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    },
+    {
+      "url": "https://platform.claude.com/settings/usage",
+      "status": 200,
+      "redirects": [
+        [
+          307,
+          "platform.claude.com",
+          "/spending/api-usage"
+        ]
+      ],
+      "login_marker": false
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "status": 200,
+      "redirects": [],
+      "login_marker": false
+    }
+  ]
+}

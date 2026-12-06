@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "official_identity": "the-odds-api.com",
+  "excluded_id": "theoddsapi_com",
+  "excluded_host": "theoddsapi.com",
+  "source": {
+    "url": "https://raw.githubusercontent.com/chatgptopenaiagi/DRAGONHYDRA/a63068de10a111a7784bcf677101a66b693d0908/android/dragonhydra_mobile/assets/provider-manifest.json",
+    "path": "android/dragonhydra_mobile/assets/provider-manifest.json",
+    "commit": "a63068de10a111a7784bcf677101a66b693d0908",
+    "size": 20487,
+    "sha256": "6a899846c1dba4ca7c7f7f03c81d79e5db69d11b80675a536a0e461b99db2391",
+    "git_blob": "d2a9169ebd62ce5585c4bb44fbebfc6dffc1ebac",
+    "occurrences": {
+      "the odds api": [
+        14
+      ],
+      "sportmonks": [
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "sportradar": [
+        83,
+        84,
+        85,
+        86,
+        87
+      ],
+      "api-football": [
+        118,
+        119,
+        120,
+        121
+      ],
+      "api-sports": [
+        118
+      ],
+      "apisports": [
+        122
+      ],
+      "football-data.org": [
+        152,
+        153,
+        154,
+        155
+      ],
+      "sportsdataio": [
+        184,
+        185
+      ],
+      "statsbomb": [
+        306,
+        307,
+        308,
+        309
+      ],
+      "openfootball": [
+        347,
+        348,
+        349,
+        350
+      ],
+      "football-data": [
+        387,
+        388,
+        389
+      ]
+    },
+    "public_labels": {
+      "id": [
+        "the_odds_api",
+        "sportmonks",
+        "sportradar",
+        "api_football",
+        "football_data_org",
+        "sportsdataio",
+        "betfair",
+        "pinnacle",
+        "admiral",
+        "statsbomb_open_data",
+        "openfootball",
+        "football_data_uk",
+        "theoddsapi_com",
+        "nflverse",
+        "moneypuck",
+        "cricsheet"
+      ],
+      "provider": [
+        "The Odds API",
+        "Sportmonks",
+        "Sportradar",
+        "API-FOOTBALL / API-SPORTS",
+        "football-data.org",
+        "SportsDataIO",
+        "Betfair Exchange",
+        "Pinnacle",
+        "ADMIRAL Sportwetten",
+        "StatsBomb Open Data",
+        "OpenFootball",
+        "Football-Data.co.uk",
+        "TheOddsAPI (theoddsapi.com)",
+        "nflverse",
+        "MoneyPuck",
+        "Cricsheet"
+      ]
+    }
+  },
+  "decision": {
+    "case": "WIPO D2026-4323",
+    "url": "https://www.wipo.int/amc/en/domains/decisions/pdf/2026/d2026-4323.pdf#page=5",
+    "date": "2026-10-30",
+    "finding": "Panel found impersonation and ordered transfer. Transfer completion and current control were not investigated."
+  },
+  "control": "Historical identity retired from selectable services. No host visit, credential forwarding, reuse, alias or migration. No authenticated operations for either domain. Hyphenated service evidenced separately by Football Live; no replacement assumed."
+}
