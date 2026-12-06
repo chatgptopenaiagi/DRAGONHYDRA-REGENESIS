@@ -1,0 +1,12 @@
+{
+  "id": "DHR-G-001",
+  "at_utc": "2026-12-06T16:38:03Z",
+  "source_root": "G:\\New folder (5)\\DRAGONHYDRA-CORE-NEXT-LAB",
+  "live_source_check": "Original G: volume unavailable in the final verification context. 0 of 17 source paths accessible at this check. Earlier capture and full second live-source recheck both passed before the volume became unavailable.",
+  "private_copy_check": "All 17 local private blobs independently rehashed and matched their anchored source/copy SHA-256 values after G: became unavailable.",
+  "experiment_result": "Original Observatory and Bundesliga canonical hashes both matched the frozen values. 72 original tests, 27 Bundesliga tests and 3 formula-witness tests passed.",
+  "optional_viewer": "Post-commit headless test verified 153 fixtures and 1,377 display cells.",
+  "private_manifest_sha256": "802354d9fc407d997eef9b912a42bb168b647c648b0a0c5149792663284baad3",
+  "offline_copy_verification": "C:\\Python315\\python.exe -I -B recovery/core-next/verify_copies.py",
+  "limitation": "Current source equivalence can be rechecked with verify.py --private when the same original drive path is available. The project did not remount, search for, or write to the donor."
+}
