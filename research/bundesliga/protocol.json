@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "DHR-BL-001",
+  "title": "Does disagreement identify Bundesliga fixtures on which a fixed ensemble is less reliable?",
+  "checkpoint": "f0cc1684d860429c1b6cb142dfd57e7da94ab7a1",
+  "source": "evidence/openfootball-2018-19-de.1.json",
+  "source_sha256": "82cdafdead39129669dbae0368c294ca6372291ed095813157661c263793fac4",
+  "prior_exposure": "The earlier checkpoint counted and inspected this public season, including aggregate outcomes. This new experiment has not computed holdout forecasts, scores or gate coverage at registration.",
+  "domain": "Bundesliga, 2018–19",
+  "labels": [
+    "Home",
+    "Draw",
+    "Away"
+  ],
+  "warmup_start": "2018-08-01",
+  "holdout_start": "2019-01-01",
+  "holdout_end": "2019-05-31",
+  "score_cutoff": "2019-06-02",
+  "clock": "Retrospective calendar-date reconstruction. Treat each initial FT score as available on the following calendar day. Explicit revisions enter on their eligible date only. Predict every fixture on date D from exactly the same history through D-1. Actual upstream per-result publication and revision times are unavailable. The final archive supplies the fixture identities.",
+  "eligibility": "Every dated, uniquely keyed league fixture in the test window receives a forecast. Score only observed final scores as of score_cutoff. Report scheduled, scored, missing, retained and rejected counts. Fail on duplicate match identity or invalid inputs. No parameter tuning, refitting on the test outcome, new seasons or selective deletion.",
+  "models": {
+    "uniform": "(1/3,1/3,1/3)",
+    "frequency": {
+      "alpha": 1
+    },
+    "elo": {
+      "start": 1500,
+      "home_advantage": 60,
+      "scale": 400,
+      "k": 20,
+      "draw_mass": 0.68,
+      "definition": "Davidson three-way rating probability is proportional to (r,nu*sqrt(r),1), r=10^((R_home+adv-R_away)/scale). Update both teams with K times actual score (1,.5,0) minus pHome+.5*pDraw; accumulate day changes from pre-day ratings."
+    },
+    "poisson": {
+      "league_prior_games": 8,
+      "league_home_prior": 1.5,
+      "league_away_prior": 1.2,
+      "team_prior_games": 6,
+      "max_goals": 50,
+      "definition": "Shrink team home scoring and opponent away conceding rates to current league home rate; multiply the shrunk rates and divide by the league rate. Use symmetric away version. Sum independent Poisson cells by labeled outcome."
+    },
+    "mix": "Equal probability weights for Elo and Poisson. No fitted ensemble weights."
+  },
+  "gate": {
+    "distance": "total variation = 0.5 * sum(abs(elo[k]-poisson[k]))",
+    "primary": 0.1,
+    "retain": "distance <= threshold",
+    "exploratory": [
+      0.05,
+      0.15,
+      0.2
+    ]
+  },
+  "metrics": {
+    "primary": [
+      "multiclass Brier, sum across labels",
+      "natural log loss"
+    ],
+    "populations": [
+      "all scored",
+      "retained",
+      "rejected"
+    ],
+    "paired": "Report all models on identical fixture IDs within each mask, deltas ensemble minus each baseline on retained rows. Selection alone cannot improve the ensemble forecast on any shared row. Also estimate retained ensemble risk minus full-cohort ensemble risk; populations overlap and this is a selection contrast, not a paired model advantage.",
+    "calibration": "Five equal-width reliability bins per outcome with forecast mean, frequency, n and ECE. Report per-class ECE and macro average on all and retained rows."
+  },
+  "uncertainty": {
+    "method": "paired circular moving-block bootstrap over chronological Monday weeks, including empty weeks between first and last scored week. Sample two adjacent weeks per block with replacement until W weeks, trim to W. Preserve rows, model pairs and gate mask. Recompute mean metrics and conditional risks from resampled sums.",
+    "replicates": 2000,
+    "seed": 201819,
+    "block_weeks": 2,
+    "interval": "Linear-interpolated 2.5/97.5 percentiles; report defined replicates. Descriptive uncertainty for one season with overlapping team histories."
+  },
+  "decision": {
+    "min_scored": 100,
+    "min_coverage": 0.65,
+    "min_brier_gain": 0.01,
+    "min_log_gain": 0.01,
+    "tests": "On retained rows each mean ensemble-minus-baseline loss must be <= -0.01 vs both uniform and league frequency; all four upper 95% block limits must be strictly below 0. The gate must reduce both mean losses by at least 0.01 compared to the full ensemble cohort and the upper limits of both selection contrasts must be strictly below 0. Require complete forecasts, scorable coverage, and 2000 defined replicates for each comparison.",
+    "promotion": "An independent preregistered shadow cohort with actual as-issued clocks is additionally mandatory. This experiment cannot promote a model."
+  }
+}
