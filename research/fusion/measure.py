@@ -1,7 +1,10 @@
 """Bounded subprocess observation. No connection strings or supplied SQL in receipts."""
 from pathlib import Path
 import math,os,subprocess,threading,time
-import psutil
+try:
+    import psutil
+except ImportError:
+    psutil=None
 
 def measured(args,cwd,timeout=25,extras=None):
     env=dict(os.environ)
@@ -11,6 +14,14 @@ def measured(args,cwd,timeout=25,extras=None):
     t=time.perf_counter();cpu={};peak=0;samples=0;stop=threading.Event()
     p=subprocess.Popen([str(a) for a in args],cwd=cwd,env=env,stdin=subprocess.DEVNULL,
                        stdout=subprocess.PIPE,stderr=subprocess.PIPE,creationflags=subprocess.CREATE_NO_WINDOW)
+    if psutil is None:
+        timed_out=False
+        try:out,err=p.communicate(timeout=timeout)
+        except subprocess.TimeoutExpired:
+            timed_out=True
+            subprocess.run(["taskkill","/PID",str(p.pid),"/T","/F"],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=5)
+            out,err=p.communicate(timeout=5)
+        return dict(exit=p.returncode,timed_out=timed_out,elapsed_s=round(time.perf_counter()-t,5),sampled_peak_working_set_bytes=None,sampled_cpu_s=None,samples=0),out.decode("utf8","replace"),err.decode("utf8","replace")
     proc=psutil.Process(p.pid)
     def sample():
         nonlocal peak,samples

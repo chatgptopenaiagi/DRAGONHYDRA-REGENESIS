@@ -1,0 +1,127 @@
+{
+  "observed_utc": "2026-12-06T19:26:14.0910114Z",
+  "display_version": "22.12.1",
+  "installation_build": "22.12.12412.261",
+  "files": {
+    "ssms": {
+      "path": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\SSMS.exe",
+      "exists": true,
+      "version": "22.12.12412.261"
+    },
+    "sqltools": {
+      "path": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\Extensions\\Microsoft\\SSMS.CopilotUiTools\\McpServer\\SQLtoolsMCPserver.exe",
+      "exists": true,
+      "version": "3.0.46.1+30d364b561a7919da642f844a4881aa8bbb7e4d8"
+    },
+    "copilot": {
+      "path": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\CopilotCli\\copilot.exe",
+      "exists": true,
+      "version": "1.0.104-3"
+    },
+    "smo": {
+      "path": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\Microsoft.SqlServer.Smo.dll",
+      "exists": true,
+      "version": "18.100.11.46+ac4c8154b20acba54e97458ff544d422ba137a18"
+    },
+    "msclient": {
+      "path": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\Microsoft.Data.SqlClient.dll",
+      "exists": true,
+      "version": "6.1.7+efca28cabb8d13fe0b0afd277bf6ff66eb8231e5"
+    },
+    "devops": {
+      "path": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\CommonExtensions\\Microsoft\\TeamFoundation\\Team Explorer\\Microsoft.TeamFoundation.Git.HostingProvider.AzureDevOps.dll",
+      "exists": true,
+      "version": "18.12.12330.7"
+    },
+    "schema": {
+      "path": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\Extensions\\Microsoft\\SSMS.SchemaCompare\\Microsoft.SqlServer.Management.SchemaCompare.dll",
+      "exists": true,
+      "version": "22.12.331+46c476b731.RN"
+    },
+    "dacfx": {
+      "path": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\Extensions\\Application\\Microsoft.SqlServer.Dac.dll",
+      "exists": true,
+      "version": "170.6.45.2+9489a1df3c1523de1f37eb7d146ffedf8a534ea8"
+    },
+    "xe": {
+      "path": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\Microsoft.SqlServer.Management.XEvent.dll",
+      "exists": true,
+      "version": "18.100.11.46+ac4c8154b20acba54e97458ff544d422ba137a18"
+    },
+    "dta": {
+      "path": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\DTA.EXE",
+      "exists": true,
+      "version": "22.12.331+46c476b731.RN"
+    },
+    "eula": {
+      "path": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Licenses\\CoPilot for SQL SERVER MANAGEMENT STUDIO - EULA.rtf",
+      "exists": true,
+      "version": null
+    }
+  },
+  "metadata": {
+    "query_store_master": 0,
+    "visible_user_databases": 3,
+    "visible_user_query_stores_on": 3,
+    "active_xe_sessions": 5,
+    "registered_xe_events": 2474,
+    "visible_requests": 60,
+    "semantic_database": 0,
+    "dqs_main_registered": 0
+  },
+  "transport": "stdio",
+  "packaged_connection_provider": "EnvVar",
+  "ssms_manifest_provider": "SSMS",
+  "ssms_skill_provider": "Internal",
+  "manifest_arg_count": 0,
+  "executable_sha256": "50d9f9d75e8486e0c519bc62ac29ba259b323c9311484436cd5e6879b9c3b665",
+  "metadata_resources": {
+    "exit": 0,
+    "timed_out": false,
+    "elapsed_s": 0.91739,
+    "sampled_peak_working_set_bytes": 108220416,
+    "sampled_cpu_s": 1.0625,
+    "samples": 15
+  },
+  "client_compile": {
+    "exit": 0,
+    "timed_out": false,
+    "elapsed_s": 0.18539,
+    "sampled_peak_working_set_bytes": 36028416,
+    "sampled_cpu_s": 0.14062,
+    "samples": 3
+  },
+  "functional": {
+    "resources": {
+      "exit": 0,
+      "timed_out": false,
+      "elapsed_s": 8.54275,
+      "sampled_peak_working_set_bytes": 53096448,
+      "sampled_cpu_s": 0.46875,
+      "samples": 8
+    },
+    "msclient": true,
+    "smo": true,
+    "diagnostic": []
+  },
+  "dacfx_compile": {
+    "exit": 0,
+    "timed_out": false,
+    "elapsed_s": 0.28746,
+    "sampled_peak_working_set_bytes": 41668608,
+    "sampled_cpu_s": 0.25,
+    "samples": 5
+  },
+  "dacfx": {
+    "resources": {
+      "exit": 0,
+      "timed_out": false,
+      "elapsed_s": 2.18862,
+      "sampled_peak_working_set_bytes": 127639552,
+      "sampled_cpu_s": 1.54688,
+      "samples": 26
+    },
+    "verified": true,
+    "diagnostic": []
+  }
+}

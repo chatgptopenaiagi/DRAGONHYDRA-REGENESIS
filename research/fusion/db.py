@@ -101,6 +101,9 @@ def odbc_escape(s):
 def sql_connect(op,login=None,routine=False):
     if op not in QUERIES:raise ValueError("unknown operation")
     import pyodbc
+    if login is not None:
+        from db_clients import trace_active
+        if trace_active():return {"status":"odbc_tracing_enabled"}
     pyodbc.pooling=False
     base="DRIVER={ODBC Driver 18 for SQL Server};SERVER=lpc:.;DATABASE=master;APP=DHR_Scientific_ReadOnly;Encrypt=yes;TrustServerCertificate=yes;"
     auth="Trusted_Connection=yes;" if login is None else "UID="+odbc_escape(login[0])+";PWD="+odbc_escape(login[1].decode("utf-16-le"))+";"

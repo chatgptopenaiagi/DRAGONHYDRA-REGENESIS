@@ -1,0 +1,26 @@
+{
+  "status": "verified",
+  "observed_utc": "2026-12-06T19:29:58.248591+00:00",
+  "resources": {
+    "exit": 0,
+    "timed_out": false,
+    "elapsed_s": 1.34239,
+    "sampled_peak_working_set_bytes": 31338496,
+    "sampled_cpu_s": 1.20312,
+    "samples": 21
+  },
+  "fixture_sha256": "9b899a56574d302318a63fd5bacc0fa170a5c235df8bd2b061036466d7340098",
+  "fit_window": [
+    1,
+    160
+  ],
+  "reserved_window": [
+    161,
+    180
+  ],
+  "evaluation": "Exploratory runtime and finite log-likelihood only. No predictive comparison.",
+  "arima_n": 160,
+  "arima_loglik": -198.3991862360191,
+  "garch_n": 160,
+  "garch_loglik": -205.560605222314
+}

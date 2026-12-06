@@ -1,0 +1,319 @@
+{
+  "observed_utc": "2026-12-06T19:30:46.0388690Z",
+  "powershell": "7.6.9",
+  "files": [
+    {
+      "name": "pgAdmin",
+      "path": "C:\\Program Files\\PostgreSQL\\18\\pgAdmin 4\\runtime\\pgAdmin4.exe",
+      "exists": true,
+      "version": "9.17\""
+    },
+    {
+      "name": "SSMS",
+      "path": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\SSMS.exe",
+      "exists": true,
+      "version": "22.12.12412.261"
+    },
+    {
+      "name": "DQS installer",
+      "path": "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\Binn\\DQSInstaller.exe",
+      "exists": true,
+      "version": "16.0.1000.6"
+    },
+    {
+      "name": "libpq",
+      "path": "C:\\Program Files\\PostgreSQL\\18\\bin\\libpq.dll",
+      "exists": true,
+      "version": "18.6"
+    },
+    {
+      "name": "libpq C++ header",
+      "path": "C:\\Program Files\\PostgreSQL\\18\\include\\libpq-fe.h",
+      "exists": true,
+      "version": null
+    },
+    {
+      "name": "libpq import library",
+      "path": "C:\\Program Files\\PostgreSQL\\18\\lib\\libpq.lib",
+      "exists": true,
+      "version": null
+    },
+    {
+      "name": "bcp",
+      "path": "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\bcp.exe",
+      "exists": true,
+      "version": "16.0.1000.6"
+    },
+    {
+      "name": "SQLCMD",
+      "path": "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\SQLCMD.EXE",
+      "exists": true,
+      "version": "16.0.1000.6"
+    }
+  ],
+  "oledb64": [
+    "ADsDSOObject",
+    "MSDAOSP",
+    "MSDASQL",
+    "MSDASQL Enumerator",
+    "MSDataShape",
+    "MSOLAP",
+    "MSOLEDBSQL",
+    "MSOLEDBSQL Enumerator",
+    "MSOLEDBSQL19",
+    "MSOLEDBSQL19 Enumerator",
+    "SQLNCLIRDA11",
+    "SQLNCLIRDA11 Enumerator",
+    "SQLOLEDB",
+    "SQLOLEDB Enumerator",
+    "SSISOLEDB",
+    "Windows Search Data Source"
+  ],
+  "odbc": [
+    {
+      "Name": "Driver da Microsoft para arquivos texto (*.txt; *.csv)",
+      "Platform": "32-bit"
+    },
+    {
+      "Name": "Driver do Microsoft Access (*.mdb)",
+      "Platform": "32-bit"
+    },
+    {
+      "Name": "Driver do Microsoft dBase (*.dbf)",
+      "Platform": "32-bit"
+    },
+    {
+      "Name": "Driver do Microsoft Excel(*.xls)",
+      "Platform": "32-bit"
+    },
+    {
+      "Name": "Driver do Microsoft Paradox (*.db )",
+      "Platform": "32-bit"
+    },
+    {
+      "Name": "Microsoft Access Driver (*.mdb)",
+      "Platform": "32-bit"
+    },
+    {
+      "Name": "Microsoft Access-Treiber (*.mdb)",
+      "Platform": "32-bit"
+    },
+    {
+      "Name": "Microsoft dBase Driver (*.dbf)",
+      "Platform": "32-bit"
+    },
+    {
+      "Name": "Microsoft dBase-Treiber (*.dbf)",
+      "Platform": "32-bit"
+    },
+    {
+      "Name": "Microsoft Excel Driver (*.xls)",
+      "Platform": "32-bit"
+    },
+    {
+      "Name": "Microsoft Excel-Treiber (*.xls)",
+      "Platform": "32-bit"
+    },
+    {
+      "Name": "Microsoft ODBC for Oracle",
+      "Platform": "32-bit"
+    },
+    {
+      "Name": "Microsoft Paradox Driver (*.db )",
+      "Platform": "32-bit"
+    },
+    {
+      "Name": "Microsoft Paradox-Treiber (*.db )",
+      "Platform": "32-bit"
+    },
+    {
+      "Name": "Microsoft Text Driver (*.txt; *.csv)",
+      "Platform": "32-bit"
+    },
+    {
+      "Name": "Microsoft Text-Treiber (*.txt; *.csv)",
+      "Platform": "32-bit"
+    },
+    {
+      "Name": "SQL Server",
+      "Platform": "32-bit"
+    },
+    {
+      "Name": "ODBC Driver 17 for SQL Server",
+      "Platform": "32-bit"
+    },
+    {
+      "Name": "ODBC Driver 18 for SQL Server",
+      "Platform": "32-bit"
+    },
+    {
+      "Name": "SQL Server",
+      "Platform": "64-bit"
+    },
+    {
+      "Name": "ODBC Driver 17 for SQL Server",
+      "Platform": "64-bit"
+    },
+    {
+      "Name": "ODBC Driver 18 for SQL Server",
+      "Platform": "64-bit"
+    },
+    {
+      "Name": "SQL Server Native Client RDA 11.0",
+      "Platform": "64-bit"
+    },
+    {
+      "Name": "PostgreSQL ODBC Driver(ANSI)",
+      "Platform": "64-bit"
+    },
+    {
+      "Name": "PostgreSQL ODBC Driver(UNICODE)",
+      "Platform": "64-bit"
+    }
+  ],
+  "provider_factories": [],
+  "ssas_deployment_mode": "0",
+  "octave_installed_package_directories": [
+    "audio-2.0.11",
+    "biosig-3.9.5",
+    "cfitsio-0.0.8",
+    "coder-1.11.1",
+    "communications-1.2.7",
+    "control-4.2.1",
+    "data-smoothing-1.3.0",
+    "database-2.4.4",
+    "dataframe-1.2.0",
+    "datatypes-1.2.3",
+    "dicom-0.7.2",
+    "financial-0.5.4",
+    "fl-core-1.0.2",
+    "fuzzy-logic-toolkit-0.6.2",
+    "ga-0.10.4",
+    "general-2.1.4",
+    "generate_html-0.3.3",
+    "geometry-4.1.0",
+    "gsl-2.1.1",
+    "image-2.20.0",
+    "image-acquisition-0.3.3",
+    "instrument-control-0.10.1",
+    "interval-3.2.2",
+    "io-2.7.1",
+    "linear-algebra-2.2.4",
+    "lssa-0.1.4",
+    "ltfat-2.6.0",
+    "mapping-1.4.3",
+    "matgeom-1.2.4",
+    "miscellaneous-1.3.3",
+    "mqtt-0.0.7",
+    "nan-3.7.2",
+    "netcdf-1.0.20",
+    "nurbs-1.4.4",
+    "ocs-0.1.5",
+    "octproj-3.1.0",
+    "optim-1.6.3",
+    "optiminterp-0.3.7",
+    "parallel-4.0.2",
+    "quaternion-2.4.2",
+    "queueing-1.2.8",
+    "signal-1.4.7",
+    "sockets-1.5.0",
+    "sparsersb-1.0.9",
+    "splines-1.3.5",
+    "statistics-1.8.3",
+    "stk-2.8.1",
+    "strings-1.3.1",
+    "struct-1.0.18",
+    "symbolic-3.2.2",
+    "tablicious-0.4.7",
+    "tsa-4.6.3",
+    "video-2.1.3",
+    "windows-1.7.0",
+    "zeromq-1.5.7"
+  ],
+  "process_sample_seconds": 0.5251837,
+  "visible_process_groups": [
+    {
+      "name": "msmdsrv",
+      "visible": 1,
+      "working_set_sum": 104628224,
+      "private_sum": 143142912,
+      "matched": 1,
+      "cpu_delta_s": 0.0
+    },
+    {
+      "name": "postgres",
+      "visible": 17,
+      "working_set_sum": 313171968,
+      "private_sum": 57225216,
+      "matched": 17,
+      "cpu_delta_s": 0.0
+    },
+    {
+      "name": "python",
+      "visible": 7,
+      "working_set_sum": 476880896,
+      "private_sum": 747261952,
+      "matched": 7,
+      "cpu_delta_s": 0.265625
+    },
+    {
+      "name": "sqlservr",
+      "visible": 1,
+      "working_set_sum": 838279168,
+      "private_sum": 1081458688,
+      "matched": 1,
+      "cpu_delta_s": 0.0
+    }
+  ],
+  "resources": {
+    "exit": 0,
+    "timed_out": false,
+    "elapsed_s": 1.81586,
+    "sampled_peak_working_set_bytes": 135270400,
+    "sampled_cpu_s": 1.71875,
+    "samples": 35
+  },
+  "python": "3.14.6",
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "sympy": "1.14.0",
+    "pyarrow": "23.0.1",
+    "duckdb": null,
+    "pyodbc": "5.3.0",
+    "psycopg": null,
+    "psycopg2": null,
+    "asyncpg": null,
+    "mcp": "2.3.0",
+    "pandas": "3.0.3",
+    "matplotlib": "3.11.0",
+    "psutil": "7.2.2"
+  },
+  "desktop_powershell": {
+    "path": "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps\\pwsh.exe",
+    "version": "7.7.0",
+    "result": {
+      "adapter": "adonet",
+      "n": 8,
+      "brier": 0.2,
+      "ols_slope": 0.8333333333333329,
+      "status": "verified"
+    },
+    "version_resources": {
+      "exit": 0,
+      "timed_out": false,
+      "elapsed_s": 0.37804,
+      "sampled_peak_working_set_bytes": 81604608,
+      "sampled_cpu_s": 0.3125,
+      "samples": 6
+    },
+    "query_resources": {
+      "exit": 0,
+      "timed_out": false,
+      "elapsed_s": 0.49781,
+      "sampled_peak_working_set_bytes": 106147840,
+      "sampled_cpu_s": 0.53125,
+      "samples": 8
+    }
+  }
+}

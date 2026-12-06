@@ -1,0 +1,179 @@
+{
+  "observed_utc": "2026-12-06T19:16:40.952262+00:00",
+  "keys": {
+    "old": "SQL Server ODBC",
+    "m17": "Microsoft ODBC 17",
+    "m18": "Microsoft ODBC 18",
+    "sqloledb": "SQLOLEDB",
+    "ole18": "MSOLEDBSQL",
+    "ole19": "MSOLEDBSQL19",
+    "rda": "SQL Server Native Client RDA 11.0"
+  },
+  "probes": {
+    "x86/old": {
+      "status": "failed",
+      "resources": {
+        "exit": 3,
+        "timed_out": false,
+        "elapsed_s": 12.54727,
+        "sampled_peak_working_set_bytes": 32788480,
+        "sampled_cpu_s": 0.17188,
+        "samples": 92
+      }
+    },
+    "x86/m17": {
+      "status": "verified",
+      "var_sample": 2.5,
+      "transport": "Shared memory",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.24362,
+        "sampled_peak_working_set_bytes": 35823616,
+        "sampled_cpu_s": 0.10938,
+        "samples": 5
+      }
+    },
+    "x86/m18": {
+      "status": "verified",
+      "var_sample": 2.5,
+      "transport": "Shared memory",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.24437,
+        "sampled_peak_working_set_bytes": 32796672,
+        "sampled_cpu_s": 0.20312,
+        "samples": 4
+      }
+    },
+    "x86/sqloledb": {
+      "status": "failed",
+      "exception": "OleDbException",
+      "hresult": -2147467259,
+      "resources": {
+        "exit": 1,
+        "timed_out": false,
+        "elapsed_s": 4.42883,
+        "sampled_peak_working_set_bytes": 31088640,
+        "sampled_cpu_s": 0.10938,
+        "samples": 85
+      }
+    },
+    "x86/ole18": {
+      "status": "verified",
+      "var_sample": 2.5,
+      "transport": "Shared memory",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.24631,
+        "sampled_peak_working_set_bytes": 32440320,
+        "sampled_cpu_s": 0.10938,
+        "samples": 4
+      }
+    },
+    "x86/ole19": {
+      "status": "verified",
+      "var_sample": 2.5,
+      "transport": "Shared memory",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.23434,
+        "sampled_peak_working_set_bytes": 33423360,
+        "sampled_cpu_s": 0.14062,
+        "samples": 4
+      }
+    },
+    "x64/old": {
+      "status": "failed",
+      "resources": {
+        "exit": 3,
+        "timed_out": false,
+        "elapsed_s": 4.94564,
+        "sampled_peak_working_set_bytes": 34754560,
+        "sampled_cpu_s": 0.10938,
+        "samples": 78
+      }
+    },
+    "x64/m17": {
+      "status": "verified",
+      "var_sample": 2.5,
+      "transport": "Shared memory",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.1516,
+        "sampled_peak_working_set_bytes": 35348480,
+        "sampled_cpu_s": 0.09375,
+        "samples": 2
+      }
+    },
+    "x64/m18": {
+      "status": "verified",
+      "var_sample": 2.5,
+      "transport": "Shared memory",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.13253,
+        "sampled_peak_working_set_bytes": 40542208,
+        "sampled_cpu_s": 0.17188,
+        "samples": 3
+      }
+    },
+    "x64/sqloledb": {
+      "status": "failed",
+      "exception": "OleDbException",
+      "hresult": -2147467259,
+      "resources": {
+        "exit": 1,
+        "timed_out": false,
+        "elapsed_s": 4.30356,
+        "sampled_peak_working_set_bytes": 33722368,
+        "sampled_cpu_s": 0.125,
+        "samples": 79
+      }
+    },
+    "x64/ole18": {
+      "status": "verified",
+      "var_sample": 2.5,
+      "transport": "Shared memory",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.13197,
+        "sampled_peak_working_set_bytes": 35897344,
+        "sampled_cpu_s": 0.07812,
+        "samples": 2
+      }
+    },
+    "x64/ole19": {
+      "status": "verified",
+      "var_sample": 2.5,
+      "transport": "Shared memory",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.12839,
+        "sampled_peak_working_set_bytes": 44691456,
+        "sampled_cpu_s": 0.125,
+        "samples": 3
+      }
+    },
+    "x64/rda": {
+      "status": "failed",
+      "exception": "OdbcException",
+      "hresult": -2146232009,
+      "resources": {
+        "exit": 1,
+        "timed_out": false,
+        "elapsed_s": 0.09463,
+        "sampled_peak_working_set_bytes": 29880320,
+        "sampled_cpu_s": 0.04688,
+        "samples": 2
+      }
+    }
+  }
+}

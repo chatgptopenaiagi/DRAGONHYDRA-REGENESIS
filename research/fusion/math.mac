@@ -1,0 +1,13 @@
+display2d:false$
+p:[1,2,3,4,6,7,8,9]/10$
+y:[0,0,1,0,1,1,0,1]$
+n:length(y)$
+meanp:apply("+",p)/n$ meany:apply("+",y)/n$
+b:apply("+",makelist((p[i]-y[i])^2,i,1,n))/n$
+s:apply("+",makelist((p[i]-meanp)*(y[i]-meany),i,1,n))/apply("+",makelist((p[i]-meanp)^2,i,1,n))$
+w:ratsimp(diff(q*(1-x)^2+(1-q)*x^2,x)-2*(x-q))$
+printf(true,"FUSION ~a ~a ~a~%",b,s,w)$
+cur:ratsimp(diff(q*(1-x)^2+(1-q)*x^2,x,2))$
+area:integrate(integrate((x-q)^2,x,0,1),q,0,1)$
+printf(true,"SYMBOLIC ~a ~a ~a~%",w,cur,area)$
+quit()$

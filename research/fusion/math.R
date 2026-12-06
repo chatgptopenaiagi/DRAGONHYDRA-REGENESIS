@@ -1,0 +1,6 @@
+d <- read.csv("fixture.csv")
+b <- mean((d$p-d$y)^2)
+fit <- lm(y ~ p, data=d)
+cat(sprintf("FUSION %.16g %.16g\n",b,unname(coef(fit)[2])))
+packs <- c("stats","boot","MASS","forecast","lme4","DBI","odbc","RODBC","RPostgres")
+cat("PACKAGES",paste(packs[packs %in% rownames(installed.packages())],collapse=","),"\n")

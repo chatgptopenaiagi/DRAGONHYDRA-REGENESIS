@@ -1,0 +1,14 @@
+open temporal.csv --quiet
+smpl 1 12
+ols y const t --quiet
+scalar a = $coeff(const)
+scalar b = $coeff(t)
+smpl full
+series e = abs(y-a-b*t)
+smpl 13 18
+scalar early = mean(e)
+smpl full
+smpl 19 24
+scalar late = mean(e)
+printf "METRIC early_mae %.16g\n", early
+printf "METRIC late_mae %.16g\n", late

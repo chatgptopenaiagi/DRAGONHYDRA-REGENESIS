@@ -1,0 +1,915 @@
+{
+  "schema": 1,
+  "observed_utc": "2026-12-06T19:29:22.915676+00:00",
+  "base_registry": "../../CAPABILITY-REGISTRY.json",
+  "instruments": {
+    "postgresql": {
+      "title": "PostgreSQL 18",
+      "exe": "C:\\Program Files\\PostgreSQL\\18\\bin\\postgres.exe",
+      "version": "18.6",
+      "capability": "Authenticated fixture exchange and loss/regression calculations",
+      "interface": "libpq / local SCRAM",
+      "docs": "https://www.postgresql.org/docs/18/libpq.html",
+      "launch": null,
+      "installed_file": true,
+      "home": "https://www.postgresql.org/",
+      "status": "verified",
+      "last_verified_utc": "2026-12-06T19:11:56.210596+00:00",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.45003,
+        "sampled_peak_working_set_bytes": 36085760,
+        "sampled_cpu_s": 0.21875,
+        "samples": 8
+      },
+      "max_abs_error": null,
+      "artifacts": [
+        "observed/database.json"
+      ],
+      "limitation": "Routine role guard requires a suitable dedicated identity. Elevated diagnostic used fixed read-only operations."
+    },
+    "sqlserver": {
+      "title": "SQL Server 2022",
+      "exe": "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\Binn\\sqlservr.exe",
+      "version": "16.0.1000.6",
+      "capability": "Integrated-authentication fixture exchange and calibration SQL",
+      "interface": "ODBC / shared memory",
+      "docs": "https://learn.microsoft.com/en-us/sql/connect/",
+      "launch": null,
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/",
+      "status": "verified",
+      "last_verified_utc": "2026-12-06T19:11:56.504027+00:00",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.2932,
+        "sampled_peak_working_set_bytes": 41000960,
+        "sampled_cpu_s": 0.17188,
+        "samples": 6
+      },
+      "max_abs_error": null,
+      "artifacts": [
+        "observed/database.json"
+      ],
+      "limitation": "Routine role guard requires a suitable dedicated identity. Elevated diagnostic used fixed read-only operations."
+    },
+    "psql": {
+      "title": "psql",
+      "exe": "C:\\Program Files\\PostgreSQL\\18\\bin\\psql.exe",
+      "version": "18.6",
+      "capability": "Authenticated fixed numerical SELECT",
+      "interface": "private stdin / libpq",
+      "docs": "https://www.postgresql.org/docs/18/app-psql.html",
+      "launch": null,
+      "installed_file": true,
+      "home": "https://www.postgresql.org/",
+      "status": "verified",
+      "last_verified_utc": "2026-12-06T19:11:56.768972+00:00",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.26468,
+        "sampled_peak_working_set_bytes": 44191744,
+        "sampled_cpu_s": 0.1875,
+        "samples": 5
+      },
+      "max_abs_error": null,
+      "artifacts": [
+        "observed/database.json"
+      ]
+    },
+    "sqlcmd": {
+      "title": "SQLCMD",
+      "exe": "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\SQLCMD.EXE",
+      "version": "16.0.1000.6",
+      "capability": "Windows-integrated numerical SELECT",
+      "interface": "local shared memory",
+      "docs": "https://learn.microsoft.com/en-us/sql/tools/sqlcmd/sqlcmd-utility",
+      "launch": null,
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/",
+      "status": "verified",
+      "last_verified_utc": "2026-12-06T19:11:57.029352+00:00",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.26012,
+        "sampled_peak_working_set_bytes": 47874048,
+        "sampled_cpu_s": 0.1875,
+        "samples": 5
+      },
+      "max_abs_error": null,
+      "artifacts": [
+        "observed/database.json"
+      ]
+    },
+    "pgadmin": {
+      "title": "pgAdmin 4",
+      "exe": "C:\\Program Files\\PostgreSQL\\18\\pgAdmin 4\\runtime\\pgAdmin4.exe",
+      "version": "9.17",
+      "capability": "Human database administration",
+      "interface": "desktop / manual sign-in",
+      "docs": "https://www.pgadmin.org/docs/",
+      "launch": true,
+      "installed_file": true,
+      "home": "https://www.pgadmin.org/",
+      "status": "installed"
+    },
+    "ssms": {
+      "title": "SQL Server Management Studio",
+      "exe": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\SSMS.exe",
+      "version": "22.12.1 (build 22.12.12412.261)",
+      "capability": "Human SQL management and result inspection",
+      "interface": "desktop / Windows authentication",
+      "docs": "https://learn.microsoft.com/en-us/ssms/",
+      "launch": true,
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/",
+      "status": "installed"
+    },
+    "analysis": {
+      "title": "Analysis Services",
+      "exe": "C:\\Program Files\\Microsoft SQL Server\\MSAS16.MSSQLSERVER\\OLAP\\bin\\msmdsrv.exe",
+      "version": "16.0.42.209",
+      "capability": "Multidimensional engine version and discovery",
+      "interface": "MSOLAP / schema rowset",
+      "docs": "https://learn.microsoft.com/en-us/analysis-services/",
+      "launch": null,
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/",
+      "status": "verified",
+      "last_verified_utc": "2026-12-06T19:12:10.436286+00:00",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.48967,
+        "sampled_peak_working_set_bytes": 115793920,
+        "sampled_cpu_s": 0.5625,
+        "samples": 9
+      },
+      "max_abs_error": null,
+      "artifacts": [
+        "observed/database.json"
+      ]
+    },
+    "ssis": {
+      "title": "Integration Services",
+      "exe": "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\DTExec.exe",
+      "version": "16.x",
+      "capability": "In-memory synthetic package expression",
+      "interface": "ManagedDTS runtime",
+      "docs": "https://learn.microsoft.com/en-us/sql/integration-services/",
+      "launch": null,
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/",
+      "status": "verified",
+      "last_verified_utc": "2026-12-06T19:12:11.127653+00:00",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.69108,
+        "sampled_peak_working_set_bytes": 137621504,
+        "sampled_cpu_s": 0.84375,
+        "samples": 14
+      },
+      "max_abs_error": null,
+      "artifacts": [
+        "observed/database.json"
+      ]
+    },
+    "ml": {
+      "title": "Machine Learning Services",
+      "exe": "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\Binn\\Launchpad.exe",
+      "version": "16.x",
+      "capability": "External statistical runtime policy inspection",
+      "interface": "read-only SQL metadata",
+      "docs": "https://learn.microsoft.com/en-us/sql/machine-learning/",
+      "launch": null,
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/",
+      "status": "policy_disabled",
+      "last_verified_utc": "2026-12-06T19:12:08.473006+00:00"
+    },
+    "polybase": {
+      "title": "PolyBase",
+      "exe": "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\Binn\\Polybase\\mpdwsvc.exe",
+      "version": "16.x",
+      "capability": "External data integration policy inspection",
+      "interface": "read-only SQL metadata",
+      "docs": "https://learn.microsoft.com/en-us/sql/relational-databases/polybase/",
+      "launch": null,
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/",
+      "status": "policy_disabled",
+      "last_verified_utc": "2026-12-06T19:12:08.473006+00:00"
+    },
+    "odbc": {
+      "title": "ODBC drivers",
+      "exe": "C:\\Windows\\System32\\odbc32.dll",
+      "version": "driver-specific",
+      "capability": "Local ODBC parity and registrations by architecture",
+      "interface": "ODBC 17/18 and psqlODBC",
+      "docs": "https://learn.microsoft.com/en-us/sql/odbc/",
+      "launch": null,
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/",
+      "status": "verified",
+      "last_verified_utc": "2026-12-06T19:11:57.546954+00:00",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.2549,
+        "sampled_peak_working_set_bytes": 39690240,
+        "sampled_cpu_s": 0.17188,
+        "samples": 5
+      },
+      "max_abs_error": null,
+      "artifacts": [
+        "observed/database.json"
+      ],
+      "limitation": "Detailed 32/64-bit modern and legacy results in driver-matrix.json. psqlODBC uses process-local libpq 18."
+    },
+    "oledb": {
+      "title": "Microsoft OLE DB",
+      "exe": "C:\\Windows\\System32\\msoledbsql19.dll",
+      "version": "provider-specific",
+      "capability": "Read-only calibration across providers",
+      "interface": "OLE DB",
+      "docs": "https://learn.microsoft.com/en-us/sql/connect/oledb/",
+      "launch": null,
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/",
+      "status": "verified",
+      "last_verified_utc": "2026-12-06T19:12:09.946275+00:00",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.51005,
+        "sampled_peak_working_set_bytes": 112500736,
+        "sampled_cpu_s": 0.70312,
+        "samples": 10
+      },
+      "max_abs_error": null,
+      "artifacts": [
+        "observed/database.json"
+      ]
+    },
+    "adonet": {
+      "title": "ADO.NET",
+      "exe": "C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\System.Data.dll",
+      "version": "provider-specific",
+      "capability": "Windows integrated SQL provider parity",
+      "interface": "System.Data.SqlClient",
+      "docs": "https://learn.microsoft.com/en-us/dotnet/framework/data/adonet/",
+      "launch": null,
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/",
+      "status": "verified",
+      "last_verified_utc": "2026-12-06T19:12:08.957047+00:00",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.48372,
+        "sampled_peak_working_set_bytes": 107675648,
+        "sampled_cpu_s": 0.64062,
+        "samples": 9
+      },
+      "max_abs_error": null,
+      "artifacts": [
+        "observed/database.json"
+      ]
+    },
+    "mcp": {
+      "title": "MCP database tools",
+      "exe": "C:\\Users\\Administrator\\anaconda3\\python.exe",
+      "version": "2.3.0",
+      "capability": "Two typed synthetic calibration tools",
+      "interface": "MCP stdio / no listener",
+      "docs": "https://py.sdk.modelcontextprotocol.io/v2/",
+      "launch": null,
+      "installed_file": true,
+      "home": "https://py.sdk.modelcontextprotocol.io/",
+      "status": "verified",
+      "last_verified_utc": "2026-12-06T19:12:15.033120+00:00",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 3.90526,
+        "sampled_peak_working_set_bytes": 178507776,
+        "sampled_cpu_s": 3.15625,
+        "samples": 76
+      },
+      "max_abs_error": null,
+      "artifacts": [
+        "observed/database.json"
+      ]
+    },
+    "scipy": {
+      "title": "Anaconda · SciPy",
+      "exe": "C:\\Users\\Administrator\\anaconda3\\python.exe",
+      "version": "1.18.0",
+      "capability": "OLS, probability scores, linear algebra",
+      "interface": "Python / CSV",
+      "docs": "https://docs.scipy.org/doc/scipy/",
+      "launch": null,
+      "installed_file": true,
+      "home": "https://docs.scipy.org/",
+      "status": "verified",
+      "last_verified_utc": "2026-12-06T19:17:55.252501+00:00",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 1.97199,
+        "sampled_peak_working_set_bytes": 109731840,
+        "sampled_cpu_s": 1.46875,
+        "samples": 33
+      },
+      "max_abs_error": 3.3306690738754696e-16,
+      "artifacts": [
+        "observed/science.json"
+      ]
+    },
+    "sympy": {
+      "title": "SymPy",
+      "exe": "C:\\Users\\Administrator\\anaconda3\\python.exe",
+      "version": "1.14.0",
+      "capability": "Exact symbolic expected loss and derivative",
+      "interface": "Python / rational algebra",
+      "docs": "https://docs.sympy.org/",
+      "launch": null,
+      "installed_file": true,
+      "home": "https://docs.sympy.org/",
+      "status": "verified",
+      "last_verified_utc": "2026-12-06T19:17:57.239024+00:00",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 1.30656,
+        "sampled_peak_working_set_bytes": 72568832,
+        "sampled_cpu_s": 0.96875,
+        "samples": 22
+      },
+      "max_abs_error": 0.0,
+      "artifacts": [
+        "observed/science.json"
+      ]
+    },
+    "r": {
+      "title": "R",
+      "exe": "C:\\Program Files\\R\\R-4.6.2\\bin\\x64\\Rscript.exe",
+      "version": "4.6.2",
+      "capability": "Linear models, bootstrap and inference",
+      "interface": "Rscript / CSV",
+      "docs": "https://stat.ethz.ch/R-manual/R-patched/library/stats/html/00Index.html",
+      "launch": "C:\\Program Files\\R\\R-4.6.2\\bin\\x64\\Rgui.exe",
+      "installed_file": true,
+      "home": "https://stat.ethz.ch/",
+      "status": "verified",
+      "last_verified_utc": "2026-12-06T19:17:58.561259+00:00",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.3064,
+        "sampled_peak_working_set_bytes": 92962816,
+        "sampled_cpu_s": 0.25,
+        "samples": 6
+      },
+      "max_abs_error": 2.220446049250313e-16,
+      "artifacts": [
+        "observed/science.json"
+      ]
+    },
+    "octave": {
+      "title": "GNU Octave",
+      "exe": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\GNU Octave\\Octave-11.3.0\\mingw64\\bin\\octave-cli.exe",
+      "version": "11.3.0",
+      "capability": "Matrix least squares and simulation",
+      "interface": "CLI / CSV",
+      "docs": "https://docs.octave.org/latest/",
+      "launch": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\GNU Octave\\Octave-11.3.0\\mingw64\\bin\\octave-gui.exe",
+      "installed_file": true,
+      "home": "https://docs.octave.org/",
+      "status": "verified",
+      "last_verified_utc": "2026-12-06T19:17:58.882556+00:00",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.46257,
+        "sampled_peak_working_set_bytes": 64512000,
+        "sampled_cpu_s": 0.375,
+        "samples": 8
+      },
+      "max_abs_error": 3.0606628342866316e-12,
+      "artifacts": [
+        "observed/science.json"
+      ]
+    },
+    "gretl": {
+      "title": "gretl",
+      "exe": "C:\\Program Files\\gretl\\gretlcli.exe",
+      "version": "2026d",
+      "capability": "OLS, residuals, documented time-series models",
+      "interface": "Hansl / CSV",
+      "docs": "https://gretl.sourceforge.net/gretl-help/cmdref.html",
+      "launch": "C:\\Program Files\\gretl\\gretl.exe",
+      "installed_file": true,
+      "home": "https://gretl.sourceforge.net/",
+      "status": "verified",
+      "last_verified_utc": "2026-12-06T19:17:59.359622+00:00",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.09463,
+        "sampled_peak_working_set_bytes": 15355904,
+        "sampled_cpu_s": 0.03125,
+        "samples": 1
+      },
+      "max_abs_error": 7.105427357601002e-15,
+      "artifacts": [
+        "observed/science.json"
+      ]
+    },
+    "maxima": {
+      "title": "Maxima",
+      "exe": "C:\\maxima-5.50.0\\bin\\maxima.bat",
+      "version": "5.50.0 installation",
+      "capability": "Exact Brier, slope and symbolic derivative identity",
+      "interface": "batch file / rational values",
+      "docs": "https://maxima.sourceforge.io/documentation.html",
+      "launch": "C:\\maxima-5.50.0\\bin\\wxmaxima.exe",
+      "installed_file": true,
+      "home": "https://maxima.sourceforge.io/",
+      "status": "verified",
+      "last_verified_utc": "2026-12-06T19:17:59.468714+00:00",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 1.0731,
+        "sampled_peak_working_set_bytes": 202702848,
+        "sampled_cpu_s": 0.98438,
+        "samples": 19
+      },
+      "max_abs_error": 0.0,
+      "artifacts": [
+        "observed/science.json"
+      ]
+    },
+    "labplot": {
+      "title": "LabPlot",
+      "exe": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\LabPlot\\bin\\labplot.exe",
+      "version": "2.12.1-1",
+      "capability": "Calibration and risk–coverage figures",
+      "interface": "CSV import / optional CLI export",
+      "docs": "https://docs.labplot.org/en/command_line.html",
+      "launch": true,
+      "installed_file": true,
+      "home": "https://docs.labplot.org/",
+      "status": "partial",
+      "last_verified_utc": "2026-12-06T19:18:11.407599+00:00",
+      "resources": {
+        "exit": 1,
+        "timed_out": false,
+        "elapsed_s": 0.22623,
+        "sampled_peak_working_set_bytes": 29802496,
+        "sampled_cpu_s": 0.14062,
+        "samples": 3
+      },
+      "max_abs_error": null,
+      "artifacts": [
+        "observed/risk.csv",
+        "observed/labplot-window.json"
+      ],
+      "limitation": "CSV interchange available. Installed CLI returned exit 1 without a verified PNG."
+    },
+    "blender": {
+      "title": "Blender",
+      "exe": "C:\\Program Files\\Blender Foundation\\Blender 5.2\\blender.exe",
+      "version": "5.2.2 LTS",
+      "capability": "Expected Brier surface and calibrated path",
+      "interface": "background Python / PNG",
+      "docs": "https://docs.blender.org/manual/en/latest/advanced/command_line/arguments.html",
+      "launch": true,
+      "installed_file": true,
+      "home": "https://docs.blender.org/",
+      "status": "verified",
+      "last_verified_utc": "2026-12-06T19:28:40.391114+00:00",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 5.89151,
+        "sampled_peak_working_set_bytes": 438173696,
+        "sampled_cpu_s": 5.6875,
+        "samples": 96
+      },
+      "max_abs_error": null,
+      "artifacts": [
+        "observed/science.json",
+        "observed/brier-surface.png"
+      ]
+    },
+    "godot": {
+      "title": "Godot",
+      "exe": "C:\\GODOT\\Godot_v4.7.2-stable_win64.exe",
+      "version": "4.7.2",
+      "capability": "Outcome-keyed probability controls",
+      "interface": "headless scene / CSV",
+      "docs": "https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html",
+      "launch": null,
+      "installed_file": true,
+      "home": "https://docs.godotengine.org/",
+      "status": "verified",
+      "last_verified_utc": "2026-12-06T19:18:04.995739+00:00",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.34368,
+        "sampled_peak_working_set_bytes": 96120832,
+        "sampled_cpu_s": 0.23438,
+        "samples": 6
+      },
+      "max_abs_error": null,
+      "artifacts": [
+        "observed/science.json"
+      ],
+      "limitation": "Headless score controls and a separate interactive slider scene. No Android export."
+    },
+    "cpp": {
+      "title": "C++ · MSVC ODBC",
+      "exe": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+      "version": "14.52.37025 tools",
+      "capability": "Native Windows-integrated calibration query",
+      "interface": "C++ / ODBC",
+      "docs": "https://learn.microsoft.com/en-us/sql/odbc/reference/",
+      "launch": null,
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/",
+      "status": "verified",
+      "last_verified_utc": "2026-12-06T19:18:00.556914+00:00",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 4.10381,
+        "sampled_peak_working_set_bytes": 123543552,
+        "sampled_cpu_s": 2.70312,
+        "samples": 69
+      },
+      "max_abs_error": 4.440892098500626e-16,
+      "artifacts": [
+        "observed/science.json"
+      ],
+      "limitation": "ODBC 18 and Windows integrated SQL Server verified. PostgreSQL headers and library inventoried."
+    },
+    "cuda": {
+      "title": "NVIDIA CUDA",
+      "exe": "C:\\Windows\\System32\\nvcuda.dll",
+      "version": "driver 621.40",
+      "capability": "Double-precision error and cross-product kernel",
+      "interface": "CUDA driver / PTX",
+      "docs": "https://docs.nvidia.com/cuda/cuda-driver-api/",
+      "launch": null,
+      "installed_file": true,
+      "home": "https://docs.nvidia.com/",
+      "status": "verified",
+      "last_verified_utc": "2026-12-06T19:18:04.676199+00:00",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.30162,
+        "sampled_peak_working_set_bytes": 144568320,
+        "sampled_cpu_s": 0.28125,
+        "samples": 5
+      },
+      "max_abs_error": 1.1102230246251565e-16,
+      "artifacts": [
+        "observed/science.json"
+      ],
+      "limitation": "Eight threads; host reduces GPU terms. No throughput advantage established."
+    },
+    "rust": {
+      "title": "Rust",
+      "exe": null,
+      "version": null,
+      "capability": "Potential native CPU and database adapters",
+      "interface": "compiler required",
+      "docs": "https://www.rust-lang.org/",
+      "launch": null,
+      "installed_file": false,
+      "home": "https://www.rust-lang.org/",
+      "status": "skipped",
+      "last_verified_utc": "2026-12-06T19:18:11.653573+00:00",
+      "resources": null,
+      "max_abs_error": null,
+      "artifacts": [
+        "observed/science.json"
+      ],
+      "limitation": "Missing in scoped search or supported runtime. No installation performed."
+    },
+    "scilab": {
+      "title": "Scilab",
+      "exe": null,
+      "version": null,
+      "capability": "Potential matrix and simulation comparison",
+      "interface": "CLI required",
+      "docs": "https://help.scilab.org/",
+      "launch": null,
+      "installed_file": false,
+      "home": "https://help.scilab.org/",
+      "status": "skipped",
+      "last_verified_utc": "2026-12-06T19:18:11.655370+00:00",
+      "resources": null,
+      "max_abs_error": null,
+      "artifacts": [
+        "observed/science.json"
+      ],
+      "limitation": "Missing in scoped search or supported runtime. No installation performed."
+    },
+    "jamovi": {
+      "title": "jamovi",
+      "exe": null,
+      "version": null,
+      "capability": "Potential independent GUI regression review",
+      "interface": "CSV import",
+      "docs": "https://docs.jamovi.org/",
+      "launch": null,
+      "installed_file": false,
+      "home": "https://docs.jamovi.org/",
+      "status": "skipped",
+      "last_verified_utc": "2026-12-06T19:18:11.654420+00:00",
+      "resources": null,
+      "max_abs_error": null,
+      "artifacts": [
+        "observed/science.json"
+      ],
+      "limitation": "Missing in scoped search or supported runtime. No installation performed."
+    },
+    "anaconda": {
+      "title": "Anaconda Python",
+      "exe": "C:\\Users\\Administrator\\anaconda3\\python.exe",
+      "version": "3.14.6",
+      "capability": "Local scientific and connector environment",
+      "interface": "isolated Python",
+      "docs": "https://www.anaconda.com/docs/",
+      "launch": null,
+      "installed_file": true,
+      "home": "https://www.anaconda.com/",
+      "status": "verified",
+      "last_verified_utc": "2026-12-06T19:28:42.4449979Z",
+      "artifacts": [
+        "observed/host.json"
+      ]
+    },
+    "sqlite": {
+      "title": "SQLite",
+      "exe": "C:\\Python315\\python.exe",
+      "version": "3.53.4",
+      "capability": "In-memory parity, fixed aggregates",
+      "interface": "Python sqlite3",
+      "docs": "https://sqlite.org/lang_aggfunc.html",
+      "launch": null,
+      "installed_file": true,
+      "home": "https://sqlite.org/",
+      "status": "verified",
+      "last_verified_utc": "2026-12-06T19:17:55.122944+00:00",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.11436,
+        "sampled_peak_working_set_bytes": 26038272,
+        "sampled_cpu_s": 0.03125,
+        "samples": 2
+      },
+      "max_abs_error": 2.220446049250313e-16,
+      "artifacts": [
+        "observed/science.json"
+      ]
+    },
+    "duckdb": {
+      "title": "DuckDB",
+      "exe": null,
+      "version": null,
+      "capability": "In-memory OLAP cross-check",
+      "interface": "Python package or CLI",
+      "docs": "https://duckdb.org/docs/stable/",
+      "launch": null,
+      "installed_file": false,
+      "home": "https://duckdb.org/",
+      "status": "skipped",
+      "last_verified_utc": "2026-12-06T19:18:11.652182+00:00",
+      "resources": null,
+      "max_abs_error": null,
+      "artifacts": [
+        "observed/science.json"
+      ],
+      "limitation": "Missing in scoped search or supported runtime. No installation performed."
+    },
+    "sqltools": {
+      "title": "Microsoft SQL Tools MCP",
+      "exe": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\Extensions\\Microsoft\\SSMS.CopilotUiTools\\McpServer\\SQLtoolsMCPserver.exe",
+      "version": "3.0.46.1+30d364b561a7919da642f844a4881aa8bbb7e4d8",
+      "capability": "Disconnected stdio tool discovery",
+      "interface": "SSMS / local",
+      "docs": "https://learn.microsoft.com/en-us/ssms/github-copilot/agent-mode",
+      "launch": null,
+      "status": "catalog_verified",
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/en-us/ssms/",
+      "last_verified_utc": "2026-12-06T19:26:14.0910114Z",
+      "limitation": "16-tool catalog was observed outside SSMS. No vendor tool invoked. No Codex configuration or independent database authentication.",
+      "artifacts": [
+        "observed/microsoft-mcp.json"
+      ]
+    },
+    "copilot": {
+      "title": "GitHub Copilot Agent Mode",
+      "exe": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\CopilotCli\\copilot.exe",
+      "version": "1.0.104-3",
+      "capability": "Optional SSMS AI assistance",
+      "interface": "SSMS / local",
+      "docs": "https://learn.microsoft.com/en-us/ssms/github-copilot/agent-mode",
+      "launch": null,
+      "status": "installed",
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/en-us/ssms/",
+      "last_verified_utc": "2026-12-06T19:26:14.0910114Z",
+      "limitation": "Installed components. Account entitlement and agent session untested.",
+      "artifacts": [
+        "observed/ssms.json"
+      ]
+    },
+    "byom": {
+      "title": "Bring Your Own Model",
+      "exe": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\CopilotCli\\copilot.exe",
+      "version": "1.0.104-3",
+      "capability": "Optional model selection in SSMS",
+      "interface": "SSMS / local",
+      "docs": "https://learn.microsoft.com/en-us/ssms/github-copilot/ai-models",
+      "launch": null,
+      "status": "documented_preview",
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/en-us/ssms/",
+      "last_verified_utc": "2026-12-06T19:26:14.0910114Z",
+      "limitation": "Account entitlement, provider credentials and model operation untested.",
+      "artifacts": [
+        "observed/ssms.json"
+      ]
+    },
+    "msclient": {
+      "title": "Microsoft.Data.SqlClient",
+      "exe": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\Microsoft.Data.SqlClient.dll",
+      "version": "6.1.7+efca28cabb8d13fe0b0afd277bf6ff66eb8231e5",
+      "capability": "Integrated-authentication numerical SELECT",
+      "interface": "SSMS / local",
+      "docs": "https://learn.microsoft.com/en-us/sql/connect/ado-net/introducing-microsoft-data-sqlclient",
+      "launch": null,
+      "status": "verified",
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/en-us/ssms/",
+      "last_verified_utc": "2026-12-06T19:26:14.0910114Z",
+      "limitation": "Fixed local verification only.",
+      "artifacts": [
+        "observed/ssms.json"
+      ]
+    },
+    "smo": {
+      "title": "SQL Server Management Objects",
+      "exe": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\Microsoft.SqlServer.Smo.dll",
+      "version": "18.100.11.46+ac4c8154b20acba54e97458ff544d422ba137a18",
+      "capability": "Read-only engine version via SMO",
+      "interface": "SSMS / local",
+      "docs": "https://learn.microsoft.com/en-us/sql/relational-databases/server-management-objects-smo/overview-smo",
+      "launch": null,
+      "status": "verified",
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/en-us/ssms/",
+      "last_verified_utc": "2026-12-06T19:26:14.0910114Z",
+      "limitation": "Fixed local verification only.",
+      "artifacts": [
+        "observed/ssms.json"
+      ]
+    },
+    "devops": {
+      "title": "Database DevOps",
+      "exe": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\CommonExtensions\\Microsoft\\TeamFoundation\\Team Explorer\\Microsoft.TeamFoundation.Git.HostingProvider.AzureDevOps.dll",
+      "version": "18.12.12330.7",
+      "capability": "Optional Git workflow and schema review",
+      "interface": "SSMS / local",
+      "docs": "https://learn.microsoft.com/en-us/ssms/components-features",
+      "launch": null,
+      "status": "installed",
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/en-us/ssms/",
+      "last_verified_utc": "2026-12-06T19:26:14.0910114Z",
+      "limitation": "Git integration files present. Repository orchestration untested.",
+      "artifacts": [
+        "observed/ssms.json"
+      ]
+    },
+    "schema": {
+      "title": "Schema Compare",
+      "exe": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\Extensions\\Microsoft\\SSMS.SchemaCompare\\Microsoft.SqlServer.Management.SchemaCompare.dll",
+      "version": "22.12.331+46c476b731.RN",
+      "capability": "Human review of schema differences",
+      "interface": "SSMS / local",
+      "docs": "https://learn.microsoft.com/en-us/ssms/components-features",
+      "launch": null,
+      "status": "installed",
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/en-us/ssms/",
+      "last_verified_utc": "2026-12-06T19:26:14.0910114Z",
+      "limitation": "SSMS extension present. DacFx has a separate synthetic test.",
+      "artifacts": [
+        "observed/ssms.json"
+      ]
+    },
+    "dacfx": {
+      "title": "Data-tier Application Framework",
+      "exe": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\Extensions\\Application\\Microsoft.SqlServer.Dac.dll",
+      "version": "170.6.45.2+9489a1df3c1523de1f37eb7d146ffedf8a534ea8",
+      "capability": "Compare synthetic schema assumptions in memory",
+      "interface": "SSMS / local",
+      "docs": "https://learn.microsoft.com/en-us/sql/tools/sqlpackage/sqlpackage",
+      "launch": null,
+      "status": "verified",
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/en-us/ssms/",
+      "last_verified_utc": "2026-12-06T19:26:14.0910114Z",
+      "limitation": "Fixed local verification only.",
+      "artifacts": [
+        "observed/ssms.json"
+      ]
+    },
+    "querystore": {
+      "title": "Query Store",
+      "exe": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\SSMS.exe",
+      "version": "22.12.12412.261",
+      "capability": "Read-only enablement counts",
+      "interface": "SSMS / local",
+      "docs": "https://learn.microsoft.com/en-us/sql/relational-databases/performance/monitoring-performance-by-using-the-query-store",
+      "launch": null,
+      "status": "metadata_verified",
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/en-us/ssms/",
+      "last_verified_utc": "2026-12-06T19:26:14.0910114Z",
+      "limitation": "Fixed local verification only.",
+      "artifacts": [
+        "observed/ssms.json"
+      ]
+    },
+    "xe": {
+      "title": "Extended Events",
+      "exe": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\Microsoft.SqlServer.Management.XEvent.dll",
+      "version": "18.100.11.46+ac4c8154b20acba54e97458ff544d422ba137a18",
+      "capability": "Count active sessions and event definitions",
+      "interface": "SSMS / local",
+      "docs": "https://learn.microsoft.com/en-us/sql/relational-databases/extended-events/extended-events",
+      "launch": null,
+      "status": "metadata_verified",
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/en-us/ssms/",
+      "last_verified_utc": "2026-12-06T19:26:14.0910114Z",
+      "limitation": "Fixed local verification only.",
+      "artifacts": [
+        "observed/ssms.json"
+      ]
+    },
+    "activity": {
+      "title": "Activity Monitor",
+      "exe": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\SSMS.exe",
+      "version": "22.12.12412.261",
+      "capability": "SSMS performance UI and request-count metadata",
+      "interface": "SSMS / local",
+      "docs": "https://learn.microsoft.com/en-us/ssms/activity-monitor/activity-monitor",
+      "launch": null,
+      "status": "installed",
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/en-us/ssms/",
+      "last_verified_utc": "2026-12-06T19:26:14.0910114Z",
+      "limitation": "Request DMV access confirmed. GUI operation untested.",
+      "artifacts": [
+        "observed/ssms.json"
+      ]
+    },
+    "dta": {
+      "title": "Database Engine Tuning Advisor",
+      "exe": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\DTA.EXE",
+      "version": "22.12.331+46c476b731.RN",
+      "capability": "Installed workload tuning utility",
+      "interface": "SSMS / local",
+      "docs": "https://learn.microsoft.com/en-us/sql/relational-databases/performance/database-engine-tuning-advisor",
+      "launch": null,
+      "status": "installed",
+      "installed_file": true,
+      "home": "https://learn.microsoft.com/en-us/ssms/",
+      "last_verified_utc": "2026-12-06T19:26:14.0910114Z",
+      "limitation": "Binary discovered. No workload tuning or index changes.",
+      "artifacts": [
+        "observed/ssms.json"
+      ]
+    }
+  },
+  "database_details": "observed/database.json",
+  "driver_details": "observed/driver-matrix.json",
+  "host_details": "observed/host.json"
+}

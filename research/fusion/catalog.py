@@ -28,7 +28,7 @@ CAT={
  "scipy":item("Anaconda · SciPy",ANA,"1.18.0","OLS, probability scores, linear algebra","Python / CSV","https://docs.scipy.org/doc/scipy/"),
  "sympy":item("SymPy",ANA,"package metadata","Exact symbolic expected loss and derivative","Python / rational algebra","https://docs.sympy.org/"),
  "r":item("R",r"C:\Program Files\R\R-4.6.2\bin\x64\Rscript.exe","4.6.2","Linear models, bootstrap and inference","Rscript / CSV","https://stat.ethz.ch/R-manual/R-patched/library/stats/html/00Index.html",r"C:\Program Files\R\R-4.6.2\bin\x64\Rgui.exe"),
- "octave":item("GNU Octave",r"C:\Users\Administrator\AppData\Local\Programs\GNU Octave\Octave-11.3.0\mingw64\bin\octave-cli.exe","11.3.0","Matrix least squares and simulation","CLI / CSV","https://docs.octave.org/latest/",r"C:\Users\Administrator\AppData\Local\Programs\GNU Octave\Octave-11.3.0\octave-launch.exe"),
+ "octave":item("GNU Octave",r"C:\Users\Administrator\AppData\Local\Programs\GNU Octave\Octave-11.3.0\mingw64\bin\octave-cli.exe","11.3.0","Matrix least squares and simulation","CLI / CSV","https://docs.octave.org/latest/",r"C:\Users\Administrator\AppData\Local\Programs\GNU Octave\Octave-11.3.0\mingw64\bin\octave-gui.exe"),
  "gretl":item("gretl",r"C:\Program Files\gretl\gretlcli.exe","2026d","OLS, residuals, documented time-series models","Hansl / CSV","https://gretl.sourceforge.net/gretl-help/cmdref.html",r"C:\Program Files\gretl\gretl.exe"),
  "maxima":item("Maxima",r"C:\maxima-5.50.0\bin\maxima.bat","5.50.0 installation","Exact Brier, slope and symbolic derivative identity","batch file / rational values","https://maxima.sourceforge.io/documentation.html",r"C:\maxima-5.50.0\bin\wxmaxima.exe"),
  "labplot":item("LabPlot",r"C:\Users\Administrator\AppData\Local\Programs\LabPlot\bin\labplot.exe","2.12.1-1","Calibration and risk–coverage figures","CSV import / optional CLI export","https://docs.labplot.org/en/command_line.html",True),
@@ -40,3 +40,9 @@ CAT={
  "scilab":item("Scilab",shutil.which("Scilex"),None,"Potential matrix and simulation comparison","CLI required","https://help.scilab.org/"),
  "jamovi":item("jamovi",shutil.which("jamovi"),None,"Potential independent GUI regression review","CSV import","https://docs.jamovi.org/")
 }
+
+CAT.update({
+ "anaconda":item("Anaconda Python",ANA,"interpreter metadata","Local scientific and connector environment","isolated Python","https://www.anaconda.com/docs/"),
+ "sqlite":item("SQLite",P315,"module metadata","In-memory parity, fixed aggregates","Python sqlite3","https://sqlite.org/lang_aggfunc.html"),
+ "duckdb":item("DuckDB",shutil.which("duckdb"),None,"In-memory OLAP cross-check","Python package or CLI","https://duckdb.org/docs/stable/"),
+})

@@ -1,0 +1,5 @@
+open fixture.csv --quiet
+ols y const p --quiet
+scalar bs = mean((p-y)^2)
+printf "FUSION %.16g %.16g\n", bs, $coeff(p)
+run break.inp

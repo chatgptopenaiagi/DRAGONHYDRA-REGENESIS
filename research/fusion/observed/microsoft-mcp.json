@@ -1,0 +1,282 @@
+{
+  "status": "catalog_verified",
+  "protocol": "2025-11-25",
+  "server_name": "SQLtoolsMCPserver",
+  "reported_server_version": "3.0.0.0",
+  "tools": {
+    "mssql_execute_query": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "generatedQueryText": {
+            "type": "string"
+          },
+          "queryDescription": {
+            "type": "string"
+          },
+          "connectionName": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "generatedQueryText",
+          "queryDescription",
+          "connectionName"
+        ]
+      },
+      "schema_digest": "33c3697fad8f551e7b294be87969db1dd7ad4c48a124d50750312623b243d3f0"
+    },
+    "mssql_validate_syntax": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "generatedQueryText": {
+            "type": "string"
+          },
+          "connectionName": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "generatedQueryText",
+          "connectionName"
+        ]
+      },
+      "schema_digest": "3e7c6aed2161e1dd9022a6cf9411f4364bd36d839ec58a720ae6a8f1180fedfa"
+    },
+    "mssql_backup_verify_file": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "tsqlStatement": {
+            "type": "string"
+          },
+          "statementDescription": {
+            "type": "string"
+          },
+          "connectionName": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "tsqlStatement",
+          "statementDescription",
+          "connectionName"
+        ]
+      },
+      "schema_digest": "f3f4f1b29dfe6da276fd71fbd53653915dd5d4b6ce61f5e711de11ef893e8806"
+    },
+    "mssql_get_server_properties": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "tsqlStatement": {
+            "type": "string"
+          },
+          "statementDescription": {
+            "type": "string"
+          },
+          "connectionName": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "tsqlStatement",
+          "statementDescription",
+          "connectionName"
+        ]
+      },
+      "schema_digest": "3288f9aa9e744db249999240b003837f8714a74931f9338e77d85fb678c512dc"
+    },
+    "mssql_schema_get_objects_for_query_writing": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "searchTerms": {
+            "type": "string"
+          },
+          "includeDroppedLedgerTables": {
+            "type": "boolean"
+          },
+          "connectionName": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "searchTerms",
+          "includeDroppedLedgerTables",
+          "connectionName"
+        ]
+      },
+      "schema_digest": "b6c23fb389fbeddcce119b7bc1ce5eb267b09ad8177304831551e06a711d4fdb"
+    },
+    "mssql_connect_database": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "connectionName": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "connectionName"
+        ]
+      },
+      "schema_digest": "18cbb840678911302098d2e0a4aeb96b1bb069816a21c4010e51f1a5def3ef37"
+    },
+    "mssql_list_database_connections": {
+      "schema": {
+        "type": "object",
+        "properties": {}
+      },
+      "schema_digest": "9e2fcd061b033258d31fc0f42563ff024009ee9307c7cb2bb3f9911422010efb"
+    },
+    "mssql_xe_list_global_predicate_fields": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "connectionName": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "connectionName"
+        ]
+      },
+      "schema_digest": "a9340514aad7fccd74ee97089997af93804bcde7e288e9cef82eedc650e1ee9c"
+    },
+    "mssql_load_skill": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "skillName": {
+            "type": "string"
+          },
+          "connectionName": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "skillName",
+          "connectionName"
+        ]
+      },
+      "schema_digest": "d20258fe8bccb8eaa9bacbe1e220843ed2aa64b83c0b34764a1b44ce96fd260f"
+    },
+    "mssql_list_servers": {
+      "schema": {
+        "type": "object",
+        "properties": {}
+      },
+      "schema_digest": "9e2fcd061b033258d31fc0f42563ff024009ee9307c7cb2bb3f9911422010efb"
+    },
+    "mssql_xe_list_event_fields": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "eventNames": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "connectionName": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "eventNames",
+          "connectionName"
+        ]
+      },
+      "schema_digest": "dff2ea47c964252bdfb9cc05253982806934263414fbc475cdbe898401032276"
+    },
+    "mssql_disconnect_database": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "connectionName": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "connectionName"
+        ]
+      },
+      "schema_digest": "3c8218ea10ee6f098182a6af02fda22bbc756a4e8182dbd149b6f0ece744c3c7"
+    },
+    "mssql_get_default_directory": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string"
+          },
+          "connectionName": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "kind",
+          "connectionName"
+        ]
+      },
+      "schema_digest": "65343ca23a4417f2df7213f3e8286751f4fd9d84c3d9c761a183e5778efaf545"
+    },
+    "mssql_connect_server": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "serverName": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "serverName"
+        ]
+      },
+      "schema_digest": "50b40e06e1a52e8d301159dcddd1d3554b1675a7b26223dd3284795ff703a16d"
+    },
+    "mssql_list_skills": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "connectionName": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "connectionName"
+        ]
+      },
+      "schema_digest": "a9340514aad7fccd74ee97089997af93804bcde7e288e9cef82eedc650e1ee9c"
+    },
+    "mssql_load_skill_resource": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "skillName": {
+            "type": "string"
+          },
+          "resourcePath": {
+            "type": "string"
+          },
+          "connectionName": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "skillName",
+          "resourcePath",
+          "connectionName"
+        ]
+      },
+      "schema_digest": "5d663ba990f413a623169f6771bb1a7af22c7bc4b714af9647c9067a113ec985"
+    }
+  },
+  "observed_utc": "2026-12-06T19:23:11.484856+00:00",
+  "executable": "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release\\Common7\\IDE\\Extensions\\Microsoft\\SSMS.CopilotUiTools\\McpServer\\SQLtoolsMCPserver.exe",
+  "binary_sha256": "50d9f9d75e8486e0c519bc62ac29ba259b323c9311484436cd5e6879b9c3b665",
+  "tool_invocations": 0,
+  "registered_with_codex": false
+}

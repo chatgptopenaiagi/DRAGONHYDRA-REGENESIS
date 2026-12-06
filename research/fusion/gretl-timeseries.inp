@@ -1,0 +1,10 @@
+open ar_fixture.csv --quiet
+setobs 1 1 --time-series
+smpl 1 160
+arima 1 0 0 ; z --quiet
+scalar ar_ll = $lnl
+scalar ar_n = $nobs
+garch 1 1 ; z --quiet
+scalar ga_ll = $lnl
+scalar ga_n = $nobs
+printf "TS %.0f %.16g %.0f %.16g\n", ar_n, ar_ll, ga_n, ga_ll
