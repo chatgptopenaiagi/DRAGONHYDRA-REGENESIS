@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "chat": "01a24bf8-b9a9-7893-aa7e-3906d1211488",
+  "host": "DESKTOP-5KFJFVE",
+  "workspace": "C:\\xampp\\DRAGONHYDRA-REGENESIS",
+  "observed_utc": "2026-12-06T21:01:03.197092+00:00",
+  "main_mission": "DHR-CMD-001",
+  "mathematical_experiment": "DHR-GSQ-001",
+  "tested_commit": "1df63d1b87c99cb495b902c45c37536cbaf617b4",
+  "gaussian_protocol_commit": "52f878b322a7b89fd9a7b1407bc5d6dad84919f9",
+  "protocol_sha256": "448101bd12235657a5cef246221c02e83c73e2db1a668c5aed7fb323b6d348de",
+  "evidence_manifest_sha256": "be0b809fe58dfecaf7f37a4dc7ca190758b3b715ff9b3a3efddb64443b62b5b6",
+  "hashed_files": 85,
+  "tests": {
+    "commander": 72,
+    "prior": 281,
+    "failed": 0,
+    "skipped_unit_tests": 0
+  },
+  "commands": "observed/acceptance.json",
+  "prior_commands": "observed/prior-final-acceptance.json",
+  "direct_runtime_help": "observed/runtime-help.json",
+  "human_reports": [
+    "human-evidence.json",
+    "observed/browser-human.json",
+    "observed/copilot-context-human.json"
+  ],
+  "preservation": {
+    "prior_commit": "b4c8609612986cd2e05c1ead86ea32b33b0a642a",
+    "prior_git_blobs": 252,
+    "live_localai_source_hashes": 36,
+    "later_snapshot_hashes": 10,
+    "prior": {
+      "frozen_fusion_files": 92,
+      "protected": {
+        "pre_fusion_commit": "8e6f1d10f3f1d1cac9f5d6c8bbbbda919c58d96b",
+        "matched_git_blobs": 156,
+        "first_seal_sha256": "639490042e21e183b05f667868a119e5c32a80eff766a04df0451d174c6df9fc",
+        "sealed_database_expected": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+        "observed_database_sha256": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+        "forecasts": 180,
+        "fixtures": 18,
+        "prior": {
+          "pre_pfo_commit": "6e1820411db154bbaf85642e40a504ee9aa40e02",
+          "original_tracked_files_matched": 127,
+          "j_private_files": 45,
+          "j_private_bytes": 434107,
+          "g_private_check": "17 isolated copies, 114572 bytes, matched the anchored capture manifest.",
+          "original_observatory": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+          "bundesliga_observatory": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4",
+          "bundesliga_sqlite": "173512feb6bec2f4dfbda011461f8427770109292f5d6a31d45813fe56558a0c",
+          "dynamic_lab_result": "e489b748e8f3f6a75fc7f2d6137aed316375c5a5c3480d9b303b20f099a5ab3f",
+          "provider_center_receipt": "dcf67a4b6e47a980eb2c2c922b71bca2fd9e9543ea0bde803e4b230d25ed0ac9"
+        }
+      }
+    }
+  },
+  "gaussian": {
+    "status": "verified",
+    "pid": 38264,
+    "served_context": [
+      8192
+    ],
+    "model_requested": true,
+    "normalized_arguments": {
+      "experiment": "DHR-GSQ-001"
+    },
+    "mcp_protocol": "2025-11-25",
+    "model_returned": {
+      "mean1": 1,
+      "var1": 2,
+      "mean2": 4,
+      "var2": 32
+    },
+    "simulation": [
+      {
+        "sigma": 1,
+        "mean": 1,
+        "variance": 2,
+        "population_sd": 1.4142135623730951,
+        "quadrature_mean": 1.0,
+        "quadrature_variance": 2.0,
+        "integration_error_estimates": [
+          2.275914835758781e-13,
+          2.953307547345356e-12
+        ],
+        "quadrature_agrees": true,
+        "n": 65536,
+        "simulation_mean": 1.0095108599393314,
+        "simulation_sample_variance": 2.0813832201347635,
+        "sampling_bounds": {
+          "mean_lower": 0.9819221479242961,
+          "mean_upper": 1.0182777934750193,
+          "variance_se": 0.02923173019466298,
+          "variance_lower": 1.8830730792213481,
+          "variance_upper": 2.116926920778652
+        },
+        "simulation_within_bounds": true
+      },
+      {
+        "sigma": 2,
+        "mean": 4,
+        "variance": 32,
+        "population_sd": 5.656854249492381,
+        "quadrature_mean": 4.000000000000001,
+        "quadrature_variance": 32.0,
+        "integration_error_estimates": [
+          3.5992680317381445e-12,
+          2.5429811602855005e-11
+        ],
+        "quadrature_agrees": true,
+        "n": 65536,
+        "simulation_mean": 4.038043439757326,
+        "simulation_sample_variance": 33.302131522156216,
+        "sampling_bounds": {
+          "mean_lower": 3.9276885916971844,
+          "mean_upper": 4.073111173900077,
+          "variance_se": 0.4677076831146077,
+          "variance_lower": 30.12916926754157,
+          "variance_upper": 33.87083073245843
+        },
+        "simulation_within_bounds": true
+      }
+    ],
+    "sql_server": "verified"
+  },
+  "successful": [
+    "Existing listener, structured math, two named tool selections, real Qwen function call and stdio MCP round trip",
+    "Exact and compiled C++ fixture, Anaconda matrix result, compare-and-swap and rollback",
+    "Windows native GUI and original 43 cards; C-only SQLite mission index",
+    "Scope-limited historical recovery and original-hash checks"
+  ],
+  "contradicted": {
+    "direct_cpp_review": "contradicted",
+    "ordered_residual_diagnostic": "seven of eight positions incorrect",
+    "decision": "No autonomous reviewer promotion."
+  },
+  "failed": [
+    "Full Copilot CLI provider request: 13,912 input tokens exceed the later 8,192-token slot. No independent Copilot judgment.",
+    "Earlier foreground 4B CPU/CUDA and 30B trials yielded no usable structured result; subsequent attached 30B probes succeeded.",
+    "First prior-suite attempt with a stripped environment omitted the installed pwsh path; corrected, then all checks passed."
+  ],
+  "skipped": [
+    "New inference server, agent mode, server-side MCP configuration and tool-runtime deployment",
+    "SDK installation, cloud review and privileged actions"
+  ],
+  "unverified": [
+    "Original LocalAI Broker and Sentinel operation: historical SQL Server catalog absent on the verified instance",
+    "Original failing SQL/Taylor/Monte Carlo text was not supplied; coverage is by failure class",
+    "Controlled GPU speedup; browser actions independently repeated; per-volume forensic proof across unrelated processes"
+  ],
+  "storage": {
+    "run_index": "research/commander/state/missions.sqlite3",
+    "sealed_synthetic_ledger_sha256": "320c93a1de8505814a03a12c3ab17fe51df66e83d128041aa29298cfa05fb23f",
+    "write_scope": "Project-controlled destinations on C:; D: was not a write destination."
+  },
+  "final_verification": {
+    "argv": [
+      "pwsh",
+      "-NoProfile",
+      "-File",
+      "Commander.ps1",
+      "verify"
+    ],
+    "exit": 0,
+    "matched_commander_files": 85,
+    "matched_prior_blobs": 252,
+    "verified_utc": "2026-12-06T21:01:20.496129+00:00"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "observed_utc": "2026-12-06T20:59:50.028682+00:00",
+  "identity": {
+    "pid": 38264,
+    "started": 1796589885.459583,
+    "alias": "qwen3-coder-local",
+    "executable": "C:\\LocalAI\\runtime\\llama-b10665\\llama-server.exe",
+    "model_sha256": "fadc3e5f8d42bf7e894a785b05082e47daee4df26680389817e2093056f088ad",
+    "slots": 1,
+    "context": [
+      8192
+    ],
+    "busy": false
+  },
+  "prompt_tokens": 331,
+  "finish_reason": "tool_calls",
+  "model_requested": true,
+  "accepted_tool": "verify_gaussian_square",
+  "validated_arguments": {
+    "experiment": "DHR-GSQ-001"
+  },
+  "mcp_protocol": "2025-11-25",
+  "available_tools": [
+    "localai_capabilities",
+    "model_receipt",
+    "reference_result",
+    "verify_gaussian_square"
+  ],
+  "instrument": {
+    "protocol_sha256": "448101bd12235657a5cef246221c02e83c73e2db1a668c5aed7fb323b6d348de",
+    "symbolic": {
+      "mean": "s**2",
+      "variance": "2*s**4"
+    },
+    "versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.18.0",
+      "sympy": "1.14.0"
+    },
+    "rows": [
+      {
+        "sigma": 1,
+        "mean": 1,
+        "variance": 2,
+        "population_sd": 1.4142135623730951,
+        "quadrature_mean": 1.0,
+        "quadrature_variance": 2.0,
+        "integration_error_estimates": [
+          2.275914835758781e-13,
+          2.953307547345356e-12
+        ],
+        "quadrature_agrees": true,
+        "n": 65536,
+        "simulation_mean": 1.0095108599393314,
+        "simulation_sample_variance": 2.0813832201347635,
+        "sampling_bounds": {
+          "mean_lower": 0.9819221479242961,
+          "mean_upper": 1.0182777934750193,
+          "variance_se": 0.02923173019466298,
+          "variance_lower": 1.8830730792213481,
+          "variance_upper": 2.116926920778652
+        },
+        "simulation_within_bounds": true
+      },
+      {
+        "sigma": 2,
+        "mean": 4,
+        "variance": 32,
+        "population_sd": 5.656854249492381,
+        "quadrature_mean": 4.000000000000001,
+        "quadrature_variance": 32.0,
+        "integration_error_estimates": [
+          3.5992680317381445e-12,
+          2.5429811602855005e-11
+        ],
+        "quadrature_agrees": true,
+        "n": 65536,
+        "simulation_mean": 4.038043439757326,
+        "simulation_sample_variance": 33.302131522156216,
+        "sampling_bounds": {
+          "mean_lower": 3.9276885916971844,
+          "mean_upper": 4.073111173900077,
+          "variance_se": 0.4677076831146077,
+          "variance_lower": 30.12916926754157,
+          "variance_upper": 33.87083073245843
+        },
+        "simulation_within_bounds": true
+      }
+    ],
+    "analytic_status": "verified",
+    "simulation_status": "within_preregistered_bounds"
+  },
+  "sql_server": {
+    "status": "verified",
+    "quadrature": [
+      [
+        1.0,
+        0.9999999999999998,
+        1.9999999999999996
+      ],
+      [
+        2.0,
+        3.999999999999999,
+        31.999999999999993
+      ]
+    ],
+    "box_muller": [
+      [
+        1,
+        -0.11820494472096943
+      ],
+      [
+        2,
+        -1.001056587580005
+      ],
+      [
+        3,
+        0.5138700002255546
+      ],
+      [
+        4,
+        0.2777182823303805
+      ]
+    ],
+    "scope": "Two fixed SELECT statements, synthetic rows only. Uniform pairs are deterministic function fixtures; no claim about SQL random-number generation."
+  },
+  "prior_science": {
+    "observed_status": "verified",
+    "numeric_errors": {}
+  },
+  "localai_evidence": {
+    "source_hashes_matched": 3,
+    "historical_database_visible_at_check": false,
+    "checked_utc": "2026-12-06T20:41:10.089772+00:00",
+    "adapter": "read-only recovery evidence",
+    "original_broker_invoked": false
+  },
+  "model_returned": {
+    "mean1": 1,
+    "var1": 2,
+    "mean2": 4,
+    "var2": 32
+  },
+  "model_interpretation": "verified",
+  "status": "verified"
+}

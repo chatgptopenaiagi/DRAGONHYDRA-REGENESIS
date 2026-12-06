@@ -1,0 +1,203 @@
+{
+  "observed_utc": "2026-12-06T21:00:27.552457+00:00",
+  "status": "verified",
+  "scope": "Fixed mathematical probes and registered tool selection",
+  "probes": [
+    {
+      "observed_utc": "2026-12-06T21:00:16.353686+00:00",
+      "experiment": "descriptive",
+      "identity": {
+        "pid": 38264,
+        "started": 1796589885.459583,
+        "alias": "qwen3-coder-local",
+        "executable": "C:\\LocalAI\\runtime\\llama-b10665\\llama-server.exe",
+        "model_sha256": "fadc3e5f8d42bf7e894a785b05082e47daee4df26680389817e2093056f088ad",
+        "slots": 1,
+        "context": [
+          8192
+        ],
+        "busy": false
+      },
+      "status": "verified",
+      "answer": {
+        "n": 5,
+        "mean": 3.0,
+        "v": 2.0,
+        "sd": 1.4142135624
+      },
+      "usage": {
+        "prompt_tokens": 70,
+        "completion_tokens": 64,
+        "total_tokens": 134
+      },
+      "timing": {
+        "prompt_ms": 2050.58,
+        "predicted_ms": 4288.569,
+        "predicted_per_second": 14.69021484788982,
+        "prompt_per_second": 34.136683279852534
+      },
+      "stop_reason": "stop",
+      "resources": {
+        "wall_s": 6.3607,
+        "server_cpu_delta_s": 21.4375,
+        "rss_peak_bytes": 19254435840,
+        "samples": 14,
+        "device_memory_observed_mib": [
+          3551.0,
+          3592.0
+        ],
+        "device_utilization_peak_pct": 95.0
+      },
+      "client_only": true
+    },
+    {
+      "observed_utc": "2026-12-06T21:00:20.220492+00:00",
+      "experiment": "brier",
+      "identity": {
+        "pid": 38264,
+        "started": 1796589885.459583,
+        "alias": "qwen3-coder-local",
+        "executable": "C:\\LocalAI\\runtime\\llama-b10665\\llama-server.exe",
+        "model_sha256": "fadc3e5f8d42bf7e894a785b05082e47daee4df26680389817e2093056f088ad",
+        "slots": 1,
+        "context": [
+          8192
+        ],
+        "busy": false
+      },
+      "status": "verified",
+      "answer": {
+        "a": 3,
+        "b": 7,
+        "denominator": 16
+      },
+      "usage": {
+        "prompt_tokens": 114,
+        "completion_tokens": 26,
+        "total_tokens": 140
+      },
+      "timing": {
+        "prompt_ms": 2457.508,
+        "predicted_ms": 1382.423,
+        "predicted_per_second": 18.084189860845775,
+        "prompt_per_second": 46.38845529699192
+      },
+      "stop_reason": "stop",
+      "resources": {
+        "wall_s": 3.8588,
+        "server_cpu_delta_s": 10.7656,
+        "rss_peak_bytes": 19253952512,
+        "samples": 9,
+        "device_memory_observed_mib": [
+          3557.0,
+          3592.0
+        ],
+        "device_utilization_peak_pct": 95.0
+      },
+      "client_only": true
+    }
+  ],
+  "proposals": [
+    {
+      "observed_utc": "2026-12-06T21:00:21.831845+00:00",
+      "task": "association",
+      "proposal": {
+        "tool": "paired_brier"
+      },
+      "reference": {
+        "A": "3/16",
+        "B": "7/16"
+      },
+      "pid": 38264,
+      "status": "verified",
+      "authority": "local fixed task and tool registry"
+    },
+    {
+      "observed_utc": "2026-12-06T21:00:23.125018+00:00",
+      "task": "spread",
+      "proposal": {
+        "tool": "descriptive_statistics"
+      },
+      "reference": {
+        "n": 5,
+        "mean": 3,
+        "v": 2,
+        "sd": 1.4142135623730951
+      },
+      "pid": 38264,
+      "status": "verified",
+      "authority": "local fixed task and tool registry"
+    }
+  ],
+  "routing": [
+    {
+      "intent": "association",
+      "engineering_owner": "current Codex chat",
+      "can_execute_model_output": false,
+      "engine": "Qwen fixed-schema proposal",
+      "acceptance": [
+        "registered task/tool match",
+        "independent exact result"
+      ]
+    },
+    {
+      "intent": "spread",
+      "engineering_owner": "current Codex chat",
+      "can_execute_model_output": false,
+      "engine": "Qwen fixed-schema proposal",
+      "acceptance": [
+        "registered task/tool match",
+        "independent exact result"
+      ]
+    },
+    {
+      "intent": "implementation",
+      "engineering_owner": "current Codex chat",
+      "can_execute_model_output": false,
+      "reason": "Primary engineering task",
+      "engine": "current Codex chat",
+      "acceptance": [
+        "compile",
+        "exact reference",
+        "regression tests"
+      ]
+    },
+    {
+      "intent": "code_review",
+      "engineering_owner": "current Codex chat",
+      "can_execute_model_output": false,
+      "engine": "compact local source review",
+      "external_review": "full Copilot review exceeded measured context",
+      "acceptance": [
+        "compare claimed outputs with compiled results",
+        "classify discrepancy"
+      ]
+    }
+  ],
+  "code_review": {
+    "observed_utc": "2026-12-06T21:00:27.551667+00:00",
+    "status": "contradicted",
+    "reviewer": "direct Qwen; same weights as math probes",
+    "source_sha256": "9cea276fb100abd74e3d54d5e7887a7d81216aaa20adfe61780f727f2a4dfe7f",
+    "rendered_tokens": 274,
+    "served_context": 8192,
+    "max_completion": 96,
+    "reserve": 32,
+    "usage": {
+      "completion_tokens": 31,
+      "prompt_tokens": 274,
+      "total_tokens": 305,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "observed": {
+      "A": 0.375,
+      "B": 0.375,
+      "correct": true
+    },
+    "pid": 38264
+  },
+  "review_accepted": false,
+  "engineering_decision": "Require independent compile and exact reference before acceptance"
+}

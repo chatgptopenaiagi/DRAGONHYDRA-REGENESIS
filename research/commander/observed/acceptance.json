@@ -1,0 +1,180 @@
+{
+  "started_utc": "2026-12-06T20:59:28.230951+00:00",
+  "ended_utc": "2026-12-06T21:00:28.834208+00:00",
+  "tested_commit": "1df63d1b87c99cb495b902c45c37536cbaf617b4",
+  "commands": [
+    {
+      "action": "test",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.exe",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Commander.ps1",
+        "test"
+      ],
+      "exit": 0,
+      "elapsed_s": 6.053,
+      "tests": 72
+    },
+    {
+      "action": "experiment",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.exe",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Commander.ps1",
+        "experiment"
+      ],
+      "exit": 0,
+      "elapsed_s": 5.421,
+      "tests": 0,
+      "result": {
+        "status": "verified",
+        "receipt": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\experiment-0519ce727b704319813e973882d5c302\\receipt.json",
+        "review_outcome": null
+      },
+      "receipt_sha256": "188abbbaace03921cd143ca357fec17b2eedb4e533d450884745c730783a47e6"
+    },
+    {
+      "action": "gaussian-offline",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.exe",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Commander.ps1",
+        "gaussian-offline"
+      ],
+      "exit": 0,
+      "elapsed_s": 3.593,
+      "tests": 0
+    },
+    {
+      "action": "gaussian",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.exe",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Commander.ps1",
+        "gaussian"
+      ],
+      "exit": 0,
+      "elapsed_s": 18.472,
+      "tests": 0,
+      "result": {
+        "status": "verified",
+        "receipt": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\run-21bbf5b9e4f0443a9ce9480e1c453ba6\\receipt.json",
+        "review_outcome": null
+      },
+      "receipt_sha256": "60b82f30e189def330d6dd1b3268808ef6b0cbb8b2e3b55e4a505eb0fab7cbfa"
+    },
+    {
+      "action": "mcp",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.exe",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Commander.ps1",
+        "mcp"
+      ],
+      "exit": 0,
+      "elapsed_s": 6.354,
+      "tests": 0,
+      "result": {
+        "status": "verified",
+        "receipt": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\run-3de97eac43f84fea800db2f9b8ca8db6\\receipt.json",
+        "review_outcome": null
+      },
+      "receipt_sha256": "3898f9082d519110b928c0c7d201879a110bf4b2410f7a670977807f49f6a3df"
+    },
+    {
+      "action": "gui-smoke",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.exe",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Commander.ps1",
+        "gui-smoke"
+      ],
+      "exit": 0,
+      "elapsed_s": 1.201,
+      "tests": 0,
+      "result": {
+        "sections": [
+          "Instruments",
+          "Inference",
+          "Resources",
+          "Action history",
+          "Authority",
+          "Runs",
+          "Experiment"
+        ],
+        "existing_cards": 43,
+        "capture": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\gui-c76021f288d94de59a776e10d28bd8ba\\commander.png",
+        "status": "verified"
+      }
+    },
+    {
+      "action": "live",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.exe",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Commander.ps1",
+        "live"
+      ],
+      "exit": 0,
+      "elapsed_s": 18.288,
+      "tests": 0,
+      "result": {
+        "status": "verified",
+        "receipt": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\run-b88e98503eef4334a4163892a98d6038\\receipt.json",
+        "review_outcome": "contradicted"
+      },
+      "receipt_sha256": "6694e0f0dddbf1cc51b76857b8a2c85e72e6966188c47a3bcde7003617cb9b8d"
+    },
+    {
+      "action": "status",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.exe",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Commander.ps1",
+        "status"
+      ],
+      "exit": 0,
+      "elapsed_s": 0.569,
+      "tests": 0
+    }
+  ],
+  "prior_identical": true,
+  "prior": {
+    "prior_commit": "b4c8609612986cd2e05c1ead86ea32b33b0a642a",
+    "prior_git_blobs": 252,
+    "live_localai_source_hashes": 36,
+    "later_snapshot_hashes": 10,
+    "prior": {
+      "frozen_fusion_files": 92,
+      "protected": {
+        "pre_fusion_commit": "8e6f1d10f3f1d1cac9f5d6c8bbbbda919c58d96b",
+        "matched_git_blobs": 156,
+        "first_seal_sha256": "639490042e21e183b05f667868a119e5c32a80eff766a04df0451d174c6df9fc",
+        "sealed_database_expected": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+        "observed_database_sha256": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+        "forecasts": 180,
+        "fixtures": 18,
+        "prior": {
+          "pre_pfo_commit": "6e1820411db154bbaf85642e40a504ee9aa40e02",
+          "original_tracked_files_matched": 127,
+          "j_private_files": 45,
+          "j_private_bytes": 434107,
+          "g_private_check": "17 isolated copies, 114572 bytes, matched the anchored capture manifest.",
+          "original_observatory": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+          "bundesliga_observatory": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4",
+          "bundesliga_sqlite": "173512feb6bec2f4dfbda011461f8427770109292f5d6a31d45813fe56558a0c",
+          "dynamic_lab_result": "e489b748e8f3f6a75fc7f2d6137aed316375c5a5c3480d9b303b20f099a5ab3f",
+          "provider_center_receipt": "dcf67a4b6e47a980eb2c2c922b71bca2fd9e9543ea0bde803e4b230d25ed0ac9"
+        }
+      }
+    }
+  }
+}

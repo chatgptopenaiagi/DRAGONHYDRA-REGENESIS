@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "observed_utc": "2026-12-06T20:59:39.585776+00:00",
+  "mission": "DHR-CMD-001",
+  "definition_sha256": "40876bc6f57a24044c15822ba65c9c974402e35430e61fa690256d934e1cfce0",
+  "exact": {
+    "A": "3/16",
+    "B": "7/16"
+  },
+  "routing": {
+    "intent": "implementation",
+    "engineering_owner": "current Codex chat",
+    "can_execute_model_output": false,
+    "reason": "Primary engineering task",
+    "engine": "current Codex chat",
+    "acceptance": [
+      "compile",
+      "exact reference",
+      "regression tests"
+    ]
+  },
+  "compiled": {
+    "values": {
+      "A": 0.1875,
+      "B": 0.4375
+    },
+    "resources": {
+      "exit": 0,
+      "timed_out": false,
+      "elapsed_s": 4.454,
+      "cpu_s": 3.062,
+      "peak_sampled_rss_bytes": 178450432,
+      "samples": 44,
+      "device_first_used_mib": null,
+      "device_peak_used_mib": null,
+      "output_bound_exceeded": false
+    },
+    "source_sha256": "9cea276fb100abd74e3d54d5e7887a7d81216aaa20adfe61780f727f2a4dfe7f",
+    "verified": true
+  },
+  "anaconda_gram": [
+    [
+      12,
+      4
+    ],
+    [
+      4,
+      28
+    ]
+  ],
+  "qwen_observation_sha256": "d66c447b1b4ea5c87e5a3e3c12028ca2de7c02ddcc4e84e60611ea557992a9ad",
+  "shortcut": "1/16",
+  "shortcut_rejected": true,
+  "delta": "1/4",
+  "denied": {
+    "NETWORK": true,
+    "RELEASE": true,
+    "DESTRUCTIVE": true,
+    "PRIVILEGED": true,
+    "unknown": true
+  },
+  "stale_rejected": true,
+  "rollback_verified": true,
+  "history": [
+    {
+      "seq": 1,
+      "action": "open",
+      "state": "applied",
+      "before_sha256": "absent",
+      "after_sha256": "872068ebf76cc30d46645a59e2c95d7a6fbead00d38413d6a7d4f53fa849a058",
+      "undo_of": null,
+      "utc": "2026-12-06T20:59:39.523263+00:00"
+    },
+    {
+      "seq": 2,
+      "action": "verified",
+      "state": "applied",
+      "before_sha256": "872068ebf76cc30d46645a59e2c95d7a6fbead00d38413d6a7d4f53fa849a058",
+      "after_sha256": "f18fa314cdc4d389a3fcab375f084eaa3ad2575e738fa1babc2257e13a9ec37c",
+      "undo_of": null,
+      "utc": "2026-12-06T20:59:39.548457+00:00"
+    },
+    {
+      "seq": 3,
+      "action": "rollback",
+      "state": "applied",
+      "before_sha256": "f18fa314cdc4d389a3fcab375f084eaa3ad2575e738fa1babc2257e13a9ec37c",
+      "after_sha256": "872068ebf76cc30d46645a59e2c95d7a6fbead00d38413d6a7d4f53fa849a058",
+      "undo_of": 2,
+      "utc": "2026-12-06T20:59:39.582076+00:00"
+    }
+  ],
+  "ledger_path": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\experiment-0519ce727b704319813e973882d5c302\\journal\\history.sqlite3",
+  "status": "verified"
+}

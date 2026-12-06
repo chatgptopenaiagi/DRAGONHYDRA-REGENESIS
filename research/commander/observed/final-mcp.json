@@ -1,0 +1,87 @@
+{
+  "observed_utc": "2026-12-06T21:00:07.795399+00:00",
+  "status": "verified",
+  "science": {
+    "protocol": "2025-11-25",
+    "tools": [
+      "artifact",
+      "instruments",
+      "statistics",
+      "verify_experiment"
+    ],
+    "calls": [
+      {
+        "tool": "statistics",
+        "input": {},
+        "success": true,
+        "value": {
+          "n": 5,
+          "mean": 3,
+          "var_sample": 2.5,
+          "var_pop": 2,
+          "sd_sample": 1.5811388300841898,
+          "sd_pop": 1.4142135623730951
+        }
+      }
+    ]
+  },
+  "commander": {
+    "protocol": "2025-11-25",
+    "tools": [
+      "localai_capabilities",
+      "model_receipt",
+      "reference_result",
+      "verify_gaussian_square"
+    ],
+    "calls": [
+      {
+        "tool": "reference_result",
+        "input": {
+          "task": "association"
+        },
+        "success": true,
+        "value": {
+          "A": "3/16",
+          "B": "7/16"
+        }
+      },
+      {
+        "tool": "model_receipt",
+        "input": {
+          "probe": "descriptive"
+        },
+        "success": true,
+        "value": {
+          "observed_utc": "2026-12-06T20:32:41.769866+00:00",
+          "experiment": "descriptive",
+          "answer": {
+            "n": 5,
+            "mean": 3.0,
+            "v": 2.0,
+            "sd": 1.4142135624
+          },
+          "resources": {
+            "wall_s": 7.0145,
+            "server_cpu_delta_s": 23.2344,
+            "rss_peak_bytes": 16735576064,
+            "samples": 15,
+            "device_memory_observed_mib": [
+              3036.0,
+              3085.0
+            ],
+            "device_utilization_peak_pct": 81.0
+          },
+          "status": "verified"
+        }
+      },
+      {
+        "tool": "reference_result",
+        "input": {
+          "task": "execute"
+        },
+        "success": false,
+        "value": null
+      }
+    ]
+  }
+}
