@@ -1,0 +1,1241 @@
+{
+  "id": "DHR-BL-001",
+  "recorded_at": "2026-12-06T16:22:59.713729+00:00",
+  "preregistration_commit": "10c4d2a80ded36b785f758be8479846774ee731c",
+  "implementation_commit": "d52c0ffd3ff3a01c0438af76d79f4d41fbe18b2d",
+  "tests": {
+    "checkpoint": 72,
+    "new": 27,
+    "failures": 0,
+    "skips": 0
+  },
+  "entry_point_runs": [
+    {
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Research.ps1",
+        "show"
+      ],
+      "exit": 0,
+      "elapsed_ns": 531560700,
+      "stdout_sha256": "4fad45ba2299027f11673397c23671508139baefaf1c7312ca727abb3eb13d93",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Research.ps1",
+        "test"
+      ],
+      "exit": 0,
+      "elapsed_ns": 905903800,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "03cd9294330c0cfd4df9de86dd4525515f625a1cd4a662affc4374f0eb4d939f"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Research.ps1",
+        "verify"
+      ],
+      "exit": 0,
+      "elapsed_ns": 788897500,
+      "stdout_sha256": "03fe7c96d0bfcf6d532087fb7838ff4035785a10d4ceecfd572f95e6211eccd1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Research.ps1",
+        "replay"
+      ],
+      "exit": 0,
+      "elapsed_ns": 801034400,
+      "stdout_sha256": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Research.ps1",
+        "replay"
+      ],
+      "exit": 0,
+      "elapsed_ns": 757433500,
+      "stdout_sha256": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Research.ps1",
+        "build"
+      ],
+      "exit": 0,
+      "elapsed_ns": 825176400,
+      "stdout_sha256": "5aace521df9d435a179a2a29d06c31ca1eae26b3e9ef3aa89f57ab56caeee4a4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "metrics": {
+    "bootstrap": {
+      "block_weeks": 2,
+      "first_week": "2019-01-14",
+      "intervals": {
+        "coverage": {
+          "defined": 2000,
+          "estimate": 0.6274509803921569,
+          "high": 0.7000170068027209,
+          "low": 0.5373065229408513
+        },
+        "frequency_brier": {
+          "defined": 2000,
+          "estimate": -0.03576916809767231,
+          "high": -0.0009723487522078715,
+          "low": -0.06810982690439198
+        },
+        "frequency_log_loss": {
+          "defined": 2000,
+          "estimate": -0.04873440792598046,
+          "high": -0.0017398085109302883,
+          "low": -0.09203744853185171
+        },
+        "selection_brier": {
+          "defined": 2000,
+          "estimate": 0.04118565955805187,
+          "high": 0.07999881022546321,
+          "low": 0.005792903339194799
+        },
+        "selection_log_loss": {
+          "defined": 2000,
+          "estimate": 0.05698821506138363,
+          "high": 0.11179179174539713,
+          "low": 0.007826071667073999
+        },
+        "uniform_brier": {
+          "defined": 2000,
+          "estimate": -0.0510371309276502,
+          "high": 0.010921427009328542,
+          "low": -0.10415639540114593
+        },
+        "uniform_log_loss": {
+          "defined": 2000,
+          "estimate": -0.07126202974660052,
+          "high": 0.018315266435140514,
+          "low": -0.14738912519680142
+        }
+      },
+      "last_week": "2019-05-13",
+      "replicates": 2000,
+      "seed": 201819,
+      "weeks": 18
+    },
+    "coverage": 0.6274509803921569,
+    "exploratory": [
+      {
+        "coverage": 0.3202614379084967,
+        "fixture_set_sha256": "765b2a020ae8a80eed5f2a211ef516918d16ab8637c7365ef78f3510d97564f9",
+        "models": {
+          "elo": {
+            "brier": 0.6097959047671031,
+            "log_loss": 1.0193060680322719
+          },
+          "ensemble": {
+            "brier": 0.609101505521362,
+            "log_loss": 1.0176344656776308
+          },
+          "frequency": {
+            "brier": 0.6510205728687475,
+            "log_loss": 1.0747081096445152
+          },
+          "poisson": {
+            "brier": 0.6093681364782525,
+            "log_loss": 1.0171436361375175
+          },
+          "uniform": {
+            "brier": 0.6666666666666667,
+            "log_loss": 1.0986122886681098
+          }
+        },
+        "n": 49,
+        "threshold": 0.05
+      },
+      {
+        "coverage": 0.8758169934640523,
+        "fixture_set_sha256": "292573ad4316f4352be0d40812a96e4fe7044c9c661bf0d22f18785ba17338fb",
+        "models": {
+          "elo": {
+            "brier": 0.6069702453015163,
+            "log_loss": 1.0148799655490615
+          },
+          "ensemble": {
+            "brier": 0.5995182887634195,
+            "log_loss": 1.0050028605333052
+          },
+          "frequency": {
+            "brier": 0.6572515970809512,
+            "log_loss": 1.0847674489539083
+          },
+          "poisson": {
+            "brier": 0.5976947461205567,
+            "log_loss": 1.001922529372314
+          },
+          "uniform": {
+            "brier": 0.6666666666666667,
+            "log_loss": 1.0986122886681098
+          }
+        },
+        "n": 134,
+        "threshold": 0.15
+      },
+      {
+        "coverage": 0.9738562091503268,
+        "fixture_set_sha256": "9329950e92552de11e57500c8f87958ae451ebffa6b8c17394ca60a2b83091ef",
+        "models": {
+          "elo": {
+            "brier": 0.5873891025060954,
+            "log_loss": 0.9878602866069203
+          },
+          "ensemble": {
+            "brier": 0.5750822795398572,
+            "log_loss": 0.9713278353161651
+          },
+          "frequency": {
+            "brier": 0.6481345168235692,
+            "log_loss": 1.0711477562606813
+          },
+          "poisson": {
+            "brier": 0.5700233988063839,
+            "log_loss": 0.9635162713622214
+          },
+          "uniform": {
+            "brier": 0.6666666666666667,
+            "log_loss": 1.0986122886681098
+          }
+        },
+        "n": 149,
+        "threshold": 0.2
+      }
+    ],
+    "gates": {
+      "complete": true,
+      "coverage": false,
+      "frequency_brier": true,
+      "frequency_log_loss": true,
+      "selection_brier": false,
+      "selection_log_loss": false,
+      "size": true,
+      "uniform_brier": false,
+      "uniform_log_loss": false
+    },
+    "issued_scheduled": 96,
+    "missing": 0,
+    "numerical_bar_passed": false,
+    "populations": {
+      "all": {
+        "fixture_set_sha256": "586398d51fb8f551990eb7e6f964c7b4c676667ff66ed6bf843de4174826779c",
+        "models": {
+          "elo": {
+            "brier": 0.5850836542757177,
+            "calibration": {
+              "Away": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.11764705882352941,
+                    "mean_p": 0.17296580028459216,
+                    "n": 17
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.2830188679245283,
+                    "mean_p": 0.30077619507176695,
+                    "n": 106
+                  },
+                  {
+                    "bin": 2,
+                    "frequency": 0.5666666666666667,
+                    "mean_p": 0.452634505142151,
+                    "n": 30
+                  }
+                ],
+                "ece": 0.04080823613190088
+              },
+              "Draw": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.0,
+                    "mean_p": 0.185590605185908,
+                    "n": 1
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.23026315789473684,
+                    "mean_p": 0.24490631851514336,
+                    "n": 152
+                  }
+                ],
+                "ece": 0.015760464179658165
+              },
+              "Home": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.0,
+                    "mean_p": 0.1860056444738391,
+                    "n": 1
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.23728813559322035,
+                    "mean_p": 0.3401645024572168,
+                    "n": 59
+                  },
+                  {
+                    "bin": 2,
+                    "frequency": 0.5697674418604651,
+                    "mean_p": 0.49385344150734733,
+                    "n": 86
+                  },
+                  {
+                    "bin": 3,
+                    "frequency": 0.8571428571428571,
+                    "mean_p": 0.6371158978172721,
+                    "n": 7
+                  }
+                ],
+                "ece": 0.09362420937971802
+              }
+            },
+            "log_loss": 0.9845823196538661,
+            "macro_ece": 0.05006430323042569
+          },
+          "ensemble": {
+            "brier": 0.5744438761809635,
+            "calibration": {
+              "Away": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.15384615384615385,
+                    "mean_p": 0.15524285482060923,
+                    "n": 26
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.26506024096385544,
+                    "mean_p": 0.295548234421507,
+                    "n": 83
+                  },
+                  {
+                    "bin": 2,
+                    "frequency": 0.5348837209302325,
+                    "mean_p": 0.46065035659510956,
+                    "n": 43
+                  },
+                  {
+                    "bin": 3,
+                    "frequency": 0.0,
+                    "mean_p": 0.6006496371581301,
+                    "n": 1
+                  }
+                ],
+                "ece": 0.04156537245679306
+              },
+              "Draw": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.0,
+                    "mean_p": 0.1804080141589282,
+                    "n": 13
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.25,
+                    "mean_p": 0.23808401130984466,
+                    "n": 140
+                  }
+                ],
+                "ece": 0.026232304579658916
+              },
+              "Home": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.0,
+                    "mean_p": 0.17881241082751653,
+                    "n": 1
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.22580645161290322,
+                    "mean_p": 0.3209413457661752,
+                    "n": 62
+                  },
+                  {
+                    "bin": 2,
+                    "frequency": 0.5671641791044776,
+                    "mean_p": 0.4945549323935333,
+                    "n": 67
+                  },
+                  {
+                    "bin": 3,
+                    "frequency": 0.7391304347826086,
+                    "mean_p": 0.6580497939473827,
+                    "n": 23
+                  }
+                ],
+                "ece": 0.08370490272662642
+              }
+            },
+            "log_loss": 0.9703620438601243,
+            "macro_ece": 0.05050085992102613
+          },
+          "frequency": {
+            "brier": 0.6450047773184,
+            "calibration": {
+              "Away": {
+                "bins": [
+                  {
+                    "bin": 1,
+                    "frequency": 0.3202614379084967,
+                    "mean_p": 0.3172184319348677,
+                    "n": 153
+                  }
+                ],
+                "ece": 0.0030430059736289983
+              },
+              "Draw": {
+                "bins": [
+                  {
+                    "bin": 1,
+                    "frequency": 0.22875816993464052,
+                    "mean_p": 0.24383598397865477,
+                    "n": 153
+                  }
+                ],
+                "ece": 0.01507781404401426
+              },
+              "Home": {
+                "bins": [
+                  {
+                    "bin": 2,
+                    "frequency": 0.45098039215686275,
+                    "mean_p": 0.43894558408647755,
+                    "n": 153
+                  }
+                ],
+                "ece": 0.012034808070385206
+              }
+            },
+            "log_loss": 1.0665188794829017,
+            "macro_ece": 0.010051876029342821
+          },
+          "poisson": {
+            "brier": 0.5718597467881447,
+            "calibration": {
+              "Away": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.1111111111111111,
+                    "mean_p": 0.13636397224548846,
+                    "n": 36
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.29411764705882354,
+                    "mean_p": 0.2983904260063748,
+                    "n": 68
+                  },
+                  {
+                    "bin": 2,
+                    "frequency": 0.5,
+                    "mean_p": 0.4823323124643901,
+                    "n": 44
+                  },
+                  {
+                    "bin": 3,
+                    "frequency": 0.6,
+                    "mean_p": 0.6253722303446789,
+                    "n": 5
+                  }
+                ],
+                "ece": 0.013750924003668615
+              },
+              "Draw": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.15789473684210525,
+                    "mean_p": 0.1706165994107386,
+                    "n": 38
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.25217391304347825,
+                    "mean_p": 0.23877695424167716,
+                    "n": 115
+                  }
+                ],
+                "ece": 0.013229287841929355
+              },
+              "Home": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.14285714285714285,
+                    "mean_p": 0.18023543223763003,
+                    "n": 7
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.23333333333333334,
+                    "mean_p": 0.31052639742664745,
+                    "n": 60
+                  },
+                  {
+                    "bin": 2,
+                    "frequency": 0.5555555555555556,
+                    "mean_p": 0.5031895008056911,
+                    "n": 54
+                  },
+                  {
+                    "bin": 3,
+                    "frequency": 0.7142857142857143,
+                    "mean_p": 0.6824386684138565,
+                    "n": 28
+                  },
+                  {
+                    "bin": 4,
+                    "frequency": 1.0,
+                    "mean_p": 0.833584246203469,
+                    "n": 4
+                  }
+                ],
+                "ece": 0.060643000832373076
+              }
+            },
+            "log_loss": 0.9667849946031929,
+            "macro_ece": 0.029207737559323682
+          },
+          "uniform": {
+            "brier": 0.6666666666666667,
+            "calibration": {
+              "Away": {
+                "bins": [
+                  {
+                    "bin": 1,
+                    "frequency": 0.3202614379084967,
+                    "mean_p": 0.3333333333333333,
+                    "n": 153
+                  }
+                ],
+                "ece": 0.01307189542483661
+              },
+              "Draw": {
+                "bins": [
+                  {
+                    "bin": 1,
+                    "frequency": 0.22875816993464052,
+                    "mean_p": 0.3333333333333333,
+                    "n": 153
+                  }
+                ],
+                "ece": 0.1045751633986928
+              },
+              "Home": {
+                "bins": [
+                  {
+                    "bin": 1,
+                    "frequency": 0.45098039215686275,
+                    "mean_p": 0.3333333333333333,
+                    "n": 153
+                  }
+                ],
+                "ece": 0.11764705882352944
+              }
+            },
+            "log_loss": 1.0986122886681098,
+            "macro_ece": 0.07843137254901962
+          }
+        },
+        "n": 153
+      },
+      "rejected": {
+        "fixture_set_sha256": "2a65d051080cb3571798a0411c8f86c5c08c31919b60d46ff9481ca6abffa1f5",
+        "models": {
+          "elo": {
+            "brier": 0.5319168116153679,
+            "calibration": {
+              "Away": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.0,
+                    "mean_p": 0.17297768886015355,
+                    "n": 12
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.2647058823529412,
+                    "mean_p": 0.2988675179489761,
+                    "n": 34
+                  },
+                  {
+                    "bin": 2,
+                    "frequency": 0.8181818181818182,
+                    "mean_p": 0.44396141582863247,
+                    "n": 11
+                  }
+                ],
+                "ece": 0.12901144390301883
+              },
+              "Draw": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.0,
+                    "mean_p": 0.185590605185908,
+                    "n": 1
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.21428571428571427,
+                    "mean_p": 0.24292942653634494,
+                    "n": 56
+                  }
+                ],
+                "ece": 0.03139716651265308
+              },
+              "Home": {
+                "bins": [
+                  {
+                    "bin": 1,
+                    "frequency": 0.15,
+                    "mean_p": 0.3378329295997235,
+                    "n": 20
+                  },
+                  {
+                    "bin": 2,
+                    "frequency": 0.59375,
+                    "mean_p": 0.5042914092034942,
+                    "n": 32
+                  },
+                  {
+                    "bin": 3,
+                    "frequency": 1.0,
+                    "mean_p": 0.6391148743141007,
+                    "n": 5
+                  }
+                ],
+                "ece": 0.1477852478230202
+              }
+            },
+            "log_loss": 0.911249076873922,
+            "macro_ece": 0.10273128607956404
+          },
+          "ensemble": {
+            "brier": 0.505078554820034,
+            "calibration": {
+              "Away": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.1,
+                    "mean_p": 0.15191601362254553,
+                    "n": 20
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.2,
+                    "mean_p": 0.2686118890358157,
+                    "n": 15
+                  },
+                  {
+                    "bin": 2,
+                    "frequency": 0.5909090909090909,
+                    "mean_p": 0.471439406554043,
+                    "n": 22
+                  }
+                ],
+                "ece": 0.08238301164560001
+              },
+              "Draw": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.0,
+                    "mean_p": 0.17989695803133168,
+                    "n": 12
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.26666666666666666,
+                    "mean_p": 0.2305981876958027,
+                    "n": 45
+                  }
+                ],
+                "ece": 0.0663481587730677
+              },
+              "Home": {
+                "bins": [
+                  {
+                    "bin": 1,
+                    "frequency": 0.17391304347826086,
+                    "mean_p": 0.295486641053965,
+                    "n": 23
+                  },
+                  {
+                    "bin": 2,
+                    "frequency": 0.5625,
+                    "mean_p": 0.5177962548873558,
+                    "n": 16
+                  },
+                  {
+                    "bin": 3,
+                    "frequency": 0.7777777777777778,
+                    "mean_p": 0.6635677601498289,
+                    "n": 18
+                  }
+                ],
+                "ece": 0.09767075409379967
+              }
+            },
+            "log_loss": 0.874381892177794,
+            "macro_ece": 0.08213397483748913
+          },
+          "frequency": {
+            "brier": 0.6342360589718098,
+            "calibration": {
+              "Away": {
+                "bins": [
+                  {
+                    "bin": 1,
+                    "frequency": 0.3157894736842105,
+                    "mean_p": 0.31638228916652533,
+                    "n": 57
+                  }
+                ],
+                "ece": 0.0005928154823148235
+              },
+              "Draw": {
+                "bins": [
+                  {
+                    "bin": 1,
+                    "frequency": 0.21052631578947367,
+                    "mean_p": 0.24369008812972537,
+                    "n": 57
+                  }
+                ],
+                "ece": 0.033163772340251696
+              },
+              "Home": {
+                "bins": [
+                  {
+                    "bin": 2,
+                    "frequency": 0.47368421052631576,
+                    "mean_p": 0.4399276227037493,
+                    "n": 57
+                  }
+                ],
+                "ece": 0.033756587822566464
+              }
+            },
+            "log_loss": 1.0504080797109665,
+            "macro_ece": 0.022504391881710994
+          },
+          "poisson": {
+            "brier": 0.495406492476043,
+            "calibration": {
+              "Away": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.08,
+                    "mean_p": 0.12099585753851373,
+                    "n": 25
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.25,
+                    "mean_p": 0.24926829311116075,
+                    "n": 8
+                  },
+                  {
+                    "bin": 2,
+                    "frequency": 0.55,
+                    "mean_p": 0.5111995864269409,
+                    "n": 20
+                  },
+                  {
+                    "bin": 3,
+                    "frequency": 0.75,
+                    "mean_p": 0.6286232854403129,
+                    "n": 4
+                  }
+                ],
+                "ece": 0.04021517935567526
+              },
+              "Draw": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.14285714285714285,
+                    "mean_p": 0.16585407801062502,
+                    "n": 28
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.27586206896551724,
+                    "mean_p": 0.2288900417191544,
+                    "n": 29
+                  }
+                ],
+                "ece": 0.035194789025298656
+              },
+              "Home": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.2,
+                    "mean_p": 0.1780953042568834,
+                    "n": 5
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.2,
+                    "mean_p": 0.2681887420421642,
+                    "n": 20
+                  },
+                  {
+                    "bin": 2,
+                    "frequency": 0.2857142857142857,
+                    "mean_p": 0.5489655508465557,
+                    "n": 7
+                  },
+                  {
+                    "bin": 3,
+                    "frequency": 0.7619047619047619,
+                    "mean_p": 0.691876178539398,
+                    "n": 21
+                  },
+                  {
+                    "bin": 4,
+                    "frequency": 1.0,
+                    "mean_p": 0.833584246203469,
+                    "n": 4
+                  }
+                ],
+                "ece": 0.09565474458497407
+              }
+            },
+            "log_loss": 0.85992919030499,
+            "macro_ece": 0.05702157098864933
+          },
+          "uniform": {
+            "brier": 0.6666666666666667,
+            "calibration": {
+              "Away": {
+                "bins": [
+                  {
+                    "bin": 1,
+                    "frequency": 0.3157894736842105,
+                    "mean_p": 0.3333333333333333,
+                    "n": 57
+                  }
+                ],
+                "ece": 0.017543859649122806
+              },
+              "Draw": {
+                "bins": [
+                  {
+                    "bin": 1,
+                    "frequency": 0.21052631578947367,
+                    "mean_p": 0.3333333333333333,
+                    "n": 57
+                  }
+                ],
+                "ece": 0.12280701754385964
+              },
+              "Home": {
+                "bins": [
+                  {
+                    "bin": 1,
+                    "frequency": 0.47368421052631576,
+                    "mean_p": 0.3333333333333333,
+                    "n": 57
+                  }
+                ],
+                "ece": 0.14035087719298245
+              }
+            },
+            "log_loss": 1.0986122886681098,
+            "macro_ece": 0.0935672514619883
+          }
+        },
+        "n": 57
+      },
+      "retained": {
+        "fixture_set_sha256": "2f3dc5772c764ee12fb91c61d5ba9043bd1f119c8b8eac80419d0387edf545a2",
+        "models": {
+          "elo": {
+            "brier": 0.6166514671053004,
+            "calibration": {
+              "Away": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.4,
+                    "mean_p": 0.17293726770324477,
+                    "n": 5
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.2916666666666667,
+                    "mean_p": 0.301677514824196,
+                    "n": 72
+                  },
+                  {
+                    "bin": 2,
+                    "frequency": 0.42105263157894735,
+                    "mean_p": 0.45765576737629327,
+                    "n": 19
+                  }
+                ],
+                "ece": 0.026578690718494388
+              },
+              "Draw": {
+                "bins": [
+                  {
+                    "bin": 1,
+                    "frequency": 0.23958333333333334,
+                    "mean_p": 0.24605950550277575,
+                    "n": 96
+                  }
+                ],
+                "ece": 0.006476172169442407
+              },
+              "Home": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.0,
+                    "mean_p": 0.1860056444738391,
+                    "n": 1
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.28205128205128205,
+                    "mean_p": 0.34136018084567493,
+                    "n": 39
+                  },
+                  {
+                    "bin": 2,
+                    "frequency": 0.5555555555555556,
+                    "mean_p": 0.48766797916889,
+                    "n": 54
+                  },
+                  {
+                    "bin": 3,
+                    "frequency": 0.5,
+                    "mean_p": 0.6321184565752005,
+                    "n": 2
+                  }
+                ],
+                "ece": 0.06697102849464068
+              }
+            },
+            "log_loss": 1.0281239325544582,
+            "macro_ece": 0.03334196379419249
+          },
+          "ensemble": {
+            "brier": 0.6156295357390155,
+            "calibration": {
+              "Away": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.3333333333333333,
+                    "mean_p": 0.16633232548082155,
+                    "n": 6
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.27941176470588236,
+                    "mean_p": 0.3014900753154095,
+                    "n": 68
+                  },
+                  {
+                    "bin": 2,
+                    "frequency": 0.47619047619047616,
+                    "mean_p": 0.4493475423524173,
+                    "n": 21
+                  },
+                  {
+                    "bin": 3,
+                    "frequency": 0.0,
+                    "mean_p": 0.6006496371581301,
+                    "n": 1
+                  }
+                ],
+                "ece": 0.03820502517000294
+              },
+              "Draw": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.0,
+                    "mean_p": 0.18654068769008653,
+                    "n": 1
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.24210526315789474,
+                    "mean_p": 0.24162992775860137,
+                    "n": 95
+                  }
+                ],
+                "ece": 0.002413516152322465
+              },
+              "Home": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.0,
+                    "mean_p": 0.17881241082751653,
+                    "n": 1
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.2564102564102564,
+                    "mean_p": 0.33595309469901713,
+                    "n": 39
+                  },
+                  {
+                    "bin": 2,
+                    "frequency": 0.5686274509803921,
+                    "mean_p": 0.48726353710135384,
+                    "n": 51
+                  },
+                  {
+                    "bin": 3,
+                    "frequency": 0.6,
+                    "mean_p": 0.6381851156185769,
+                    "n": 5
+                  }
+                ],
+                "ece": 0.07939029468763566
+              }
+            },
+            "log_loss": 1.0273502589215078,
+            "macro_ece": 0.04000294533665369
+          },
+          "frequency": {
+            "brier": 0.6513987038366879,
+            "calibration": {
+              "Away": {
+                "bins": [
+                  {
+                    "bin": 1,
+                    "frequency": 0.3229166666666667,
+                    "mean_p": 0.317714891703571,
+                    "n": 96
+                  }
+                ],
+                "ece": 0.005201774963095707
+              },
+              "Draw": {
+                "bins": [
+                  {
+                    "bin": 1,
+                    "frequency": 0.23958333333333334,
+                    "mean_p": 0.2439226096389566,
+                    "n": 96
+                  }
+                ],
+                "ece": 0.004339276305623252
+              },
+              "Home": {
+                "bins": [
+                  {
+                    "bin": 2,
+                    "frequency": 0.4375,
+                    "mean_p": 0.4383624986574724,
+                    "n": 96
+                  }
+                ],
+                "ece": 0.0008624986574723992
+              }
+            },
+            "log_loss": 1.0760846668474882,
+            "macro_ece": 0.0034678499753971193
+          },
+          "poisson": {
+            "brier": 0.6172538665359552,
+            "calibration": {
+              "Away": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.18181818181818182,
+                    "mean_p": 0.1712915056704311,
+                    "n": 11
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.3,
+                    "mean_p": 0.30494004372573663,
+                    "n": 60
+                  },
+                  {
+                    "bin": 2,
+                    "frequency": 0.4583333333333333,
+                    "mean_p": 0.45827625082893114,
+                    "n": 24
+                  },
+                  {
+                    "bin": 3,
+                    "frequency": 0.0,
+                    "mean_p": 0.6123680099621432,
+                    "n": 1
+                  }
+                ],
+                "ece": 0.010686813033721371
+              },
+              "Draw": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.2,
+                    "mean_p": 0.18395165933105656,
+                    "n": 10
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.2441860465116279,
+                    "mean_p": 0.24211091311555116,
+                    "n": 86
+                  }
+                ],
+                "ece": 0.0035306758203336834
+              },
+              "Home": {
+                "bins": [
+                  {
+                    "bin": 0,
+                    "frequency": 0.0,
+                    "mean_p": 0.18558575218949658,
+                    "n": 2
+                  },
+                  {
+                    "bin": 1,
+                    "frequency": 0.25,
+                    "mean_p": 0.33169522511888905,
+                    "n": 40
+                  },
+                  {
+                    "bin": 2,
+                    "frequency": 0.5957446808510638,
+                    "mean_p": 0.4963717912251368,
+                    "n": 47
+                  },
+                  {
+                    "bin": 3,
+                    "frequency": 0.5714285714285714,
+                    "mean_p": 0.6541261380372322,
+                    "n": 7
+                  }
+                ],
+                "ece": 0.09258738841472657
+              }
+            },
+            "log_loss": 1.030230628405251,
+            "macro_ece": 0.03560162575626054
+          },
+          "uniform": {
+            "brier": 0.6666666666666666,
+            "calibration": {
+              "Away": {
+                "bins": [
+                  {
+                    "bin": 1,
+                    "frequency": 0.3229166666666667,
+                    "mean_p": 0.3333333333333333,
+                    "n": 96
+                  }
+                ],
+                "ece": 0.01041666666666663
+              },
+              "Draw": {
+                "bins": [
+                  {
+                    "bin": 1,
+                    "frequency": 0.23958333333333334,
+                    "mean_p": 0.3333333333333333,
+                    "n": 96
+                  }
+                ],
+                "ece": 0.09374999999999996
+              },
+              "Home": {
+                "bins": [
+                  {
+                    "bin": 1,
+                    "frequency": 0.4375,
+                    "mean_p": 0.3333333333333333,
+                    "n": 96
+                  }
+                ],
+                "ece": 0.10416666666666669
+              }
+            },
+            "log_loss": 1.0986122886681098,
+            "macro_ece": 0.06944444444444442
+          }
+        },
+        "n": 96
+      }
+    },
+    "promoted": false,
+    "rejected": 57,
+    "retained": 96,
+    "scheduled": 153,
+    "scored": 153,
+    "shadow": "absent"
+  },
+  "scientific_status": "registered numerical bar failed; no promotion",
+  "source_sha256": "82cdafdead39129669dbae0368c294ca6372291ed095813157661c263793fac4",
+  "replay_sha256": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4",
+  "artifact_sha256": {
+    "research/bundesliga/evaluation.py": "f3db638a19e62eb14d8008e355728372744df953f73f6b6f90d8a1bc4dc32c07",
+    "research/bundesliga/models.py": "0e519b1557f196be4094dc36c7c6107ff8f619d8b13baea0fa141125656d08dd",
+    "research/bundesliga/protocol.json": "ef6f738db6529315a0e009ade66261c2a0482a33585cb8eaecaaa09a9c0f3674",
+    "research/bundesliga/REGISTRY.json": "e9cb1721a1995484be731254c76e5e5dfe4c65bdcce01fd7122fe828d61c2bc9",
+    "research/bundesliga/REPORT.md": "6ef9439312234d4d6ae1965719510e1934b26bdf5eb76237ae67a1d1f7a66947",
+    "research/bundesliga/RESEARCH-BACKLOG.md": "0f08546d9390d3e67b663d42eb82f702be5089596761338fcf3ae518fddb198a",
+    "research/bundesliga/run.py": "c15b3fed3be274899f18bb748aed44630c4d52322183622047278c12e1214afb",
+    "research/bundesliga/storage.py": "e14b365a603ac8f9958d392014dbdaf7689f49f558a289d58e8790aa0b0ade22",
+    "research/bundesliga/test-log.txt": "bc64bd44fe14a514a00f53e462c27cb0c1f09faee42d5b446db6b7f4ec576134",
+    "research/bundesliga/test_research.py": "91e956257b1e18b2ccdcd37ceaf55f2f553451328c34ce43f341dc31a452e553",
+    "research/bundesliga/v1/experiment.sqlite3": "173512feb6bec2f4dfbda011461f8427770109292f5d6a31d45813fe56558a0c",
+    "research/bundesliga/v1/observatory.json": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4",
+    "research/bundesliga/v1/SHA256.json": "bd56b395e6123f3e05a5461c60a2a35bbc8665333fbacc82f29bb4aecd945f36"
+  },
+  "original_checkpoint": "f0cc1684d860429c1b6cb142dfd57e7da94ab7a1",
+  "prior_artifact_checks": 42
+}

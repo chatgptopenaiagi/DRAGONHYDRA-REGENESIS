@@ -1,0 +1,41 @@
+{
+  "id": "DHR-BL-001",
+  "version": 1,
+  "protocol_commit": "10c4d2a80ded36b785f758be8479846774ee731c",
+  "protocol_sha256": "ef6f738db6529315a0e009ade66261c2a0482a33585cb8eaecaaa09a9c0f3674",
+  "forecast_implementation": "independent Python standard library with original kernel verification and numerical primitives",
+  "private_reference_inspection": [
+    {
+      "path": "DRAGONHYDRA-REAL-FOOTBALL-VALIDATION/realfootball/models.py",
+      "sha256": "8e1093acb9def0495619feeea2c4afe80af6cf229166b4e3256c43d9a85ea2fc",
+      "finding": "Static syntax inspection identified a rating model allocating the non-draw mass and a separate score-rate interface. The registered Davidson model has a strength-dependent draw probability."
+    },
+    {
+      "path": "DRAGONHYDRA-REAL-FOOTBALL-VALIDATION/realfootball/scoring.py",
+      "sha256": "3a4d9d8785be594fd181469b89787a6b9b82a8be982c1b3b570f6f7b0d37f9e1",
+      "finding": "Static function inventory identified reliability and calendar resampling. Implementations and oracles here are independent."
+    }
+  ],
+  "rights": "Private files inspected as syntax only. No private code imported, activated or redistributed.",
+  "frozen_artifacts": {
+    "experiment.sqlite3": "173512feb6bec2f4dfbda011461f8427770109292f5d6a31d45813fe56558a0c",
+    "observatory.json": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4"
+  },
+  "tests": {
+    "checkpoint": 72,
+    "new": 27,
+    "failures": 0,
+    "skips": 0
+  },
+  "sqlite": {
+    "schema": 1,
+    "experiments": 1,
+    "fixture_receipts": 153,
+    "probability_rows": 2295,
+    "read_only_export": true
+  },
+  "duckdb": "No suitable isolated Python package or CLI found in checked locations; no Parquet or DuckDB benchmark performed.",
+  "postgres": "No known least-privilege access; unprobed in this increment.",
+  "shadow": "pending",
+  "promotion": false
+}
