@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "runner": "Strict projection: every named endpoint must be present, finite and within its own reference tolerance",
+  "experiments": [
+    {
+      "id": "descriptive-five",
+      "inputs": "definitions.json x",
+      "objective": "Distinguish sample and population dispersion",
+      "formulas": "Mean, centered sums divided by n or n-1 and square roots",
+      "expected": "definitions.json reference n through sd_pop",
+      "engines": [
+        "postgresql",
+        "sqlserver",
+        "sqlite",
+        "duckdb",
+        "scipy",
+        "r",
+        "octave"
+      ],
+      "tolerance": 1e-10
+    },
+    {
+      "id": "association-probability",
+      "inputs": "definitions.json x,y and methods",
+      "objective": "Reproduce association, discrete probability, conjugate inference, entropy and optimal forecast",
+      "formulas": "definitions.json methods; OLS with intercept; Pearson correlation; beta-binomial conjugacy",
+      "expected": "Full definitions.json reference",
+      "engines": [
+        "scipy",
+        "r",
+        "octave"
+      ],
+      "tolerance": "definitions.json"
+    },
+    {
+      "id": "calibration-eight",
+      "inputs": "fixture.csv and protocol.json",
+      "objective": "Reproduce slope and mean Brier loss including exact rational references",
+      "formulas": "mean((p-y)^2); centered OLS with intercept",
+      "expected": {
+        "brier": "1/5",
+        "ols_slope": "5/6"
+      },
+      "engines": [
+        "postgresql",
+        "sqlserver",
+        "cpp",
+        "scipy",
+        "sympy",
+        "r",
+        "octave",
+        "gretl",
+        "maxima",
+        "cuda",
+        "sqlite",
+        "duckdb"
+      ],
+      "tolerance": "protocol.json"
+    },
+    {
+      "id": "symbolic-optimum",
+      "inputs": "Symbolic p, q in [0,1]",
+      "objective": "Certify calibration optimum and integrated excess risk",
+      "formulas": "L=q*(1-p)^2+(1-q)*p^2; L(p,q)-L(q,q)=(p-q)^2",
+      "expected": {
+        "derivative_residual": 0,
+        "curvature": 2,
+        "integrated_excess_over_unit_square": "1/6"
+      },
+      "engines": [
+        "maxima",
+        "sympy"
+      ],
+      "tolerance": "exact"
+    },
+    {
+      "id": "nonlinear-uncertainty",
+      "inputs": "t=0..4, response 2*exp(t/4); Beta(6,7); fixture.csv",
+      "objective": "Fit the exponential rate by nonlinear least squares; measure log loss and posterior dispersion",
+      "formulas": "a*exp(k*t); mean negative natural log probability of observed label; ab/((a+b)^2*(a+b+1))",
+      "expected": {
+        "amplitude": 2,
+        "rate": 0.25,
+        "beta_var": "3/169",
+        "logloss": "-log(.9*.8*.3*.6*.6*.7*.2*.9)/8"
+      },
+      "engines": [
+        "scipy",
+        "r",
+        "octave"
+      ],
+      "tolerance": 0.000001
+    },
+    {
+      "id": "temporal-break",
+      "inputs": "t=1..24; y=1+t/2+(t%3-1)/10 until t=18; add 3 thereafter",
+      "objective": "Compare prediction error across an imposed level shift",
+      "formulas": "Fit intercept+slope using t<=12; freeze coefficients; report MAE t=13..18 and t=19..24, six each",
+      "expected": "Independent exact Fraction reference in bridge",
+      "engines": [
+        "gretl",
+        "python"
+      ],
+      "tolerance": 1e-10
+    },
+    {
+      "id": "translation-variance",
+      "inputs": "x=1..5 plus 1e9",
+      "objective": "Detect subtractive cancellation under a mathematically invariant translation",
+      "formulas": "mean(x^2)-mean(x)^2 versus centered population variance",
+      "expected": 2,
+      "engines": [
+        "scipy",
+        "r",
+        "octave"
+      ],
+      "tolerance": 1e-10
+    },
+    {
+      "id": "visual-risk",
+      "inputs": "unit-square expected Brier surface and eight synthetic probabilities",
+      "objective": "Inspect shape, forecast calibration, risk-coverage and per-case outcomes",
+      "formulas": "protocol.json; risk uses confidence descending, ties batched",
+      "expected": "PNG/scene and dimensions, fixture counts, components and numeric markers independently verified where available",
+      "engines": [
+        "blender",
+        "godot",
+        "labplot"
+      ],
+      "tolerance": "structural or explicit unavailable"
+    }
+  ]
+}
