@@ -1,0 +1,7 @@
+{
+  "origin": "Pavel, displayed rejection",
+  "prompt_tokens": 4272,
+  "available_context": 4096,
+  "excess": 176,
+  "attribution": "Consistent with the independently observed standard Copilot review context error; the server message supplied by Pavel had no request ID."
+}

@@ -1,0 +1,45 @@
+{
+  "observed_utc": "2026-12-06T20:50:49.921278+00:00",
+  "experiment": "post-discrepancy diagnostic on the same fixtures",
+  "pid": 38264,
+  "context": [
+    8192
+  ],
+  "rendered_tokens": 78,
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 78,
+    "total_tokens": 115,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "observed": {
+    "A": [
+      4,
+      0,
+      1,
+      0
+    ],
+    "B": [
+      0,
+      0,
+      4,
+      0
+    ]
+  },
+  "status": "contradicted",
+  "mismatched_fixtures": {
+    "A": [
+      1,
+      2,
+      4
+    ],
+    "B": [
+      1,
+      2,
+      3,
+      4
+    ]
+  }
+}

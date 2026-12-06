@@ -1,0 +1,51 @@
+{
+  "observed_utc": "2026-12-06T20:46:05.893412+00:00",
+  "localai_database_filename_extensions": {
+    ".db": 5
+  },
+  "walk_errors": [],
+  "scope": "Filename extension inventory only; contents, ownership, restorability and backup currency unverified.",
+  "localai_sdk_named_packages": [],
+  "current_sdk_package_manifests": {
+    "C:\\Users\\Administrator\\AppData\\Roaming\\npm\\node_modules\\@github\\copilot-sdk": false,
+    "C:\\Users\\Administrator\\AppData\\Roaming\\npm\\node_modules\\@openai\\codex-sdk": false,
+    "C:\\xampp\\MICROSOFT-CLI-FUSION\\node_modules\\@github\\copilot-sdk": false,
+    "C:\\xampp\\MICROSOFT-CLI-FUSION\\node_modules\\@openai\\codex-sdk": false,
+    "C:\\LocalAI\\MCP\\node_modules\\@github\\copilot-sdk": false,
+    "C:\\LocalAI\\MCP\\node_modules\\@openai\\codex-sdk": false
+  },
+  "microsoft_fusion_sources": {
+    "package.json": {
+      "sha256": "72d1fc48b8ea160e47f04693a3420b983b53021bdafd22f92cd3e8918d85338d",
+      "bytes": 185
+    },
+    "server.mjs": {
+      "sha256": "f81b53f7273239c79d0f2300aa27e423cef7df3cc7c4f79abcce726648394723",
+      "bytes": 8748
+    },
+    "tools/codex-client.py": {
+      "sha256": "266a5bcceb6dde81c833c20ba3e06d1f093b0c688a780d47d38dae9af0712960",
+      "bytes": 5595
+    },
+    "tools/copilot-test.py": {
+      "sha256": "e42a4e63f0082d35edd9a49f067ac42e068c7275930a6558ac8d950741189b57",
+      "bytes": 4244
+    },
+    "CODEX-CLIENT-RECEIPTS.json": {
+      "sha256": "ce9ffe8797d55e347848cffed357807a4357e5f1a42d07b24881df1fac2971f2",
+      "bytes": 2046
+    },
+    "MCP-RECEIPT.json": {
+      "sha256": "5559acc2ed141b69255b29b25cfa7a2f556d7eb6cefe51a7a420d5524e0973b9",
+      "bytes": 7023
+    }
+  },
+  "build_tools_environment_script": true,
+  "gpu_process": {
+    "pid": 38264,
+    "listed": true,
+    "reported_memory_mib": null,
+    "query_exit": 0
+  },
+  "registered_cli_services": "observed/discovery.json"
+}

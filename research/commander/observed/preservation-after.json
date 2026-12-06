@@ -1,0 +1,30 @@
+{
+  "prior_commit": "b4c8609612986cd2e05c1ead86ea32b33b0a642a",
+  "prior_git_blobs": 252,
+  "live_localai_source_hashes": 36,
+  "later_snapshot_hashes": 10,
+  "prior": {
+    "frozen_fusion_files": 92,
+    "protected": {
+      "pre_fusion_commit": "8e6f1d10f3f1d1cac9f5d6c8bbbbda919c58d96b",
+      "matched_git_blobs": 156,
+      "first_seal_sha256": "639490042e21e183b05f667868a119e5c32a80eff766a04df0451d174c6df9fc",
+      "sealed_database_expected": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+      "observed_database_sha256": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+      "forecasts": 180,
+      "fixtures": 18,
+      "prior": {
+        "pre_pfo_commit": "6e1820411db154bbaf85642e40a504ee9aa40e02",
+        "original_tracked_files_matched": 127,
+        "j_private_files": 45,
+        "j_private_bytes": 434107,
+        "g_private_check": "17 isolated copies, 114572 bytes, matched the anchored capture manifest.",
+        "original_observatory": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+        "bundesliga_observatory": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4",
+        "bundesliga_sqlite": "173512feb6bec2f4dfbda011461f8427770109292f5d6a31d45813fe56558a0c",
+        "dynamic_lab_result": "e489b748e8f3f6a75fc7f2d6137aed316375c5a5c3480d9b303b20f099a5ab3f",
+        "provider_center_receipt": "dcf67a4b6e47a980eb2c2c922b71bca2fd9e9543ea0bde803e4b230d25ed0ac9"
+      }
+    }
+  }
+}

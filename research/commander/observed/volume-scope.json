@@ -1,0 +1,29 @@
+{
+  "observed_utc": "2026-12-06T20:45:30.513893+00:00",
+  "host": "DESKTOP-5KFJFVE",
+  "c_device": "\\Device\\HarddiskVolume3",
+  "d_device": "\\Device\\HarddiskVolume8",
+  "workspace": "C:\\xampp\\DRAGONHYDRA-REGENESIS",
+  "write_root": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander",
+  "child_redirects": {
+    "TEMP": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\env-check",
+    "TMP": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\env-check",
+    "HOME": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\env-check",
+    "USERPROFILE": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\env-check",
+    "LOCALAPPDATA": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\env-check",
+    "APPDATA": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\env-check",
+    "XDG_CACHE_HOME": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\env-check",
+    "HF_HOME": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\env-check",
+    "CUDA_CACHE_PATH": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\env-check",
+    "COPILOT_HOME": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\env-check",
+    "LLAMA_CACHE": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\env-check",
+    "GGML_CACHE": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\env-check",
+    "DOTNET_CLI_HOME": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\env-check",
+    "CODEX_HOME": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\env-check",
+    "NUGET_PACKAGES": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\env-check",
+    "MPLCONFIGDIR": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\env-check",
+    "XDG_CONFIG_HOME": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\env-check",
+    "XDG_DATA_HOME": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\env-check"
+  },
+  "scope": "Project and child-process destinations only; no volume-wide tracing or unrelated process attestation."
+}

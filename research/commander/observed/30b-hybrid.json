@@ -1,0 +1,26 @@
+{
+  "observed_utc": "2026-12-06T20:28:36.675052+00:00",
+  "model": "Qwen3-Coder-30B-A3B-Instruct-Q4_K_M",
+  "model_sha256": "fadc3e5f8d42bf7e894a785b05082e47daee4df26680389817e2093056f088ad",
+  "requested_gpu_layers": 2,
+  "requested_context": 1024,
+  "output": null,
+  "status": "invalid_structure",
+  "resources": {
+    "exit": 0,
+    "timed_out": false,
+    "elapsed_s": 3.606,
+    "cpu_s": 3.609,
+    "peak_sampled_rss_bytes": 1124839424,
+    "samples": 35,
+    "device_first_used_mib": null,
+    "device_peak_used_mib": null,
+    "output_bound_exceeded": false
+  },
+  "timing_and_offload": [
+    "0.03.245.090 I generate: n_ctx = 1024, n_batch = 96, n_predict = 54, n_keep = 0",
+    "0.03.245.125 I common_perf_print: prompt eval time =       0.00 ms /     1 tokens (    0.00 ms per token,      inf tokens per second)",
+    "0.03.245.127 I common_perf_print:        eval time =       0.00 ms /     1 runs   (    0.00 ms per token,      inf tokens per second)"
+  ],
+  "error_categories": []
+}

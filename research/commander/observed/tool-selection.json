@@ -1,0 +1,32 @@
+[
+  {
+    "observed_utc": "2026-12-06T20:38:30.693519+00:00",
+    "task": "association",
+    "proposal": {
+      "tool": "paired_brier"
+    },
+    "reference": {
+      "A": "3/16",
+      "B": "7/16"
+    },
+    "pid": 36180,
+    "status": "verified",
+    "authority": "local fixed task and tool registry"
+  },
+  {
+    "observed_utc": "2026-12-06T20:38:33.491653+00:00",
+    "task": "spread",
+    "proposal": {
+      "tool": "descriptive_statistics"
+    },
+    "reference": {
+      "n": 5,
+      "mean": 3,
+      "v": 2,
+      "sd": 1.4142135623730951
+    },
+    "pid": 36180,
+    "status": "verified",
+    "authority": "local fixed task and tool registry"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "observed_utc": "2026-12-06T20:48:53.7118703Z",
+  "pid": 38264,
+  "started_utc": "2026-12-06T20:44:45.4595830Z",
+  "process": "llama-server",
+  "rss_bytes": 18667511808,
+  "private_bytes": 2799517696,
+  "samples": [
+    {
+      "Path": "\\\\desktop-5kfjfve\\gpu process memory(pid_38264_luid_0x00000000_0x0000a3a0_phys_0)\\dedicated usage",
+      "CookedValue": 1984696320
+    },
+    {
+      "Path": "\\\\desktop-5kfjfve\\gpu process memory(pid_38264_luid_0x00000000_0x0000a3a0_phys_0)\\shared usage",
+      "CookedValue": 102760448
+    }
+  ],
+  "scope": "Windows per-process GPU memory for this PID and instant; no throughput attribution."
+}

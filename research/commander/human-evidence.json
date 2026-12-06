@@ -1,0 +1,34 @@
+{
+  "origin": "Pavel, direct human-executed local inference",
+  "evidence_date": "2026-12-06",
+  "api": "http://127.0.0.1:18080/v1",
+  "alias": "qwen3-coder-local",
+  "runtime": "llama-b10665",
+  "observed_pid": 36180,
+  "inputs": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "mean": 3,
+  "population_variance": 2,
+  "population_sd": "sqrt(2)",
+  "prompt_tokens": 28,
+  "completion_tokens": 454,
+  "total_tokens": 482,
+  "prompt_seconds": 1.735501,
+  "generation_seconds": 27.423594,
+  "generation_tokens_s": 16.5186226,
+  "gpu_after": {
+    "gpu": "NVIDIA RTX 3050",
+    "driver": "621.40",
+    "cuda_umd": "13.5",
+    "temperature_C": 48,
+    "memory_used_mib": 3027,
+    "memory_total_mib": 6144,
+    "power_W": 24
+  },
+  "scope": "Human-reported timing and device-wide after-inference snapshot; raw response not provided."
+}

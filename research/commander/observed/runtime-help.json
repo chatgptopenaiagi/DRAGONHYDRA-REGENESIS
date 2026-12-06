@@ -1,0 +1,80 @@
+{
+  "observed_utc": "2026-12-06T20:55:10.368774+00:00",
+  "argv": [
+    "C:\\LocalAI\\runtime\\llama-b10665\\llama-server.exe",
+    "--help"
+  ],
+  "exe_sha256": "20a83f9ed723c6307749863842657da86918e8b612a3eaa44fe635d147341550",
+  "exit": 0,
+  "flags": {
+    "--agent": [
+      "-ag,   --agent, -no-ag, --no-agent      whether to enable CORS proxy and all built-in tools - do not enable in",
+      "untrusted environments (default: disabled)",
+      "note: for security reasons, this will limit --cors-origins to",
+      "localhost by default",
+      "(env: LLAMA_ARG_AGENT)"
+    ],
+    "--tools": [
+      "--tools TOOL1,TOOL2,...                 experimental: whether to enable built-in tools for AI agents - do not",
+      "enable in untrusted environments (default: no tools)",
+      "specify \"all\" to enable all tools",
+      "available tools: read_file, file_glob_search, grep_search,",
+      "exec_shell_command, write_file, edit_file, get_info",
+      "note: for security reasons, this will limit --cors-origins to",
+      "localhost by default",
+      "(env: LLAMA_ARG_TOOLS)"
+    ],
+    "--tools-runtime": [
+      "--tools-runtime OPTION                  experimental: run tools in a separate runtime environment (default:",
+      "none, use host environment)",
+      "available options:",
+      "'docker:<image>', 'podman:<image>': spin up a new container and reuse",
+      "it for all invocations, clean up on server exit",
+      "'docker-container:<id>', 'podman-container:<id>': use an existing",
+      "container by ID, won't stop on server exit",
+      "'ssh:<target>': run tools on a remote POSIX host over SSH, key-based",
+      "auth and a trusted host key are required",
+      "",
+      "(env: LLAMA_ARG_TOOLS_RUNTIME)"
+    ],
+    "--mcp-servers-config": [
+      "--mcp-servers-config PATH               experimental: path to JSON file with MCP server definitions",
+      "(Cursor-compatible format) - do not enable in untrusted environments",
+      "(default: none)",
+      "note: for security reasons, this will limit --cors-origins to",
+      "localhost by default",
+      "(env: LLAMA_ARG_MCP_SERVERS_CONFIG)"
+    ],
+    "--mcp-servers-json": [
+      "--mcp-servers-json JSON                 experimental: inline JSON with MCP server definitions",
+      "(Cursor-compatible format) - do not enable in untrusted environments",
+      "(default: none)",
+      "note: for security reasons, this will limit --cors-origins to",
+      "localhost by default",
+      "(env: LLAMA_ARG_MCP_SERVERS_JSON)"
+    ],
+    "--cors-origins": [
+      "--cors-origins ORIGINS                  comma-separated list of allowed origins for CORS (default: *)",
+      "if set to special value 'localhost', reflect the Origin header only if",
+      "it is localhost",
+      "(env: LLAMA_ARG_CORS_ORIGINS)"
+    ]
+  },
+  "version_exit": 0,
+  "version_lines": [
+    "version: 0.3.0-dev (build 10665, commit ca3d5a3e1)",
+    "built with Clang 20.1.8 for Windows x86_64"
+  ],
+  "pid": 38264,
+  "explicit_cli_switches": {
+    "--agent": false,
+    "--tools": false,
+    "--tools-runtime": false,
+    "--mcp-servers-config": false,
+    "--mcp-servers-json": false,
+    "--cors-origins": false,
+    "-ag": false
+  },
+  "cors_proxy_enabled": false,
+  "source": "Installed executable informational flags and read-only /props. Environment-based launch settings not independently audited."
+}

@@ -1,0 +1,269 @@
+{
+  "observed_utc": "2026-12-06T20:40:48.569587+00:00",
+  "tested_commit": "b4c8609612986cd2e05c1ead86ea32b33b0a642a",
+  "total_checks": 281,
+  "commands": [
+    {
+      "name": "InstrumentCenter test",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\InstrumentCenter.ps1",
+        "test"
+      ],
+      "started_utc": "2026-12-06T20:40:24.770411+00:00",
+      "exit": 0,
+      "elapsed_s": 2.935,
+      "checks": 36,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "3543e08c8b0124acd36d490efb450ff84e74b8ced44301b20a377a921385c5a8"
+    },
+    {
+      "name": "Research test",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Research.ps1",
+        "test"
+      ],
+      "started_utc": "2026-12-06T20:40:27.705374+00:00",
+      "exit": 0,
+      "elapsed_s": 0.961,
+      "checks": 99,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "249ddf24ee329825bd6607d0d59c772e3942220b6ca6daee05fdee4ee1f12fe8"
+    },
+    {
+      "name": "DynamicLab test",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\DynamicLab.ps1",
+        "test"
+      ],
+      "started_utc": "2026-12-06T20:40:28.666639+00:00",
+      "exit": 0,
+      "elapsed_s": 1.212,
+      "checks": 41,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "5ca09f820ff8fdd28c087ae978205a29488aa21aa468461c109d9ccf33ff8959"
+    },
+    {
+      "name": "Prospective test",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Prospective.ps1",
+        "test"
+      ],
+      "started_utc": "2026-12-06T20:40:29.878811+00:00",
+      "exit": 0,
+      "elapsed_s": 2.354,
+      "checks": 34,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "43e6acd0f2033d91d3550397383231098637872a68009808ed6455c33c9fbfe5"
+    },
+    {
+      "name": "ProviderCenter test",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\ProviderCenter.ps1",
+        "test"
+      ],
+      "started_utc": "2026-12-06T20:40:32.232920+00:00",
+      "exit": 0,
+      "elapsed_s": 2.015,
+      "checks": 56,
+      "stdout_sha256": "e2d483eb9409426d05f1f3654bc883bd3a0ed766a07bd85195cb7cf53f56be36",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ProviderCenter smoke",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\ProviderCenter.ps1",
+        "smoke"
+      ],
+      "started_utc": "2026-12-06T20:40:34.248337+00:00",
+      "exit": 0,
+      "elapsed_s": 2.54,
+      "checks": 11,
+      "stdout_sha256": "4b4248e9605735b4be59ee661d4cebc0023455f1922ab8abf46090f183c6ec94",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ProviderCenter vault-test",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\ProviderCenter.ps1",
+        "vault-test"
+      ],
+      "started_utc": "2026-12-06T20:40:36.788004+00:00",
+      "exit": 0,
+      "elapsed_s": 1.953,
+      "checks": 4,
+      "stdout_sha256": "fa903c411acaaada3812b21872144df892eb9b258e072daa4cf000c40792331b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "Prospective verify",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Prospective.ps1",
+        "verify"
+      ],
+      "started_utc": "2026-12-06T20:40:38.740652+00:00",
+      "exit": 0,
+      "elapsed_s": 0.885,
+      "checks": 0,
+      "stdout_sha256": "ed46526f01758e20288b1d01dd3cf3950054accc3ab236b349cf76825fdf43db",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "observation": {
+        "seq": 20,
+        "head": "15028640d0a99ccf85d06c11c2710c7ccbab54407a2e83db8e62ac856c983ca5",
+        "forecasts": 18,
+        "model_records": 180,
+        "captures": 2,
+        "reconciliations": 0,
+        "pending_reconciliations": 0
+      }
+    },
+    {
+      "name": "InstrumentCenter reference",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\InstrumentCenter.ps1",
+        "reference"
+      ],
+      "started_utc": "2026-12-06T20:40:39.625784+00:00",
+      "exit": 0,
+      "elapsed_s": 0.587,
+      "checks": 0,
+      "stdout_sha256": "c6e3447385a2dc1c451561e302cd7ee732e5936f5bb3f1e49c99e67732a31b33",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "observation": {
+        "mean": 3,
+        "variance_sample": 2.5,
+        "variance_population": 2,
+        "sd_sample": 1.5811388300841898,
+        "sd_population": 1.4142135623730951
+      }
+    },
+    {
+      "name": "InstrumentCenter mcp-smoke",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\InstrumentCenter.ps1",
+        "mcp-smoke"
+      ],
+      "started_utc": "2026-12-06T20:40:40.213223+00:00",
+      "exit": 0,
+      "elapsed_s": 4.532,
+      "checks": 0,
+      "stdout_sha256": "a12ee8ae02d2c5bde3c7f9ae225aabb854dce8b524d8742043a1010bd8cb22c0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "observation": {
+        "protocol": "2025-11-25",
+        "tools": {
+          "statistics": "verified",
+          "artifact": "verified",
+          "instruments": "verified",
+          "verify_experiment": "verified"
+        },
+        "invalid_artifact_rejected": true
+      }
+    },
+    {
+      "name": "43-card native GUI",
+      "argv": [
+        "C:\\Users\\Administrator\\anaconda3\\python.exe",
+        "-I",
+        "-B",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\fusion\\center.py",
+        "--smoke",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\prior-ce15992c2a424db981ad8595b7c52677\\center.png"
+      ],
+      "started_utc": "2026-12-06T20:40:44.745169+00:00",
+      "exit": 0,
+      "elapsed_s": 0.888,
+      "checks": 0,
+      "stdout_sha256": "9ee8fe6e79b44d20506fe2c00688cfdd480ff51e08fbee0d04b2352cf3772180",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "Godot native interaction",
+      "argv": [
+        "C:\\Users\\Administrator\\anaconda3\\python.exe",
+        "-I",
+        "-B",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\fusion\\viewer.py",
+        "--smoke"
+      ],
+      "started_utc": "2026-12-06T20:40:45.633446+00:00",
+      "exit": 0,
+      "elapsed_s": 2.541,
+      "checks": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "original_before": {
+    "pre_fusion_commit": "8e6f1d10f3f1d1cac9f5d6c8bbbbda919c58d96b",
+    "matched_git_blobs": 156,
+    "first_seal_sha256": "639490042e21e183b05f667868a119e5c32a80eff766a04df0451d174c6df9fc",
+    "sealed_database_expected": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+    "observed_database_sha256": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+    "forecasts": 180,
+    "fixtures": 18,
+    "prior": {
+      "pre_pfo_commit": "6e1820411db154bbaf85642e40a504ee9aa40e02",
+      "original_tracked_files_matched": 127,
+      "j_private_files": 45,
+      "j_private_bytes": 434107,
+      "g_private_check": "17 isolated copies, 114572 bytes, matched the anchored capture manifest.",
+      "original_observatory": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+      "bundesliga_observatory": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4",
+      "bundesliga_sqlite": "173512feb6bec2f4dfbda011461f8427770109292f5d6a31d45813fe56558a0c",
+      "dynamic_lab_result": "e489b748e8f3f6a75fc7f2d6137aed316375c5a5c3480d9b303b20f099a5ab3f",
+      "provider_center_receipt": "dcf67a4b6e47a980eb2c2c922b71bca2fd9e9543ea0bde803e4b230d25ed0ac9"
+    }
+  },
+  "original_after": {
+    "pre_fusion_commit": "8e6f1d10f3f1d1cac9f5d6c8bbbbda919c58d96b",
+    "matched_git_blobs": 156,
+    "first_seal_sha256": "639490042e21e183b05f667868a119e5c32a80eff766a04df0451d174c6df9fc",
+    "sealed_database_expected": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+    "observed_database_sha256": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+    "forecasts": 180,
+    "fixtures": 18,
+    "prior": {
+      "pre_pfo_commit": "6e1820411db154bbaf85642e40a504ee9aa40e02",
+      "original_tracked_files_matched": 127,
+      "j_private_files": 45,
+      "j_private_bytes": 434107,
+      "g_private_check": "17 isolated copies, 114572 bytes, matched the anchored capture manifest.",
+      "original_observatory": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+      "bundesliga_observatory": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4",
+      "bundesliga_sqlite": "173512feb6bec2f4dfbda011461f8427770109292f5d6a31d45813fe56558a0c",
+      "dynamic_lab_result": "e489b748e8f3f6a75fc7f2d6137aed316375c5a5c3480d9b303b20f099a5ab3f",
+      "provider_center_receipt": "dcf67a4b6e47a980eb2c2c922b71bca2fd9e9543ea0bde803e4b230d25ed0ac9"
+    }
+  },
+  "protected_identical": true
+}

@@ -1,0 +1,24 @@
+{
+  "observed_utc": "2026-12-06T20:43:46.485952+00:00",
+  "status": "contradicted",
+  "reviewer": "direct Qwen; same weights as math probes",
+  "source_sha256": "9cea276fb100abd74e3d54d5e7887a7d81216aaa20adfe61780f727f2a4dfe7f",
+  "rendered_tokens": 274,
+  "served_context": 4096,
+  "max_completion": 96,
+  "reserve": 32,
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 274,
+    "total_tokens": 305,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "observed": {
+    "A": 0.375,
+    "B": 0.375,
+    "correct": true
+  },
+  "pid": 36180
+}

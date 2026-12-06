@@ -1,0 +1,808 @@
+{
+  "observed_utc": "2026-12-06T20:29:34.638850+00:00",
+  "roots": {
+    "C:\\LocalAI": true,
+    "C:\\AI-Workspaces": false,
+    "C:\\Codex-Projects": false,
+    "C:\\xampp\\MICROSOFT-CLI-FUSION": true,
+    "C:\\xampp\\DOT-CODEX-MIAUMIAU": true,
+    "C:\\xampp\\DRAGONHYDRA-REGENESIS": true
+  },
+  "tree": {
+    "directories": 24985,
+    "files": 246268,
+    "logical_bytes": 49123508393,
+    "excluded_subtrees": [
+      "Polymarket-Sports-Trading-Bot-master",
+      "Secrets",
+      "src\\pytorch-cuda133\\.git"
+    ],
+    "unreadable": 0,
+    "scope": "Metadata sizes; excludes protected or unrelated subtrees; compressed snapshots and duplicates count toward logical size."
+  },
+  "components": {
+    "Observer": {
+      "classification": "recovered",
+      "evidence": [
+        "Observer/LocalAI.ObserverService.cs",
+        "Tools/Test-LocalAIObserver.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Broker": {
+      "classification": "recovered",
+      "evidence": [
+        "Broker/LocalAI.BrokerService.cs",
+        "Tools/Test-LocalAIBroker.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Local Planner": {
+      "classification": "recovered",
+      "evidence": [
+        "Tools/Invoke-LocalAIEngineeringPlanner.ps1",
+        "Tools/Get-LocalAIEngineeringPlan.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Engineering Commander": {
+      "classification": "recovered",
+      "evidence": [
+        "Tools/Invoke-LocalAICommander.ps1",
+        "Tools/Get-LocalAICommanderStatus.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Credit Governor": {
+      "classification": "recovered",
+      "evidence": [
+        "Tools/Get-LocalAICreditPolicy.ps1",
+        "Tools/Resolve-LocalAIRoute.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Sentinel": {
+      "classification": "recovered",
+      "evidence": [
+        "Sentinel/LocalAI.SentinelService.cs",
+        "Tools/Test-LocalAISentinel.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Mission registry": {
+      "classification": "recovered",
+      "evidence": [
+        "Tools/Get-LocalAIEngineeringMission.ps1",
+        "Tools/New-LocalAIEngineeringMission.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Task queue": {
+      "classification": "recovered",
+      "evidence": [
+        "Tools/Get-LocalAITaskQueue.ps1",
+        "Tools/New-LocalAITaskBatch.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Codex workers": {
+      "classification": "recovered",
+      "evidence": [
+        "Tools/Start-LocalAICodexWorkers.ps1",
+        "Tools/Get-LocalAIWorkerStatus.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Phase 9A Action Contract": {
+      "classification": "recovered",
+      "evidence": [
+        "Phase9/LocalAI.Action.Common.ps1",
+        "Tools/New-LocalAIAction.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Phase 9B Read-Only Executor": {
+      "classification": "recovered",
+      "evidence": [
+        "Phase9/LocalAI.ReadOnlyExecutor.Common.ps1",
+        "Tools/Invoke-LocalAIReadOnlyAction.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Phase 9C Policy Engine": {
+      "classification": "recovered",
+      "evidence": [
+        "Phase9/LocalAI.PolicyEngine.Common.ps1",
+        "Tools/Evaluate-LocalAIAction.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Phase 9D Write Executor": {
+      "classification": "recovered",
+      "evidence": [
+        "Phase9/LocalAI.SandboxWrite.Common.ps1",
+        "Tools/Invoke-LocalAISandboxWriteAction.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Rollback ledger": {
+      "classification": "recovered",
+      "evidence": [
+        "Tools/Undo-LocalAISandboxWriteAction.ps1",
+        "Tools/Get-LocalAISandboxRollback.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Stale-write protection": {
+      "classification": "recovered",
+      "evidence": [
+        "Phase9/LocalAI.SandboxWrite.Common.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Golden Baseline comparator": {
+      "classification": "recovered",
+      "evidence": [
+        "Tools/New-LocalAIGoldenBaseline2.ps1",
+        "Tools/Test-LocalAIDisasterRecovery.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Approval gate": {
+      "classification": "recovered",
+      "evidence": [
+        "Phase9/LocalAI.Approval.Common.ps1",
+        "Tools/Request-LocalAIActionApproval.ps1",
+        "Tools/Consume-LocalAIActionApproval.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "LocalAI MCP": {
+      "classification": "recovered",
+      "evidence": [
+        "MCP/server.mjs",
+        "MCP/bridge/Invoke-LocalAIMcpBridge.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Qwen orchestrator": {
+      "classification": "recovered",
+      "evidence": [
+        "Orchestrator/LocalAI.QwenService.cs"
+      ],
+      "original_runtime": "unverified"
+    }
+  },
+  "sources": {
+    "Observer/LocalAI.ObserverService.cs": {
+      "path": "Observer/LocalAI.ObserverService.cs",
+      "bytes": 22260,
+      "sha256": "3d57c70c7997a8694e36102c22e412f3fd54f38b54651c983054bd5a88a969ab",
+      "functions": [],
+      "referenced_identifiers": [
+        "observer_heartbeat",
+        "observer_samples",
+        "service_events"
+      ],
+      "status": "source recovered",
+      "golden_snapshot_sha256": "3d57c70c7997a8694e36102c22e412f3fd54f38b54651c983054bd5a88a969ab",
+      "manifest_matches": true,
+      "live_matches_snapshot": true
+    },
+    "Tools/Test-LocalAIObserver.ps1": {
+      "path": "Tools/Test-LocalAIObserver.ps1",
+      "bytes": 2383,
+      "sha256": "452f45014a19245709ce1c3351957d3baa21d1ff8cbe3d388f088c1ff5154f8c",
+      "functions": [
+        "Scalar"
+      ],
+      "referenced_identifiers": [
+        "observer_samples"
+      ],
+      "status": "source recovered",
+      "golden_snapshot_sha256": "452f45014a19245709ce1c3351957d3baa21d1ff8cbe3d388f088c1ff5154f8c",
+      "manifest_matches": true,
+      "live_matches_snapshot": true
+    },
+    "Broker/LocalAI.BrokerService.cs": {
+      "path": "Broker/LocalAI.BrokerService.cs",
+      "bytes": 23078,
+      "sha256": "a86f59dcf7705ae674e5cf422c707429ef7f3b7caca7d38f9c0e8166708f52cf",
+      "functions": [],
+      "referenced_identifiers": [
+        "ai_jobs",
+        "ai_messages",
+        "broker_heartbeat",
+        "observer_samples",
+        "phase_registry"
+      ],
+      "status": "source recovered",
+      "golden_snapshot_sha256": "a86f59dcf7705ae674e5cf422c707429ef7f3b7caca7d38f9c0e8166708f52cf",
+      "manifest_matches": true,
+      "live_matches_snapshot": true
+    },
+    "Tools/Test-LocalAIBroker.ps1": {
+      "path": "Tools/Test-LocalAIBroker.ps1",
+      "bytes": 2208,
+      "sha256": "fd098d741b93ffc82f2eaa0f270c79a5d526a75ff22973ba2faca33225920a2c",
+      "functions": [],
+      "referenced_identifiers": [
+        "ai_jobs",
+        "broker_heartbeat"
+      ],
+      "status": "source recovered",
+      "golden_snapshot_sha256": "fd098d741b93ffc82f2eaa0f270c79a5d526a75ff22973ba2faca33225920a2c",
+      "manifest_matches": true,
+      "live_matches_snapshot": true
+    },
+    "Tools/Invoke-LocalAIEngineeringPlanner.ps1": {
+      "path": "Tools/Invoke-LocalAIEngineeringPlanner.ps1",
+      "bytes": 21275,
+      "sha256": "40edb75340b2d6e5e8715549cc55a28ca5c6ac3dac2ab4b0784e852bdb8ca98e",
+      "functions": [
+        "Extract-JsonObject",
+        "Open-Db",
+        "Safe-ReadText"
+      ],
+      "referenced_identifiers": [
+        "engineering_missions",
+        "mission_events",
+        "mission_steps"
+      ],
+      "status": "source recovered",
+      "golden_snapshot_sha256": "40edb75340b2d6e5e8715549cc55a28ca5c6ac3dac2ab4b0784e852bdb8ca98e",
+      "manifest_matches": true,
+      "live_matches_snapshot": true
+    },
+    "Tools/Get-LocalAIEngineeringPlan.ps1": {
+      "path": "Tools/Get-LocalAIEngineeringPlan.ps1",
+      "bytes": 1962,
+      "sha256": "36ab0af3d0907993c87ae180476a6a2a191ce3b17c20babe42250783b6f7113a",
+      "functions": [],
+      "referenced_identifiers": [
+        "engineering_missions",
+        "mission_steps"
+      ],
+      "status": "source recovered",
+      "golden_snapshot_sha256": "36ab0af3d0907993c87ae180476a6a2a191ce3b17c20babe42250783b6f7113a",
+      "manifest_matches": true,
+      "live_matches_snapshot": true
+    },
+    "Tools/Invoke-LocalAICommander.ps1": {
+      "path": "Tools/Invoke-LocalAICommander.ps1",
+      "bytes": 662,
+      "sha256": "620935fbcbfe6323fb41d4f7e6f8001dea7ee384d359bfe61df5337c92bf76fa",
+      "functions": [],
+      "referenced_identifiers": [],
+      "status": "source recovered"
+    },
+    "Tools/Get-LocalAICommanderStatus.ps1": {
+      "path": "Tools/Get-LocalAICommanderStatus.ps1",
+      "bytes": 2008,
+      "sha256": "630fcb6ee22b798af68764a7828222cc982b4c5b4427dc6bd75a67f42dc34fda",
+      "functions": [],
+      "referenced_identifiers": [
+        "engineering_missions",
+        "mission_steps",
+        "phase8_registry"
+      ],
+      "status": "source recovered",
+      "golden_snapshot_sha256": "630fcb6ee22b798af68764a7828222cc982b4c5b4427dc6bd75a67f42dc34fda",
+      "manifest_matches": true,
+      "live_matches_snapshot": true
+    },
+    "Tools/Get-LocalAICreditPolicy.ps1": {
+      "path": "Tools/Get-LocalAICreditPolicy.ps1",
+      "bytes": 1082,
+      "sha256": "04d69e3957f0dcad1c6b19d13e467387dc3cf2f902b02f0b36edb15f5fcce120",
+      "functions": [],
+      "referenced_identifiers": [
+        "credit_policy"
+      ],
+      "status": "source recovered",
+      "golden_snapshot_sha256": "04d69e3957f0dcad1c6b19d13e467387dc3cf2f902b02f0b36edb15f5fcce120",
+      "manifest_matches": true,
+      "live_matches_snapshot": true
+    },
+    "Tools/Resolve-LocalAIRoute.ps1": {
+      "path": "Tools/Resolve-LocalAIRoute.ps1",
+      "bytes": 1752,
+      "sha256": "0cc4589a3d363b2b0a991aa9c62c1be0fd16d8e76beaf96a53253bdb80aed1d4",
+      "functions": [],
+      "referenced_identifiers": [],
+      "status": "source recovered",
+      "golden_snapshot_sha256": "0cc4589a3d363b2b0a991aa9c62c1be0fd16d8e76beaf96a53253bdb80aed1d4",
+      "manifest_matches": true,
+      "live_matches_snapshot": true
+    },
+    "Sentinel/LocalAI.SentinelService.cs": {
+      "path": "Sentinel/LocalAI.SentinelService.cs",
+      "bytes": 9095,
+      "sha256": "21b476bc0b86798127a9d9e0dcd54bcbb9b245a66753ba7c5a68b49713ca0747",
+      "functions": [],
+      "referenced_identifiers": [],
+      "status": "source recovered",
+      "golden_snapshot_sha256": "21b476bc0b86798127a9d9e0dcd54bcbb9b245a66753ba7c5a68b49713ca0747",
+      "manifest_matches": true,
+      "live_matches_snapshot": true
+    },
+    "Tools/Test-LocalAISentinel.ps1": {
+      "path": "Tools/Test-LocalAISentinel.ps1",
+      "bytes": 1614,
+      "sha256": "9a770d4be6269fb511b81844111a8f606119ba5491c8d6e4167ce9a041e76f3b",
+      "functions": [],
+      "referenced_identifiers": [],
+      "status": "source recovered",
+      "golden_snapshot_sha256": "9a770d4be6269fb511b81844111a8f606119ba5491c8d6e4167ce9a041e76f3b",
+      "manifest_matches": true,
+      "live_matches_snapshot": true
+    },
+    "Tools/Get-LocalAIEngineeringMission.ps1": {
+      "path": "Tools/Get-LocalAIEngineeringMission.ps1",
+      "bytes": 2476,
+      "sha256": "cde8dde2ca95b4cac1b8ec20bc2f5550e5679055cd882592c7c682a8ef523c6e",
+      "functions": [],
+      "referenced_identifiers": [
+        "engineering_missions",
+        "mission_steps"
+      ],
+      "status": "source recovered",
+      "golden_snapshot_sha256": "cde8dde2ca95b4cac1b8ec20bc2f5550e5679055cd882592c7c682a8ef523c6e",
+      "manifest_matches": true,
+      "live_matches_snapshot": true
+    },
+    "Tools/New-LocalAIEngineeringMission.ps1": {
+      "path": "Tools/New-LocalAIEngineeringMission.ps1",
+      "bytes": 2461,
+      "sha256": "5308e8ae8400eab0b35f3d6e115947f049c2fc1149833a3b33ca747dba790312",
+      "functions": [],
+      "referenced_identifiers": [
+        "engineering_missions",
+        "mission_events"
+      ],
+      "status": "source recovered",
+      "golden_snapshot_sha256": "5308e8ae8400eab0b35f3d6e115947f049c2fc1149833a3b33ca747dba790312",
+      "manifest_matches": true,
+      "live_matches_snapshot": true
+    },
+    "Tools/Get-LocalAITaskQueue.ps1": {
+      "path": "Tools/Get-LocalAITaskQueue.ps1",
+      "bytes": 1568,
+      "sha256": "2da1d17d7d2690575c36f565011da798c93e3af0b214a8b3dfb58f8b7c2dc235",
+      "functions": [],
+      "referenced_identifiers": [
+        "task_queue"
+      ],
+      "status": "source recovered",
+      "golden_snapshot_sha256": "2da1d17d7d2690575c36f565011da798c93e3af0b214a8b3dfb58f8b7c2dc235",
+      "manifest_matches": true,
+      "live_matches_snapshot": true
+    },
+    "Tools/New-LocalAITaskBatch.ps1": {
+      "path": "Tools/New-LocalAITaskBatch.ps1",
+      "bytes": 3212,
+      "sha256": "eb473640b9856bac696303be9aa1a41f34991b6a3419bc7aca7b07d2587d2c3d",
+      "functions": [],
+      "referenced_identifiers": [
+        "task_batches",
+        "task_queue"
+      ],
+      "status": "source recovered",
+      "golden_snapshot_sha256": "eb473640b9856bac696303be9aa1a41f34991b6a3419bc7aca7b07d2587d2c3d",
+      "manifest_matches": true,
+      "live_matches_snapshot": true
+    },
+    "Tools/Start-LocalAICodexWorkers.ps1": {
+      "path": "Tools/Start-LocalAICodexWorkers.ps1",
+      "bytes": 1510,
+      "sha256": "875cf8f8547afc667e68a274c58b68fbdcc6a0c1ae26b95852737501928f836a",
+      "functions": [],
+      "referenced_identifiers": [
+        "task_batches"
+      ],
+      "status": "source recovered",
+      "golden_snapshot_sha256": "875cf8f8547afc667e68a274c58b68fbdcc6a0c1ae26b95852737501928f836a",
+      "manifest_matches": true,
+      "live_matches_snapshot": true
+    },
+    "Tools/Get-LocalAIWorkerStatus.ps1": {
+      "path": "Tools/Get-LocalAIWorkerStatus.ps1",
+      "bytes": 959,
+      "sha256": "a876f2880be6e63482302bf93613996095050fee762550b9362c7eb51aef0b67",
+      "functions": [],
+      "referenced_identifiers": [
+        "worker_runs"
+      ],
+      "status": "source recovered",
+      "golden_snapshot_sha256": "a876f2880be6e63482302bf93613996095050fee762550b9362c7eb51aef0b67",
+      "manifest_matches": true,
+      "live_matches_snapshot": true
+    },
+    "Phase9/LocalAI.Action.Common.ps1": {
+      "path": "Phase9/LocalAI.Action.Common.ps1",
+      "bytes": 3037,
+      "sha256": "1ab5d1f2249ea38029e99a0621cb3405c6fe135421ad7ea50666bcbbfd2423d1",
+      "functions": [
+        "Get-LocalAIActionPolicyRecord",
+        "Open-LocalAIActionDb",
+        "Resolve-LocalAIActionPolicy"
+      ],
+      "referenced_identifiers": [
+        "action_policies"
+      ],
+      "status": "source recovered"
+    },
+    "Tools/New-LocalAIAction.ps1": {
+      "path": "Tools/New-LocalAIAction.ps1",
+      "bytes": 3024,
+      "sha256": "e269378fcd7c5cbf17625242200654a56e3f62dff138dbe4e08ac20b565b7ff5",
+      "functions": [],
+      "referenced_identifiers": [
+        "action_events"
+      ],
+      "status": "source recovered"
+    },
+    "Phase9/LocalAI.ReadOnlyExecutor.Common.ps1": {
+      "path": "Phase9/LocalAI.ReadOnlyExecutor.Common.ps1",
+      "bytes": 3310,
+      "sha256": "1f422d85cf8450af8ab54ff824d640713c6db916f4b6b29caaab9ecbcaa37f5f",
+      "functions": [
+        "Add-LocalAIActionEvent",
+        "Limit-LocalAIText",
+        "Open-LocalAIActionDb",
+        "Resolve-CanonicalLocalAIPath",
+        "Test-LocalAIRepoPath"
+      ],
+      "referenced_identifiers": [
+        "action_events"
+      ],
+      "status": "source recovered"
+    },
+    "Tools/Invoke-LocalAIReadOnlyAction.ps1": {
+      "path": "Tools/Invoke-LocalAIReadOnlyAction.ps1",
+      "bytes": 8957,
+      "sha256": "179e6e05d226091d1246217d60be0b8290658911f030bcc346a6eee765e0b75f",
+      "functions": [],
+      "referenced_identifiers": [],
+      "status": "source recovered"
+    },
+    "Phase9/LocalAI.PolicyEngine.Common.ps1": {
+      "path": "Phase9/LocalAI.PolicyEngine.Common.ps1",
+      "bytes": 7824,
+      "sha256": "81c55653c64eadbff5af92d649e6b7d02bfd8d8e1de0d1d5d45bbea3eb112598",
+      "functions": [
+        "Get-LocalAICanonicalPathOrNull",
+        "Open-LocalAIPolicyDb",
+        "Resolve-LocalAIActionDecision",
+        "Test-PathInsideRoot"
+      ],
+      "referenced_identifiers": [],
+      "status": "source recovered"
+    },
+    "Tools/Evaluate-LocalAIAction.ps1": {
+      "path": "Tools/Evaluate-LocalAIAction.ps1",
+      "bytes": 4027,
+      "sha256": "756ab9ffd53c0fea8f1e89bb3579e94b7d00d9c5097de29b10e5123b8c524d53",
+      "functions": [],
+      "referenced_identifiers": [
+        "action_decisions",
+        "action_events"
+      ],
+      "status": "source recovered"
+    },
+    "Phase9/LocalAI.SandboxWrite.Common.ps1": {
+      "path": "Phase9/LocalAI.SandboxWrite.Common.ps1",
+      "bytes": 6837,
+      "sha256": "0a2f5edc540dfff017058d17c09b1a9947db33f73951560355c2edeccbd67c31",
+      "functions": [
+        "Add-SandboxActionEvent",
+        "Assert-NoReparseTraversal",
+        "Get-LatestSandboxDecision",
+        "Get-Sha256Bytes",
+        "Get-Sha256File",
+        "Open-LocalAISandboxDb",
+        "Resolve-SandboxFilePath",
+        "Resolve-SandboxRoot",
+        "Test-InsideAIWorkspaces"
+      ],
+      "referenced_identifiers": [
+        "action_decisions",
+        "action_events"
+      ],
+      "status": "source recovered"
+    },
+    "Tools/Invoke-LocalAISandboxWriteAction.ps1": {
+      "path": "Tools/Invoke-LocalAISandboxWriteAction.ps1",
+      "bytes": 12210,
+      "sha256": "57efc137a10524ecfb92e125dfd6ad2bf6b65987c754b88a6fcddf0fbcd0bb24",
+      "functions": [],
+      "referenced_identifiers": [
+        "action_events",
+        "action_rollbacks"
+      ],
+      "status": "source recovered"
+    },
+    "Tools/Undo-LocalAISandboxWriteAction.ps1": {
+      "path": "Tools/Undo-LocalAISandboxWriteAction.ps1",
+      "bytes": 4265,
+      "sha256": "ad16e0bc303cc4341fbb70466cee285a8adad68340369b88d9034861ac4f66ac",
+      "functions": [],
+      "referenced_identifiers": [
+        "action_events",
+        "action_rollbacks"
+      ],
+      "status": "source recovered"
+    },
+    "Tools/Get-LocalAISandboxRollback.ps1": {
+      "path": "Tools/Get-LocalAISandboxRollback.ps1",
+      "bytes": 1226,
+      "sha256": "4dac7d3bc7f5fefaf49b933f593772edb66f08ce0b175f23708c95e11c993607",
+      "functions": [],
+      "referenced_identifiers": [
+        "action_rollbacks"
+      ],
+      "status": "source recovered"
+    },
+    "Tools/New-LocalAIGoldenBaseline2.ps1": {
+      "path": "Tools/New-LocalAIGoldenBaseline2.ps1",
+      "bytes": 3989,
+      "sha256": "bc9d3812212c44a8b1d93fee5d45503dbc82b8a8000f7caa2cf168823f39e7b9",
+      "functions": [],
+      "referenced_identifiers": [
+        "action_events",
+        "observer_samples",
+        "privileged_execution_tickets"
+      ],
+      "status": "source recovered"
+    },
+    "Tools/Test-LocalAIDisasterRecovery.ps1": {
+      "path": "Tools/Test-LocalAIDisasterRecovery.ps1",
+      "bytes": 1631,
+      "sha256": "7edf697f91fab7c230e6276518ef0e13297c40ad956202470176a98f857ed2e8",
+      "functions": [],
+      "referenced_identifiers": [],
+      "status": "source recovered"
+    },
+    "Phase9/LocalAI.Approval.Common.ps1": {
+      "path": "Phase9/LocalAI.Approval.Common.ps1",
+      "bytes": 5507,
+      "sha256": "9c83d4f163b5be03280372a79433a5a27142e24646e9581860ed7a268fc5fbe5",
+      "functions": [
+        "ConvertFrom-LocalAIDbNullableInt64",
+        "ConvertFrom-LocalAIDbNullableString",
+        "Get-LocalAIActionApprovalSnapshot",
+        "Get-LocalAIApprovalCanonicalJson",
+        "Get-LocalAIApprovalSnapshotHash",
+        "Get-LocalAISha256Hex",
+        "Open-LocalAIApprovalDb"
+      ],
+      "referenced_identifiers": [
+        "action_decisions"
+      ],
+      "status": "source recovered"
+    },
+    "Tools/Request-LocalAIActionApproval.ps1": {
+      "path": "Tools/Request-LocalAIActionApproval.ps1",
+      "bytes": 13583,
+      "sha256": "898dd3f80fc52af280ff3b26dc890e3d92adb2c583930a832cb427c2eedf25b2",
+      "functions": [
+        "ConvertTo-LocalAIUtcIso"
+      ],
+      "referenced_identifiers": [
+        "action_approvals",
+        "action_decisions",
+        "action_events"
+      ],
+      "status": "source recovered"
+    },
+    "Tools/Consume-LocalAIActionApproval.ps1": {
+      "path": "Tools/Consume-LocalAIActionApproval.ps1",
+      "bytes": 9213,
+      "sha256": "ed0b093f76574138a71a7a9f6a58afe0e5fd0f56f96e963a761b3dfc2ccea884",
+      "functions": [],
+      "referenced_identifiers": [
+        "action_approvals",
+        "action_decisions",
+        "action_events"
+      ],
+      "status": "source recovered"
+    },
+    "MCP/server.mjs": {
+      "path": "MCP/server.mjs",
+      "bytes": 5764,
+      "sha256": "645808a222b668cc9d02fcf20a4174f68694535d1dfc82b37edded32bc00f688",
+      "functions": [
+        "createServer",
+        "errorResult",
+        "textResult"
+      ],
+      "referenced_identifiers": [],
+      "status": "source recovered",
+      "golden_snapshot_sha256": "645808a222b668cc9d02fcf20a4174f68694535d1dfc82b37edded32bc00f688",
+      "manifest_matches": true,
+      "live_matches_snapshot": true
+    },
+    "MCP/bridge/Invoke-LocalAIMcpBridge.ps1": {
+      "path": "MCP/bridge/Invoke-LocalAIMcpBridge.ps1",
+      "bytes": 7107,
+      "sha256": "87f7a60f04fa7dd042bf9b48bce5b63fb5bae679820265bbbb652d1be497e32a",
+      "functions": [
+        "Open-Db",
+        "Query-Many",
+        "Query-One",
+        "Row-ToObject"
+      ],
+      "referenced_identifiers": [
+        "ai_jobs",
+        "broker_heartbeat",
+        "observer_heartbeat",
+        "observer_samples",
+        "phase_registry"
+      ],
+      "status": "source recovered",
+      "golden_snapshot_sha256": "87f7a60f04fa7dd042bf9b48bce5b63fb5bae679820265bbbb652d1be497e32a",
+      "manifest_matches": true,
+      "live_matches_snapshot": true
+    },
+    "Orchestrator/LocalAI.QwenService.cs": {
+      "path": "Orchestrator/LocalAI.QwenService.cs",
+      "bytes": 11570,
+      "sha256": "1315441183c726bbca94bbc42bae2f68d8d029e49c60f2fb5080e553572f1982",
+      "functions": [],
+      "referenced_identifiers": [],
+      "status": "source recovered",
+      "golden_snapshot_sha256": "1315441183c726bbca94bbc42bae2f68d8d029e49c60f2fb5080e553572f1982",
+      "manifest_matches": true,
+      "live_matches_snapshot": true
+    }
+  },
+  "phase8": {
+    "path": "C:\\LocalAI\\GoldenBaselines\\Phase8-Golden-20260830-115838",
+    "records": 1348,
+    "manifest_sha256": "4755e6339f8991574ee03b45b3d1311fa9590f70eeaa8886372089e8ccdeacff",
+    "json_manifest_sha256": "90814720d2c9d61683844ec4c4b59a65cd37f0bdd75aec7fa50ff9f14030668a",
+    "scope": "Selected project source and sanitized state only; no blanket claim for all manifest rows.",
+    "historical_state": {
+      "mission-2": {
+        "sha256": "58fa44c6c2986667d5eb9bb60c03027df40fd220068b8ec848dcb5093745534d",
+        "manifest_matches": true,
+        "steps": 3
+      },
+      "task-queue-all": {
+        "sha256": "f9141cced46be39438c0fcc0c92c4728d33c39417c835d3de22a94227cfdaffb",
+        "manifest_matches": true,
+        "snapshot_records": 2
+      },
+      "task-batches-all": {
+        "sha256": "298577e728b4f39e44509dbff1a1f38e2a804013a8a70450c1eb12f93270ab7b",
+        "manifest_matches": true,
+        "snapshot_records": 2
+      },
+      "worker-status": {
+        "sha256": "b7e3cce95ec00943b15826e838132cce574e05f126b5d5654b91988f32db7912",
+        "manifest_matches": true,
+        "snapshot_records": 2
+      },
+      "commander-status": {
+        "sha256": "63aeb916f96bcb25994205b76780979d2e949c689bbb99e119673ea3e8a55cb9",
+        "manifest_matches": true,
+        "historical_counts": {
+          "missions_total": 1,
+          "missions_draft": 0,
+          "missions_planned": 0,
+          "missions_running": 0,
+          "missions_review": 1,
+          "steps_total": 3,
+          "codex_steps": 1,
+          "running_steps": 0
+        }
+      }
+    }
+  },
+  "later_baseline": {
+    "path": "C:\\LocalAI\\GoldenBaselines\\Golden-Baseline-2-20260831-142925",
+    "manifest_sha256": "dd2f346cd9d809464a6eb94c4721e20e8b746f866eff5ea235de285f3e6d637d",
+    "record_count": 18,
+    "selected": [
+      {
+        "path": "C:\\LocalAI\\Tools\\Invoke-LocalAIControlledTestAction.ps1",
+        "snapshot": "C:\\LocalAI\\GoldenBaselines\\Golden-Baseline-2-20260831-142925\\snapshot\\C__LocalAI__Tools__Invoke-LocalAIControlledTestAction.ps1",
+        "manifest_matches": true,
+        "live_matches": true,
+        "sha256": "7392cacd72ca21576d9ad6b7c2be188978510597db6c356131ccc860def934ef"
+      },
+      {
+        "path": "C:\\LocalAI\\Tools\\Invoke-LocalAIControlledBuildAction.ps1",
+        "snapshot": "C:\\LocalAI\\GoldenBaselines\\Golden-Baseline-2-20260831-142925\\snapshot\\C__LocalAI__Tools__Invoke-LocalAIControlledBuildAction.ps1",
+        "manifest_matches": true,
+        "live_matches": true,
+        "sha256": "390489f42dce115568f90e9648c3d9c81d50f6e2f5c93c8fd4940cc6bab68c74"
+      },
+      {
+        "path": "C:\\LocalAI\\Tools\\Invoke-LocalAIAutomaticVerification.ps1",
+        "snapshot": "C:\\LocalAI\\GoldenBaselines\\Golden-Baseline-2-20260831-142925\\snapshot\\C__LocalAI__Tools__Invoke-LocalAIAutomaticVerification.ps1",
+        "manifest_matches": true,
+        "live_matches": true,
+        "sha256": "7dfe5fef706b3a96dcd43400231dd40adeafe5490fc26697a6099b6700252c9d"
+      },
+      {
+        "path": "C:\\LocalAI\\Tools\\Invoke-LocalAIRecoveryManager.ps1",
+        "snapshot": "C:\\LocalAI\\GoldenBaselines\\Golden-Baseline-2-20260831-142925\\snapshot\\C__LocalAI__Tools__Invoke-LocalAIRecoveryManager.ps1",
+        "manifest_matches": true,
+        "live_matches": true,
+        "sha256": "5661b9725102db101f433058f3ea6a991234a7993dc0babb3396f4e049832cda"
+      },
+      {
+        "path": "C:\\LocalAI\\Tools\\Invoke-LocalAICommander.ps1",
+        "snapshot": "C:\\LocalAI\\GoldenBaselines\\Golden-Baseline-2-20260831-142925\\snapshot\\C__LocalAI__Tools__Invoke-LocalAICommander.ps1",
+        "manifest_matches": true,
+        "live_matches": true,
+        "sha256": "620935fbcbfe6323fb41d4f7e6f8001dea7ee384d359bfe61df5337c92bf76fa"
+      },
+      {
+        "path": "C:\\LocalAI\\Tools\\Invoke-LocalAIAutomatedAcceptance.ps1",
+        "snapshot": "C:\\LocalAI\\GoldenBaselines\\Golden-Baseline-2-20260831-142925\\snapshot\\C__LocalAI__Tools__Invoke-LocalAIAutomatedAcceptance.ps1",
+        "manifest_matches": true,
+        "live_matches": true,
+        "sha256": "d65cefaa7ae3bf4d49ea79dc792b4b829a766bcd48f45ff3c0b89da424049ea7"
+      },
+      {
+        "path": "C:\\LocalAI\\Tools\\Test-LocalAIDisasterRecovery.ps1",
+        "snapshot": "C:\\LocalAI\\GoldenBaselines\\Golden-Baseline-2-20260831-142925\\snapshot\\C__LocalAI__Tools__Test-LocalAIDisasterRecovery.ps1",
+        "manifest_matches": true,
+        "live_matches": true,
+        "sha256": "7edf697f91fab7c230e6276518ef0e13297c40ad956202470176a98f857ed2e8"
+      },
+      {
+        "path": "C:\\LocalAI\\Tools\\Invoke-LocalAISecurityRedTeam.ps1",
+        "snapshot": "C:\\LocalAI\\GoldenBaselines\\Golden-Baseline-2-20260831-142925\\snapshot\\C__LocalAI__Tools__Invoke-LocalAISecurityRedTeam.ps1",
+        "manifest_matches": true,
+        "live_matches": true,
+        "sha256": "3a31b324bdbd041768ece063a65dab76e8cb05da3bb02a96ca2deb3b36cc5df5"
+      },
+      {
+        "path": "C:\\LocalAI\\Phase10\\LocalAI.PrivilegedRecovery.Common.ps1",
+        "snapshot": "C:\\LocalAI\\GoldenBaselines\\Golden-Baseline-2-20260831-142925\\snapshot\\C__LocalAI__Phase10__LocalAI.PrivilegedRecovery.Common.ps1",
+        "manifest_matches": true,
+        "live_matches": true,
+        "sha256": "63bc0333b9aef8d3ec1ea9b4e2442cf01aeb4681fefd2a487478421d3206e7f6"
+      },
+      {
+        "path": "C:\\LocalAI\\Phase13\\LocalAI.RecoveryManager.Common.ps1",
+        "snapshot": "C:\\LocalAI\\GoldenBaselines\\Golden-Baseline-2-20260831-142925\\snapshot\\C__LocalAI__Phase13__LocalAI.RecoveryManager.Common.ps1",
+        "manifest_matches": true,
+        "live_matches": true,
+        "sha256": "3a5ce7b71a3c12715c415f54eef845aa468a450c16896b7100518f83f5e70a43"
+      }
+    ],
+    "historical_counts": {
+      "actions": 27,
+      "tickets": 2,
+      "events": 97,
+      "latest_sample": 3450
+    }
+  },
+  "sqlite": {
+    "path": "C:\\LocalAI\\memory\\memory.db",
+    "bytes": 73728,
+    "tables": [
+      "execution_receipts",
+      "experiences",
+      "machine_facts",
+      "preferences",
+      "project_facts",
+      "repo_fts",
+      "repo_fts_config",
+      "repo_fts_content",
+      "repo_fts_data",
+      "repo_fts_docsize",
+      "repo_fts_idx",
+      "skill_candidates",
+      "skill_validation_receipts",
+      "solved_errors",
+      "validated_skills"
+    ],
+    "sha256": "a1f64785519a741838e6cf2e3d53ff889a6929a5b7f32f3cd713e8e5ee7e1984",
+    "stable": true
+  }
+}

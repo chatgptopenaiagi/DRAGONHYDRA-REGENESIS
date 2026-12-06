@@ -1,0 +1,46 @@
+{
+  "observed_utc": "2026-12-06T20:32:45.536297+00:00",
+  "experiment": "brier",
+  "identity": {
+    "pid": 36180,
+    "started": 1796588940.8642776,
+    "alias": "qwen3-coder-local",
+    "executable": "C:\\LocalAI\\runtime\\llama-b10665\\llama-server.exe",
+    "model_sha256": "fadc3e5f8d42bf7e894a785b05082e47daee4df26680389817e2093056f088ad",
+    "slots": 1,
+    "context": [
+      4096
+    ],
+    "busy": false
+  },
+  "status": "verified",
+  "answer": {
+    "a": 3,
+    "b": 7,
+    "denominator": 16
+  },
+  "usage": {
+    "prompt_tokens": 114,
+    "completion_tokens": 26,
+    "total_tokens": 140
+  },
+  "timing": {
+    "prompt_ms": 2331.349,
+    "predicted_ms": 1394.66,
+    "predicted_per_second": 17.925515896347495,
+    "prompt_per_second": 48.89872773231292
+  },
+  "stop_reason": "stop",
+  "resources": {
+    "wall_s": 3.7487,
+    "server_cpu_delta_s": 11.1719,
+    "rss_peak_bytes": 17052811264,
+    "samples": 9,
+    "device_memory_observed_mib": [
+      3039.0,
+      3041.0
+    ],
+    "device_utilization_peak_pct": 96.0
+  },
+  "client_only": true
+}

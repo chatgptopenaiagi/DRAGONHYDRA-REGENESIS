@@ -1,0 +1,12 @@
+{
+  "pid": 38264,
+  "started": 1796589885.459583,
+  "alias": "qwen3-coder-local",
+  "executable": "C:\\LocalAI\\runtime\\llama-b10665\\llama-server.exe",
+  "model_sha256": "fadc3e5f8d42bf7e894a785b05082e47daee4df26680389817e2093056f088ad",
+  "slots": 1,
+  "context": [
+    8192
+  ],
+  "busy": true
+}

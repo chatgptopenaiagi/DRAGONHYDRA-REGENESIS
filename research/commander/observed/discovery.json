@@ -1,0 +1,28 @@
+{
+  "observed_utc": "2026-12-06T20:41:10.089772+00:00",
+  "sql_server": {
+    "historical_target": "localhost / LocalAI / localai",
+    "authentication": "Windows integrated; LPC only",
+    "catalog_visibility": true,
+    "database_visible": false,
+    "status": "catalog_checked"
+  },
+  "postgresql": "Prior sealed mathematical adapter evidence; historical LocalAI source specifically names SQL Server.",
+  "localai_windows_services": [],
+  "service_scope": "Visible service registrations with matching name or executable path.",
+  "cli": {
+    "codex": {
+      "path": "C:\\Users\\Administrator\\AppData\\Local\\OpenAI\\Codex\\bin\\79f2a96ec42073e9\\codex.exe",
+      "version": "0.174.0-alpha.17",
+      "sha256": "c1ef067ded4f73a84d01bef762949b2003e0d69a12d08397b362b343c199d20a",
+      "exit": 0
+    },
+    "copilot": {
+      "path": "C:\\Users\\Administrator\\AppData\\Local\\GitHubCopilotCLI\\copilot.exe",
+      "version": "1.0.121",
+      "sha256": "30fadcc84d79b058729ce10f6fad55216f35189fc0cfbf946e6b2001a3ea9d19",
+      "exit": 0
+    }
+  },
+  "live_memory": "No private rows accessed."
+}

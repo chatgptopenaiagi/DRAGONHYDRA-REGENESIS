@@ -1,0 +1,398 @@
+{
+  "schema": 1,
+  "observed_utc": "2026-12-06T20:57:07.392577+00:00",
+  "mission": "DHR-CMD-001",
+  "chat": "01a24bf8-b9a9-7893-aa7e-3906d1211488",
+  "instruments": [
+    {
+      "title": "Gaussian square · MCP",
+      "status": "verified",
+      "detail": "Qwen requested one registered experiment. SymPy, SciPy and fixed SQL agreed on (1, 2) and (4, 32).",
+      "evidence": [
+        "observed/gaussian.json",
+        "gaussian-protocol.json"
+      ]
+    },
+    {
+      "title": "llama.cpp agent options",
+      "status": "help verified",
+      "detail": "Six requested switches appear in the installed binary help. Browser-provided tool calls are human evidence.",
+      "evidence": [
+        "observed/runtime-help.json",
+        "observed/browser-human.json"
+      ]
+    },
+    {
+      "title": "Copilot prompt budget",
+      "status": "blocked",
+      "detail": "The full CLI request was 13,912 input tokens on the 8,192-token listener. The original 4,272-token display is separate evidence.",
+      "evidence": [
+        "observed/copilot-provider-default.json",
+        "observed/copilot-context-human.json"
+      ]
+    },
+    {
+      "title": "GPU process memory",
+      "status": "measured",
+      "detail": "Windows attributed 1,984,696,320 bytes of dedicated GPU memory to PID 38264 in one sample.",
+      "evidence": [
+        "observed/wddm.json"
+      ]
+    },
+    {
+      "title": "Paired residual trace",
+      "status": "contradicted",
+      "detail": "Qwen mismatched seven of eight fixture-level squared residuals in the follow-up diagnostic.",
+      "evidence": [
+        "observed/trace-review.json"
+      ]
+    },
+    {
+      "title": "Qwen3-Coder 30B",
+      "status": "verified",
+      "detail": "Two correct math probes on PID 36180; later listener PID 38264 advertised 8192 tokens.",
+      "evidence": [
+        "observed/attached-brier.json",
+        "observed/attached-descriptive.json",
+        "observed/listener-followup.json"
+      ]
+    },
+    {
+      "title": "Qwen source review",
+      "status": "contradicted",
+      "detail": "Compact review fit 274 prompt tokens. It returned 0.375 twice; compiled outputs differed.",
+      "evidence": [
+        "observed/local-code-review.json"
+      ]
+    },
+    {
+      "title": "Qwen3 4B Sentinel",
+      "status": "asset verified",
+      "detail": "Published GGUF digest matched. Foreground probes produced no usable structured answer.",
+      "evidence": [
+        "ASSET-REGISTRY.json",
+        "observed/4b-cpu.json",
+        "observed/4b-cuda.json"
+      ]
+    },
+    {
+      "title": "llama.cpp and CUDA",
+      "status": "verified in part",
+      "detail": "54 installed binary files matched the pinned release archives. GPU memory below is device-wide.",
+      "evidence": [
+        "ASSET-REGISTRY.json",
+        "observed/host-metadata.json"
+      ]
+    },
+    {
+      "title": "Codex Desktop and CLI",
+      "status": "verified",
+      "detail": "Current chat implemented the mission; installed CLI version 0.174.0-alpha.17.",
+      "evidence": [
+        "mission.json",
+        "observed/discovery.json"
+      ]
+    },
+    {
+      "title": "Copilot CLI · full review",
+      "status": "unverified",
+      "detail": "8,192-token listener. CLI exit 1; observed answer None.",
+      "evidence": [
+        "observed/copilot-larger-slot.json"
+      ]
+    },
+    {
+      "title": "Copilot CLI · 4K slot",
+      "status": "blocked",
+      "detail": "Full and shortened agent prompts exceeded context. One-shot decision did not return an offline review.",
+      "evidence": [
+        "observed/copilot-review.json",
+        "observed/copilot-excerpt.json",
+        "observed/copilot-decision.json",
+        "observed/copilot-context-human.json"
+      ]
+    },
+    {
+      "title": "Codex and Copilot SDKs",
+      "status": "unverified",
+      "detail": "Scoped package discovery only. No SDK package installation or agent registration.",
+      "evidence": [
+        "observed/host-metadata.json"
+      ]
+    },
+    {
+      "title": "Commander and Credit Governor",
+      "status": "sources recovered",
+      "detail": "Historical planning and routing scripts survived; new local policy uses fixed task and tool registries.",
+      "evidence": [
+        "RECOVERY.json",
+        "planner.py"
+      ]
+    },
+    {
+      "title": "Original Broker and Observer",
+      "status": "sources recovered",
+      "detail": "Broker checks ports 8080/8081. No matching registered Windows service or visible LocalAI SQL database.",
+      "evidence": [
+        "RECOVERY.json",
+        "observed/discovery.json"
+      ]
+    },
+    {
+      "title": "Sentinel and approval gate",
+      "status": "sources recovered",
+      "detail": "4B and Phase 9 approval sources survived. Human tickets have no executor in this mission.",
+      "evidence": [
+        "RECOVERY.json"
+      ]
+    },
+    {
+      "title": "Task and rollback memory",
+      "status": "historical evidence",
+      "detail": "Phase 8 snapshot contains one mission with three steps. Later snapshot records 27 actions and two tickets.",
+      "evidence": [
+        "RECOVERY.json"
+      ]
+    },
+    {
+      "title": "SQL Server and PostgreSQL",
+      "status": "bounded adapters",
+      "detail": "Live SQL Server catalog inspected over LPC. PostgreSQL adapter retains earlier sealed verification.",
+      "evidence": [
+        "observed/discovery.json",
+        "../fusion/ENGINEERING-RECEIPT.json"
+      ]
+    },
+    {
+      "title": "Visual Studio Community",
+      "status": "verified",
+      "detail": "Compiled and executed synthetic C++ with warnings as errors; both Brier scores matched.",
+      "evidence": [
+        "observed/experiment.json",
+        "forecast.cpp"
+      ]
+    },
+    {
+      "title": "Visual Studio Build Tools",
+      "status": "installed metadata",
+      "detail": "Separate Build Tools environment script found. This experiment used Community.",
+      "evidence": [
+        "observed/host-metadata.json"
+      ]
+    },
+    {
+      "title": "SSMS and SQL Tools MCP",
+      "status": "prior sealed evidence",
+      "detail": "SSMS 22.12.1. SQL Tools MCP 3.0.0.0 was cataloged in the prior experiment.",
+      "evidence": [
+        "../fusion/observed/ssms.json",
+        "../fusion/observed/microsoft-mcp.json"
+      ]
+    },
+    {
+      "title": "Microsoft Fusion MCP",
+      "status": "verified handshake",
+      "detail": "Live challenge echoed; returned build matrix is a historical receipt.",
+      "evidence": [
+        "observed/connectors.json"
+      ]
+    },
+    {
+      "title": "Anaconda MCP",
+      "status": "verified",
+      "detail": "NumPy matrix multiplication independently reproduced paired Brier losses from residuals.",
+      "evidence": [
+        "observed/connectors.json"
+      ]
+    },
+    {
+      "title": "Scientific MCP and Math Lab",
+      "status": "verified",
+      "detail": "Live stdio statistics agreed with Qwen; Commander rejected an unregistered experiment.",
+      "evidence": [
+        "observed/interop.json"
+      ]
+    },
+    {
+      "title": "Scientific Instrument Center",
+      "status": "linked",
+      "detail": "Existing 43-card native interface opens from this console.",
+      "evidence": [
+        "../fusion/CAPABILITY-REGISTRY.json",
+        "console.py"
+      ]
+    },
+    {
+      "title": "Write and rollback policy",
+      "status": "verified",
+      "detail": "Expected SHA checked, stale write rejected, rollback restored identical bytes in a fresh local journal.",
+      "evidence": [
+        "observed/experiment.json",
+        "ledger.py"
+      ]
+    },
+    {
+      "title": "Storage and forecast seal",
+      "status": "verified scope",
+      "detail": "252 prior Git blobs and the 180-record forecast seal checked. Child working paths use the validated C: volume.",
+      "evidence": [
+        "observed/preservation-before.json",
+        "observed/volume-scope.json"
+      ]
+    }
+  ],
+  "recovered_components": {
+    "Observer": {
+      "classification": "recovered",
+      "evidence": [
+        "Observer/LocalAI.ObserverService.cs",
+        "Tools/Test-LocalAIObserver.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Broker": {
+      "classification": "recovered",
+      "evidence": [
+        "Broker/LocalAI.BrokerService.cs",
+        "Tools/Test-LocalAIBroker.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Local Planner": {
+      "classification": "recovered",
+      "evidence": [
+        "Tools/Invoke-LocalAIEngineeringPlanner.ps1",
+        "Tools/Get-LocalAIEngineeringPlan.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Engineering Commander": {
+      "classification": "recovered",
+      "evidence": [
+        "Tools/Invoke-LocalAICommander.ps1",
+        "Tools/Get-LocalAICommanderStatus.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Credit Governor": {
+      "classification": "recovered",
+      "evidence": [
+        "Tools/Get-LocalAICreditPolicy.ps1",
+        "Tools/Resolve-LocalAIRoute.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Sentinel": {
+      "classification": "recovered",
+      "evidence": [
+        "Sentinel/LocalAI.SentinelService.cs",
+        "Tools/Test-LocalAISentinel.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Mission registry": {
+      "classification": "recovered",
+      "evidence": [
+        "Tools/Get-LocalAIEngineeringMission.ps1",
+        "Tools/New-LocalAIEngineeringMission.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Task queue": {
+      "classification": "recovered",
+      "evidence": [
+        "Tools/Get-LocalAITaskQueue.ps1",
+        "Tools/New-LocalAITaskBatch.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Codex workers": {
+      "classification": "recovered",
+      "evidence": [
+        "Tools/Start-LocalAICodexWorkers.ps1",
+        "Tools/Get-LocalAIWorkerStatus.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Phase 9A Action Contract": {
+      "classification": "recovered",
+      "evidence": [
+        "Phase9/LocalAI.Action.Common.ps1",
+        "Tools/New-LocalAIAction.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Phase 9B Read-Only Executor": {
+      "classification": "recovered",
+      "evidence": [
+        "Phase9/LocalAI.ReadOnlyExecutor.Common.ps1",
+        "Tools/Invoke-LocalAIReadOnlyAction.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Phase 9C Policy Engine": {
+      "classification": "recovered",
+      "evidence": [
+        "Phase9/LocalAI.PolicyEngine.Common.ps1",
+        "Tools/Evaluate-LocalAIAction.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Phase 9D Write Executor": {
+      "classification": "recovered",
+      "evidence": [
+        "Phase9/LocalAI.SandboxWrite.Common.ps1",
+        "Tools/Invoke-LocalAISandboxWriteAction.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Rollback ledger": {
+      "classification": "recovered",
+      "evidence": [
+        "Tools/Undo-LocalAISandboxWriteAction.ps1",
+        "Tools/Get-LocalAISandboxRollback.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Stale-write protection": {
+      "classification": "recovered",
+      "evidence": [
+        "Phase9/LocalAI.SandboxWrite.Common.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Golden Baseline comparator": {
+      "classification": "recovered",
+      "evidence": [
+        "Tools/New-LocalAIGoldenBaseline2.ps1",
+        "Tools/Test-LocalAIDisasterRecovery.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Approval gate": {
+      "classification": "recovered",
+      "evidence": [
+        "Phase9/LocalAI.Approval.Common.ps1",
+        "Tools/Request-LocalAIActionApproval.ps1",
+        "Tools/Consume-LocalAIActionApproval.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "LocalAI MCP": {
+      "classification": "recovered",
+      "evidence": [
+        "MCP/server.mjs",
+        "MCP/bridge/Invoke-LocalAIMcpBridge.ps1"
+      ],
+      "original_runtime": "unverified"
+    },
+    "Qwen orchestrator": {
+      "classification": "recovered",
+      "evidence": [
+        "Orchestrator/LocalAI.QwenService.cs"
+      ],
+      "original_runtime": "unverified"
+    }
+  },
+  "external_service_authority": "existing named loopback server and explicit fixed probes only"
+}

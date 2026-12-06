@@ -1,0 +1,16 @@
+{
+  "source": "Pavel, browser observation",
+  "date": "2026-12-06",
+  "reported_calls": [
+    "get_info",
+    "get_datetime"
+  ],
+  "reported_agent_support": true,
+  "classification": "Human-executed browser-provided calls. Argument payloads and tool results were not supplied. Built-in option discovery is recorded separately.",
+  "reported_math_failures": [
+    "SQL simulation methods",
+    "inconsistent Taylor linearization",
+    "excessively restrictive Monte Carlo criteria"
+  ],
+  "scope": "Exact original SQL, Taylor expressions and acceptance thresholds were not supplied; regression fixtures model these failure classes."
+}

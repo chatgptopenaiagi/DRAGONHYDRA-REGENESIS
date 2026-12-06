@@ -1,0 +1,38 @@
+{
+  "observed_utc": "2026-12-06T20:42:20.674321+00:00",
+  "status": "unverified",
+  "review": null,
+  "scope": "three verbatim arithmetic lines and both synthetic fixtures",
+  "source_sha256": "9cea276fb100abd74e3d54d5e7887a7d81216aaa20adfe61780f727f2a4dfe7f",
+  "cli": "C:\\Users\\Administrator\\AppData\\Local\\GitHubCopilotCLI\\copilot.exe",
+  "binary_sha256": "30fadcc84d79b058729ce10f6fad55216f35189fc0cfbf946e6b2001a3ea9d19",
+  "provider": "qwen3-coder-local",
+  "endpoint": "http://127.0.0.1:18080/v1",
+  "server_identity": {
+    "pid": 36180,
+    "started": 1796588940.8642776,
+    "alias": "qwen3-coder-local",
+    "executable": "C:\\LocalAI\\runtime\\llama-b10665\\llama-server.exe",
+    "model_sha256": "fadc3e5f8d42bf7e894a785b05082e47daee4df26680389817e2093056f088ad",
+    "slots": 1,
+    "context": [
+      4096
+    ],
+    "busy": false
+  },
+  "resources": {
+    "exit": 1,
+    "timed_out": false,
+    "elapsed_s": 5.109,
+    "cpu_s": 3.328,
+    "peak_sampled_rss_bytes": 284614656,
+    "samples": 51,
+    "device_first_used_mib": null,
+    "device_peak_used_mib": null,
+    "output_bound_exceeded": false
+  },
+  "categories": [
+    "context"
+  ],
+  "independence": "Separate Copilot CLI review invocation; local model weights shared with Qwen. No cloud model, GitHub credential or tool permission supplied."
+}
