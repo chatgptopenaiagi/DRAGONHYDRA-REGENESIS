@@ -1,0 +1,10 @@
+config_version=5
+[application]
+config/name="Bundesliga Receipt Viewer"
+run/main_scene="res://main.tscn"
+[display]
+window/size/viewport_width=860
+window/size/viewport_height=530
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.055, 0.085, 0.1, 1)

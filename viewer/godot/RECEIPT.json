@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "capability": "optional offline Godot consumer",
+  "executed_command": "C:\\Python315\\python.exe -I -B -X utf8 viewer/godot/probe.py",
+  "result": "VERIFIED fixtures=153 issued=96 withheld=57 display_cells=1377",
+  "exit": 0,
+  "version": "4.7.2.stable.official.ed1daf0bf",
+  "binary_sha256": "ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424",
+  "input_sha256": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4",
+  "verified": [
+    "headless scene creation",
+    "frozen file digest and receipt schema",
+    "153 fixtures, 96 issued and 57 withheld",
+    "1,377 outcome-keyed formatted probability cells",
+    "default hidden final result and explicit reveal toggle"
+  ],
+  "unverified": [
+    "rendered frame",
+    "interactive usability",
+    "GPU performance",
+    "Windows or Android export"
+  ],
+  "scope": "Isolated project-local temporary runtime. No effect on CPU forecasts, database or signed-off experimental inputs."
+}
