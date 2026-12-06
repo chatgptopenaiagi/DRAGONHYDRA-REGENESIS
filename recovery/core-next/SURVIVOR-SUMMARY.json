@@ -1,0 +1,493 @@
+{
+  "candidate_bytes_read": 2760121,
+  "candidate_paths_classified": 276,
+  "credential_like_exclusions": 99,
+  "db_data_extensions": {
+    ".csv": 3,
+    ".parquet": 1,
+    ".sqlite3": 16
+  },
+  "dbs_with_sidecars": 2,
+  "declared_locks": [
+    {
+      "membership": {
+        "2e6520d5b6a7874881e5de85dbb6ececaef11d8f": [
+          "DRAGONHYDRA"
+        ],
+        "c9fcc789d0380bc372cd349d3fb43abcfaeca09f": [
+          "DRAGONHYDRA"
+        ]
+      },
+      "path": "GENESIS-6-REALTIME-INTELLIGENCE/source/BASELINE-LOCK.json",
+      "sha256": "069e8ec6dc64629679f9798ffafc37293e76fdd7da7e3188fc500fe3dcfe4049"
+    },
+    {
+      "membership": {
+        "2e6520d5b6a7874881e5de85dbb6ececaef11d8f": [
+          "DRAGONHYDRA"
+        ],
+        "c9fcc789d0380bc372cd349d3fb43abcfaeca09f": [
+          "DRAGONHYDRA"
+        ]
+      },
+      "path": "GENESIS-6.1-FUTURE-RELEVANCE/source/BASELINE-LOCK.json",
+      "sha256": "069e8ec6dc64629679f9798ffafc37293e76fdd7da7e3188fc500fe3dcfe4049"
+    },
+    {
+      "membership": {
+        "2e6520d5b6a7874881e5de85dbb6ececaef11d8f": [
+          "DRAGONHYDRA"
+        ],
+        "c9fcc789d0380bc372cd349d3fb43abcfaeca09f": [
+          "DRAGONHYDRA"
+        ]
+      },
+      "path": "GENESIS-6.2-COGNITIVE-LOGISTICS/source/BASELINE-LOCK.json",
+      "sha256": "069e8ec6dc64629679f9798ffafc37293e76fdd7da7e3188fc500fe3dcfe4049"
+    },
+    {
+      "membership": {
+        "2e6520d5b6a7874881e5de85dbb6ececaef11d8f": [
+          "DRAGONHYDRA"
+        ],
+        "c9fcc789d0380bc372cd349d3fb43abcfaeca09f": [
+          "DRAGONHYDRA"
+        ]
+      },
+      "path": "frozen-source/BASELINE-LOCK.json",
+      "sha256": "069e8ec6dc64629679f9798ffafc37293e76fdd7da7e3188fc500fe3dcfe4049"
+    },
+    {
+      "membership": {
+        "2e6520d5b6a7874881e5de85dbb6ececaef11d8f": [
+          "DRAGONHYDRA"
+        ],
+        "c9fcc789d0380bc372cd349d3fb43abcfaeca09f": [
+          "DRAGONHYDRA"
+        ]
+      },
+      "path": "sqlserver-integration-20261104/BASELINE-LOCK.json",
+      "sha256": "069e8ec6dc64629679f9798ffafc37293e76fdd7da7e3188fc500fe3dcfe4049"
+    },
+    {
+      "membership": {
+        "2e6520d5b6a7874881e5de85dbb6ececaef11d8f": [
+          "DRAGONHYDRA"
+        ],
+        "c9fcc789d0380bc372cd349d3fb43abcfaeca09f": [
+          "DRAGONHYDRA"
+        ]
+      },
+      "path": "release-source/dev5-ed78/BASELINE-LOCK.json",
+      "sha256": "069e8ec6dc64629679f9798ffafc37293e76fdd7da7e3188fc500fe3dcfe4049"
+    },
+    {
+      "membership": {
+        "2e6520d5b6a7874881e5de85dbb6ececaef11d8f": [
+          "DRAGONHYDRA"
+        ],
+        "c9fcc789d0380bc372cd349d3fb43abcfaeca09f": [
+          "DRAGONHYDRA"
+        ]
+      },
+      "path": "release-source/dev6-delivery-20261103/BASELINE-LOCK.json",
+      "sha256": "069e8ec6dc64629679f9798ffafc37293e76fdd7da7e3188fc500fe3dcfe4049"
+    },
+    {
+      "membership": {
+        "2e6520d5b6a7874881e5de85dbb6ececaef11d8f": [
+          "DRAGONHYDRA"
+        ],
+        "c9fcc789d0380bc372cd349d3fb43abcfaeca09f": [
+          "DRAGONHYDRA"
+        ]
+      },
+      "path": "release-source/dev6-evolution-20261103/BASELINE-LOCK.json",
+      "sha256": "069e8ec6dc64629679f9798ffafc37293e76fdd7da7e3188fc500fe3dcfe4049"
+    },
+    {
+      "membership": {
+        "2e6520d5b6a7874881e5de85dbb6ececaef11d8f": [
+          "DRAGONHYDRA"
+        ],
+        "c9fcc789d0380bc372cd349d3fb43abcfaeca09f": [
+          "DRAGONHYDRA"
+        ]
+      },
+      "path": "release-source/dev6-verified-20261103/BASELINE-LOCK.json",
+      "sha256": "069e8ec6dc64629679f9798ffafc37293e76fdd7da7e3188fc500fe3dcfe4049"
+    },
+    {
+      "membership": {
+        "2e6520d5b6a7874881e5de85dbb6ececaef11d8f": [
+          "DRAGONHYDRA"
+        ],
+        "c9fcc789d0380bc372cd349d3fb43abcfaeca09f": [
+          "DRAGONHYDRA"
+        ]
+      },
+      "path": "release-source/dev7-acl-repair-20261105/BASELINE-LOCK.json",
+      "sha256": "069e8ec6dc64629679f9798ffafc37293e76fdd7da7e3188fc500fe3dcfe4049"
+    },
+    {
+      "membership": {
+        "2e6520d5b6a7874881e5de85dbb6ececaef11d8f": [
+          "DRAGONHYDRA"
+        ],
+        "c9fcc789d0380bc372cd349d3fb43abcfaeca09f": [
+          "DRAGONHYDRA"
+        ]
+      },
+      "path": "release-source/dev7-sqlserver-20261104/BASELINE-LOCK.json",
+      "sha256": "069e8ec6dc64629679f9798ffafc37293e76fdd7da7e3188fc500fe3dcfe4049"
+    },
+    {
+      "membership": {
+        "2e6520d5b6a7874881e5de85dbb6ececaef11d8f": [
+          "DRAGONHYDRA"
+        ],
+        "c9fcc789d0380bc372cd349d3fb43abcfaeca09f": [
+          "DRAGONHYDRA"
+        ]
+      },
+      "path": "release-source/dev8-acl-delivery-20261105/BASELINE-LOCK.json",
+      "sha256": "069e8ec6dc64629679f9798ffafc37293e76fdd7da7e3188fc500fe3dcfe4049"
+    },
+    {
+      "membership": {
+        "2e6520d5b6a7874881e5de85dbb6ececaef11d8f": [
+          "DRAGONHYDRA"
+        ],
+        "c9fcc789d0380bc372cd349d3fb43abcfaeca09f": [
+          "DRAGONHYDRA"
+        ]
+      },
+      "path": "release-source/dev8-release-draft-20261106/BASELINE-LOCK.json",
+      "sha256": "069e8ec6dc64629679f9798ffafc37293e76fdd7da7e3188fc500fe3dcfe4049"
+    },
+    {
+      "membership": {
+        "2e6520d5b6a7874881e5de85dbb6ececaef11d8f": [
+          "DRAGONHYDRA"
+        ],
+        "c9fcc789d0380bc372cd349d3fb43abcfaeca09f": [
+          "DRAGONHYDRA"
+        ]
+      },
+      "path": "release-source/dev8-service-sid-reinstall-20261106/BASELINE-LOCK.json",
+      "sha256": "069e8ec6dc64629679f9798ffafc37293e76fdd7da7e3188fc500fe3dcfe4049"
+    },
+    {
+      "membership": {
+        "2e6520d5b6a7874881e5de85dbb6ececaef11d8f": [
+          "DRAGONHYDRA"
+        ],
+        "c9fcc789d0380bc372cd349d3fb43abcfaeca09f": [
+          "DRAGONHYDRA"
+        ]
+      },
+      "path": "release-source/dev8-sql-receipt-20261106/BASELINE-LOCK.json",
+      "sha256": "069e8ec6dc64629679f9798ffafc37293e76fdd7da7e3188fc500fe3dcfe4049"
+    }
+  ],
+  "directory_count": 164,
+  "dispositions": {
+    "exact-reference": 254,
+    "unique-preserved": 17,
+    "within-donor-exact": 5
+  },
+  "family_dispositions": {
+    "DRAGONHYDRA-ODDS-MIRROR": {
+      "unique-preserved": 5,
+      "within-donor-exact": 5
+    },
+    "DRAGONHYDRA-OMNI": {
+      "exact-reference": 7,
+      "unique-preserved": 2
+    },
+    "DRAGONHYDRA-SCRAPP-INTELLIGENCE": {
+      "exact-reference": 5,
+      "unique-preserved": 2
+    },
+    "GENESIS-6-REALTIME-INTELLIGENCE": {
+      "exact-reference": 27,
+      "unique-preserved": 5
+    },
+    "GENESIS-6.1-FUTURE-RELEVANCE": {
+      "exact-reference": 30
+    },
+    "GENESIS-6.2-COGNITIVE-LOGISTICS": {
+      "exact-reference": 39
+    },
+    "SQL integration": {
+      "exact-reference": 13
+    },
+    "baseline": {
+      "exact-reference": 5
+    },
+    "characterization": {},
+    "evidence": {
+      "unique-preserved": 3
+    },
+    "frozen": {
+      "exact-reference": 10
+    },
+    "lab root": {},
+    "release source": {
+      "exact-reference": 118
+    }
+  },
+  "family_files": {
+    "DRAGONHYDRA-ODDS-MIRROR": 91,
+    "DRAGONHYDRA-OMNI": 112,
+    "DRAGONHYDRA-SCRAPP-INTELLIGENCE": 241,
+    "GENESIS-6-REALTIME-INTELLIGENCE": 140,
+    "GENESIS-6.1-FUTURE-RELEVANCE": 140,
+    "GENESIS-6.2-COGNITIVE-LOGISTICS": 146,
+    "SQL integration": 74,
+    "baseline": 44,
+    "characterization": 6,
+    "evidence": 452,
+    "frozen": 59,
+    "lab root": 73,
+    "release source": 696
+  },
+  "id": "DHR-G-001",
+  "local_git": [
+    {
+      "kind": "gitfile; not followed",
+      "recognized": true,
+      "root": "GENESIS-6-REALTIME-INTELLIGENCE/source"
+    },
+    {
+      "kind": "gitfile; not followed",
+      "recognized": true,
+      "root": "GENESIS-6.1-FUTURE-RELEVANCE/source"
+    },
+    {
+      "kind": "gitfile; not followed",
+      "recognized": true,
+      "root": "GENESIS-6.2-COGNITIVE-LOGISTICS/source"
+    },
+    {
+      "kind": "gitfile; not followed",
+      "recognized": true,
+      "root": "sqlserver-integration-20261104"
+    },
+    {
+      "kind": "gitfile; not followed",
+      "recognized": true,
+      "root": "release-source/dev5-ed78"
+    },
+    {
+      "kind": "gitfile; not followed",
+      "recognized": true,
+      "root": "release-source/dev6-delivery-20261103"
+    },
+    {
+      "kind": "gitfile; not followed",
+      "recognized": true,
+      "root": "release-source/dev6-evolution-20261103"
+    },
+    {
+      "kind": "gitfile; not followed",
+      "recognized": true,
+      "root": "release-source/dev6-verified-20261103"
+    },
+    {
+      "kind": "gitfile; not followed",
+      "recognized": true,
+      "root": "release-source/dev7-acl-repair-20261105"
+    },
+    {
+      "kind": "gitfile; not followed",
+      "recognized": true,
+      "root": "release-source/dev7-sqlserver-20261104"
+    },
+    {
+      "kind": "gitfile; not followed",
+      "recognized": true,
+      "root": "release-source/dev8-acl-delivery-20261105"
+    },
+    {
+      "kind": "gitfile; not followed",
+      "recognized": true,
+      "root": "release-source/dev8-release-draft-20261106"
+    },
+    {
+      "kind": "gitfile; not followed",
+      "recognized": true,
+      "root": "release-source/dev8-service-sid-reinstall-20261106"
+    },
+    {
+      "kind": "gitfile; not followed",
+      "recognized": true,
+      "root": "release-source/dev8-sql-receipt-20261106"
+    },
+    {
+      "kind": "gitfile; not followed",
+      "recognized": true,
+      "root": "DRAGONHYDRA-OMNI"
+    },
+    {
+      "head": "ac285bcf45dc58dafce05f9c46964b29c637ab3e",
+      "kind": "Git directory",
+      "outside_scoped_public": [
+        "2dc9bad3d475720cf58dc2b1042f51411a81dd5c",
+        "e0a31ba3ab50bdb051c3a93be843d8a3c6e472e4"
+      ],
+      "reachable": 13,
+      "refs": {
+        "refs/heads/distribution/android-wheel-007": "8b7c403a8b4fe1989d9078f6e64747bd67a31eb6",
+        "refs/heads/feature/autonomous-missions-010": "e0a31ba3ab50bdb051c3a93be843d8a3c6e472e4",
+        "refs/heads/feature/omni-awareness-009": "8b7c403a8b4fe1989d9078f6e64747bd67a31eb6",
+        "refs/heads/main": "ac285bcf45dc58dafce05f9c46964b29c637ab3e",
+        "refs/heads/mission005-beta2": "db58b3c4a50593e651cb32d16ea7ce693464c114",
+        "refs/heads/mission006-beta3": "5f8eee24040071b245cf463e2c128cc39660a238",
+        "refs/heads/preservation/omni-awareness-009": "2dc9bad3d475720cf58dc2b1042f51411a81dd5c",
+        "refs/heads/release/next-generation-0.3.0-beta.1": "0594876a2ebd6944b7a44ae54f7603d3790e93cd",
+        "refs/remotes/origin/distribution/android-wheel-007": "8b7c403a8b4fe1989d9078f6e64747bd67a31eb6",
+        "refs/remotes/origin/main": "0594876a2ebd6944b7a44ae54f7603d3790e93cd",
+        "refs/remotes/origin/release/next-generation-0.3.0-beta.1": "0594876a2ebd6944b7a44ae54f7603d3790e93cd",
+        "refs/tags/v0.2.0-beta.1": "ac285bcf45dc58dafce05f9c46964b29c637ab3e",
+        "refs/tags/v0.2.0-beta.2": "db58b3c4a50593e651cb32d16ea7ce693464c114",
+        "refs/tags/v0.3.0-beta.1": "d5675d0a8ae73db5fb6e21e2b2edbddd6a33a48e"
+      },
+      "root": "DRAGONHYDRA-SCRAPP-INTELLIGENCE/evidence/mission-004/public-source",
+      "shared": {
+        "DRAGONHYDRA": 0,
+        "DRAGONHYDRA-OMNI-INTELLIGENCE": 0,
+        "DRAGONHYDRA-SCRAPP-INTELLIGENCE": 11,
+        "DRAGONHYDRACHILD": 0
+      }
+    },
+    {
+      "kind": "gitfile; not followed",
+      "recognized": true,
+      "root": "DRAGONHYDRA-SCRAPP-INTELLIGENCE/evidence/mission-005/public-source"
+    }
+  ],
+  "observed_at": "2026-12-06T16:29:55.065527+00:00",
+  "other_exclusions": {
+    "outside_candidate_allowlist": 1978
+  },
+  "preserved_bytes": 114572,
+  "private_inventory": {
+    "path": "quarantine/core-next/inventory.json",
+    "sha256": "802354d9fc407d997eef9b912a42bb168b647c648b0a0c5149792663284baad3"
+  },
+  "public_refs": {
+    "DRAGONHYDRA": {
+      "branches": {
+        "continuity/genesis-20261031-a6": "a63068de10a111a7784bcf677101a66b693d0908",
+        "docs/core-next-dev6-delivery-20261103": "54fbfeabe4ef2db5c3df4a1a3607d95fc7b13ed4",
+        "docs/core-next-dev8-acl-recovery-20261105": "b56dc914063b0f0dc68a12fef82a2f0f7521282f",
+        "feature/cognitive-awareness-foundation": "adefc700a54bff9dc486fefcacfd0014eba27da1",
+        "feature/dragonhydra-sqlserver-20261104": "fa4dd93b4fb93eeff2f93f0362caa5ed3373c04a",
+        "feature/scientific-validation-spine": "a773d9fe14313f0af3bef3f0aec89f3391d81fa6",
+        "fix/core-next-dev7-windows-profile-acl-20261105": "0e5df36704eeeaadbbf2380cc5352473fc2ebf0b",
+        "fix/core-next-dev8-service-sid-reinstall-20261106": "2d603431aac0bd86f6ae07e07f124fdfdc0dccce",
+        "fix/core-next-dev8-sql-receipt-20261106": "937e054f11dd2c3e4b1ddb79b9b413f6d9ded9cc",
+        "fix/core-next-release-draft-lookup-20261106": "db8414ff6a08bd0c85310564771475e71d00e8a4",
+        "forensic/forecast-preservation-20261103": "4eca7ae0b68c7def8c8707f35de07c43058fec34",
+        "genesis2-checkpoint": "5f49cfdfa7c67245d381078edfad7414bdba5a65",
+        "genesis3-android-alpha": "7e04b4ca355cee0bc322b579146be348644c444c",
+        "main": "4d1b4b3d1960cdd047a9c857aafdc544961b9426",
+        "reconcile/genesis-20261102": "a4c0ecf1b7d0eaf35afdb7367ce8e464f285037e",
+        "release/core-next-20261101T1400Z": "ede5bf788097abc136eee2ae726248893fb4ae7b",
+        "release/core-next-dev5-20261102": "ed78fab282599a181d4254ab65a2fc2eaa5b7f50",
+        "release/core-next-dev6-verified-20261103": "795f962be36d30f8c30bcb1a2c3dc264b9b397e3",
+        "release/core-next-dev7-20261104": "c7f94787672ed96153c4c4cbe1a253bb64c2ba85",
+        "release/v0.4.0-alpha.1": "a1380545bd3bb225f400e7e328535ff692c0123a"
+      },
+      "commit": "a773d9fe14313f0af3bef3f0aec89f3391d81fa6",
+      "reachable_commits": 98,
+      "tags": {
+        "genesis-a9-20261101": "2e6520d5b6a7874881e5de85dbb6ececaef11d8f",
+        "genesis-continuity-20261031-a6": "9d6a9ef82f6f646ab020da5fb25969584e617299",
+        "genesis-linux-a6-20261031": "5cf69cb9ce4cb350f41cac10683903a8865a0d0b",
+        "genesis-linux-a7-20261101": "2ca96e94213cc6f516b6963052ef68ff1948af94",
+        "v0.1.0-alpha": "4d1b4b3d1960cdd047a9c857aafdc544961b9426",
+        "v0.2.0+genesis2.checkpoint": "5f49cfdfa7c67245d381078edfad7414bdba5a65",
+        "v0.2.0-genesis61-virtual.1": "67c531462e90bc79c653b74066101dfa5a1e4125",
+        "v0.3.0-android-alpha": "7e04b4ca355cee0bc322b579146be348644c444c",
+        "v0.3.0-genesis62-cognitive-logistics.1": "ce24647d2333f129f7509dc39bfb5bc2888b5ad2",
+        "v0.4.0-alpha.1": "a1380545bd3bb225f400e7e328535ff692c0123a",
+        "v0.4.1-dev.1-genesis-a6": "9d6a9ef82f6f646ab020da5fb25969584e617299",
+        "v0.5.0-dev.1-core-next": "953b67fa50dfa9d705f060f97b8a1af5d317c001",
+        "v0.5.0-dev.8-core-next-r2": "2d603431aac0bd86f6ae07e07f124fdfdc0dccce"
+      }
+    },
+    "DRAGONHYDRA-OMNI-INTELLIGENCE": {
+      "branches": {
+        "main": "54eb75740b2df26ac6efbde0d475460f8ec6674c",
+        "qa/science-draft-acceptance": "f7d2259c014745075befc523d61615e835a4429f",
+        "scientific-strategy-013": "4d64f00d9953ba7ccd09116addde18d94689aaa0",
+        "universal-knowledge-014": "54eb75740b2df26ac6efbde0d475460f8ec6674c",
+        "verification/releases-013-014": "bba2bc3e2e4f51d2ba1ef09690db5d7da39e71a9"
+      },
+      "commit": "54eb75740b2df26ac6efbde0d475460f8ec6674c",
+      "reachable_commits": 11,
+      "tags": {
+        "v0.4.0-beta.1": "a3232d016d8ea6ec6747e393f21a86f3ffdf7791",
+        "v0.5.0-beta.1": "4d64f00d9953ba7ccd09116addde18d94689aaa0",
+        "v0.6.0-beta.1": "54eb75740b2df26ac6efbde0d475460f8ec6674c"
+      }
+    },
+    "DRAGONHYDRA-SCRAPP-INTELLIGENCE": {
+      "branches": {
+        "distribution/android-wheel-007": "8b7c403a8b4fe1989d9078f6e64747bd67a31eb6",
+        "main": "0594876a2ebd6944b7a44ae54f7603d3790e93cd",
+        "release/next-generation-0.3.0-beta.1": "0594876a2ebd6944b7a44ae54f7603d3790e93cd"
+      },
+      "commit": "0594876a2ebd6944b7a44ae54f7603d3790e93cd",
+      "reachable_commits": 11,
+      "tags": {
+        "v0.2.0-beta.1": "ac285bcf45dc58dafce05f9c46964b29c637ab3e",
+        "v0.2.0-beta.2": "db58b3c4a50593e651cb32d16ea7ce693464c114",
+        "v0.3.0-beta.1": "0594876a2ebd6944b7a44ae54f7603d3790e93cd"
+      }
+    },
+    "DRAGONHYDRACHILD": {
+      "branches": {
+        "feature/cognitive-machine-awareness-v2": "8cfde5e7ca903cf187f646b6d43a3af283965e86",
+        "feature/dual-continuity-preservation": "89a9b1f29465e4ea7ae615af28b9ee3022081036",
+        "feature/localai-qwen-recovery": "6c7c3ba401a7d103acbad2df3e173f5db2234b1d",
+        "main": "69922c7b2deda5e0242f819d5d48b0b77d712b22"
+      },
+      "commit": "69922c7b2deda5e0242f819d5d48b0b77d712b22",
+      "reachable_commits": 10,
+      "tags": {}
+    }
+  },
+  "schema": 1,
+  "scientific_scope": "Byte identity is scoped to the pinned public trees, current Regenesis checkpoint, 45 prior private blobs, and selected G paths. Independent behavior not established. No donor program, database or benchmark executed.",
+  "source": "G:\\New folder (5)\\DRAGONHYDRA-CORE-NEXT-LAB",
+  "source_comparison_coverage": {
+    "DRAGONHYDRA": {
+      "exact": 242,
+      "newline": 0
+    },
+    "DRAGONHYDRA-OMNI-INTELLIGENCE": {
+      "exact": 0,
+      "newline": 0
+    },
+    "DRAGONHYDRA-SCRAPP-INTELLIGENCE": {
+      "exact": 41,
+      "newline": 0
+    },
+    "DRAGONHYDRACHILD": {
+      "exact": 0,
+      "newline": 0
+    },
+    "J-quarantine": {
+      "exact": 0,
+      "newline": 0
+    },
+    "REGENESIS@9e955c7": {
+      "exact": 0,
+      "newline": 0
+    }
+  },
+  "source_files_preserved": 17
+}

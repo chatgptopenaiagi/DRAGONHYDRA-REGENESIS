@@ -1,0 +1,68 @@
+{
+  "id": "DHR-G-001",
+  "recorded_at": "2026-12-06T16:35:13.935476+00:00",
+  "root_source": "G:\\New folder (5)\\DRAGONHYDRA-CORE-NEXT-LAB",
+  "project": "C:\\xampp\\DRAGONHYDRA-REGENESIS",
+  "previous_research_checkpoint": "9e955c726a847ec2d06ffa40de8a97ce0fb295fa",
+  "private_verify": [
+    {
+      "argv": [
+        "C:\\Python315\\python.exe",
+        "-I",
+        "-B",
+        "recovery/core-next/formula_witness.py"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": "...\r\n----------------------------------------------------------------------\r\nRan 3 tests in 0.000s\r\n\r\nOK"
+    },
+    {
+      "argv": [
+        "C:\\Python315\\python.exe",
+        "-I",
+        "-B",
+        "recovery/core-next/verify.py",
+        "--private"
+      ],
+      "exit": 0,
+      "stdout": "Private source and copy checks: 17 files, 114572 bytes\r\nG recovery supplement hashes verified: 9",
+      "stderr": ""
+    }
+  ],
+  "tests": {
+    "original": 72,
+    "bundesliga": 27,
+    "formula_witness": 3,
+    "failures": 0,
+    "skipped_tests": 0
+  },
+  "pre_recovery_replay": {
+    "checkpoint": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+    "bundesliga": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4"
+  },
+  "post_recovery_replay": {
+    "checkpoint": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+    "bundesliga": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4"
+  },
+  "observed_classification": {
+    "exact-reference": 254,
+    "unique-preserved": 17,
+    "within-donor-exact": 5
+  },
+  "private_manifest": {
+    "path": "quarantine/core-next/inventory.json",
+    "sha256": "802354d9fc407d997eef9b912a42bb168b647c648b0a0c5149792663284baad3"
+  },
+  "manifest_sha256": "49d0cf31ac3c8667fd320a0311dacb69d1328662b971b15683ee5f82b834b8de",
+  "acl_observation": "Directory inherits full control only for the current local Administrator account and SYSTEM.",
+  "skips": [
+    "99 credential-like path encounters excluded before content access",
+    "16 Gitfile pointers not followed",
+    "Database contents, raw datasets, operational connectors, executables, installers and private browser state excluded"
+  ],
+  "limitations": [
+    "Counts are bounded to 164 selected directories",
+    "Byte uniqueness scoped to pinned public histories, frozen Regenesis and prior J quarantine",
+    "Synthetic formula distinction only; donor execution and performance unverified"
+  ]
+}

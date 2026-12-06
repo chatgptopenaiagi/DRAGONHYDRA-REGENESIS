@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "record": "DHR-G-001",
+  "extends": "RECOVERY-MANIFEST.json",
+  "recorded_at": "2026-12-06T16:34:17.899049+00:00",
+  "selection": {
+    "directories": 164,
+    "candidates": 276,
+    "cap": {
+      "blobs": 128,
+      "candidate_bytes": 83886080,
+      "file_bytes": 524288,
+      "files": 1800,
+      "preserve_bytes": 20971520
+    }
+  },
+  "private_inventory": {
+    "path": "quarantine/core-next/inventory.json",
+    "sha256": "802354d9fc407d997eef9b912a42bb168b647c648b0a0c5149792663284baad3"
+  },
+  "file_sha256": {
+    "recovery/core-next/DONOR-REGISTRY.json": "f20546dc32bfd1d909f20728c5a7deecd60adf39a1b2b43b2abec6ce6b253545",
+    "recovery/core-next/MATHEMATICAL-INSTRUMENTS.md": "dfb050b98f3cf1efd5c86ac993ec620a44344382ab81053fa3215b8e6ab0cfc0",
+    "recovery/core-next/RESEARCH-BACKLOG.md": "ed6c692ff50c76aadf4da8ac237a15b2a83873e86ef9e291c20f65525a0d073d",
+    "recovery/core-next/FORMULA-WITNESS.json": "1a4e66b3bbe5306bdcfd7ffe72642f498d1f75e87ba7c6cf1ce30e76303c2521",
+    "recovery/core-next/SURVIVOR-SUMMARY.json": "f4c278e0e40744ee5fbe35fc7f6e4bdffb2e68256f908d3712fb0e8c0d4b6834",
+    "recovery/core-next/inspect_source.py": "c120c213d3999c654e9e42c5bc69bb19ece1e7351d584df60b0c71d77154e2c3",
+    "recovery/core-next/verify.py": "62d4381d642605cf107a8e08b2ede4011121c7e1b4b103511ea01044162a4f81",
+    "recovery/core-next/public_refs.py": "62e3f09e27397ba6326d7598a44134498d9603f4779f5c27afd465a026ba7ba7",
+    "recovery/core-next/formula_witness.py": "9d0022516413d6397e62ef8cbf2a7896817e1fae78988486952746ff5d66512e"
+  },
+  "source": "G:\\New folder (5)\\DRAGONHYDRA-CORE-NEXT-LAB",
+  "private_copies": 17,
+  "directory": "quarantine/core-next/blobs",
+  "frozen_before": {
+    "checkpoint": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+    "bundesliga": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4"
+  },
+  "db_copies": 0,
+  "exclusions": {
+    "outside_candidate_allowlist": 1978
+  },
+  "credential_like_path_encounters_skipped": 99
+}

@@ -1,0 +1,17 @@
+{
+  "inputs": "synthetic, neutral venue, symmetric baseline win masses",
+  "equal": {
+    "decisive_strength_ratio": 1,
+    "fixed_frequency_draw": 0.2537313432835821,
+    "davidson_draw": 0.2537313432835821
+  },
+  "ten_to_one": {
+    "decisive_strength_ratio": 10,
+    "fixed_frequency_draw": 0.2537313432835821,
+    "davidson_draw": 0.16352028681222486
+  },
+  "source_path": "DRAGONHYDRA-OMNI/application/living/season_models.py",
+  "source_sha256": "c3c1595da6330afdb4a3760a2550c2ab1790386972d295f674ab9565d9b1f5db",
+  "local_git_blob": "696996213ec4d9a9335262b80957c96864728e5c",
+  "scope": "Independent mathematics after Bundesliga closure. No donor execution, original predictions, historic performance claim or change to DHR-BL-001."
+}
