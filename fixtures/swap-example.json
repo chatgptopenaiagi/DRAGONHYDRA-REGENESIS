@@ -1,0 +1,35 @@
+{
+  "labels": [
+    "Home",
+    "Draw",
+    "Away"
+  ],
+  "reference_pct": [
+    [
+      "Home",
+      "54.8"
+    ],
+    [
+      "Draw",
+      "25.5"
+    ],
+    [
+      "Away",
+      "19.6"
+    ]
+  ],
+  "candidate_pct": [
+    [
+      "Home",
+      "54.8"
+    ],
+    [
+      "Draw",
+      "19.6"
+    ],
+    [
+      "Away",
+      "25.5"
+    ]
+  ]
+}

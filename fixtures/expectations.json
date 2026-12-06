@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "cases": {
+    "documented-reference": "REPRODUCED",
+    "reported-transposition": "CONTRADICTED",
+    "incomplete-evidence": "ABSTAINED",
+    "reformatted-order": "REPRODUCED",
+    "incomplete-claim": "CONTRADICTED",
+    "impossible-value": "CONTRADICTED",
+    "observed-at-publication": "ABSTAINED",
+    "reconstructed-at-publication": "REPRODUCED"
+  }
+}
