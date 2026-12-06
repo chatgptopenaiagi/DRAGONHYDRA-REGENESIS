@@ -1,0 +1,27 @@
+[CmdletBinding()]
+param([ValidateSet('show','build','smoke','replay','test','requests','seal','publish')][string]$Action='show')
+$ErrorActionPreference='Stop'
+$root='C:\xampp\DRAGONHYDRA-REGENESIS'
+if ($PSScriptRoot -ne $root) {throw 'Incorrect project root'}
+$dir=Join-Path $root 'optional\odds-observatory'
+foreach($path in @('C:\xampp',$root,(Join-Path $root 'optional'),$dir,"$dir\state","$dir\state\webview","$dir\bin","$dir\obj")) {
+ if((Test-Path -LiteralPath $path) -and ((Get-Item -Force -LiteralPath $path).Attributes -band [IO.FileAttributes]::ReparsePoint)){throw 'Redirected application directory'}
+}
+$py='C:\Users\Administrator\anaconda3\python.exe'
+$bin="$dir\bin\Release\net10.0-windows\DragonHydra.OddsObservatory.exe"
+Push-Location -LiteralPath $dir
+try {
+ [IO.Directory]::CreateDirectory("$dir\state\temp")|Out-Null
+ $env:DOTNET_CLI_HOME="$dir\state\dotnet";$env:NUGET_PACKAGES="$dir\state\nuget";$env:TEMP="$dir\state\temp";$env:TMP=$env:TEMP
+ $env:DOTNET_CLI_TELEMETRY_OPTOUT='1';$env:DOTNET_SKIP_FIRST_TIME_EXPERIENCE='1';$env:DOTNET_GENERATE_ASPNET_CERTIFICATE='false';$env:DOTNET_NOLOGO='1';$env:DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE='true'
+ if($Action -eq 'build' -or ($Action -in @('show','smoke') -and !(Test-Path -LiteralPath $bin))){
+   & 'C:\Program Files\dotnet\dotnet.exe' build Observatory.csproj -c Release --disable-build-servers --configfile NuGet.Config -p:UseSharedCompilation=false
+   if($LASTEXITCODE){exit $LASTEXITCODE}
+ }
+ if($Action -eq 'build'){Write-Output $bin;exit 0}
+ if($Action -eq 'show'){Start-Process -FilePath $bin -WorkingDirectory $dir;exit 0}
+ if($Action -eq 'smoke'){$p=Start-Process -FilePath $bin -ArgumentList '--smoke' -WorkingDirectory $dir -PassThru -Wait;if($p.ExitCode){Get-Content "$dir\state\smoke-error.txt" -ErrorAction SilentlyContinue};exit $p.ExitCode}
+ if($Action -eq 'publish'){if((Read-Host 'Append this verified edition to both dedicated SQL stores? Type APPEND') -cne 'APPEND'){exit 1};& $py -I -B store.py sync --operator-confirmed;exit $LASTEXITCODE}
+ if($Action -eq 'test'){& $py -I -B test_odds.py;exit $LASTEXITCODE}
+ & $py -I -B backend.py $Action;exit $LASTEXITCODE
+} finally {Pop-Location}
