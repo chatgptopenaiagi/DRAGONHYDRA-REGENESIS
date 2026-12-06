@@ -1,0 +1,125 @@
+{
+  "observation": "2026-12-06T19:36:07.107707+00:00",
+  "results": {
+    "x86/list": {
+      "status": "verified",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 1.08659,
+        "sampled_peak_working_set_bytes": 30617600,
+        "sampled_cpu_s": 0.42188,
+        "samples": 9
+      },
+      "OLE": [
+        "ADsDSOObject",
+        "MSDAORA",
+        "MSDAOSP",
+        "MSDASQL",
+        "MSDASQL Enumerator",
+        "MSDataShape",
+        "MSOLAP",
+        "MSOLEDBSQL",
+        "MSOLEDBSQL Enumerator",
+        "MSOLEDBSQL19",
+        "MSOLEDBSQL19 Enumerator",
+        "Microsoft.Jet.OLEDB.4.0",
+        "SQLOLEDB",
+        "SQLOLEDB Enumerator",
+        "SSISOLEDB",
+        "Windows Search Data Source"
+      ],
+      "ADO": [
+        "System.Data.Odbc",
+        "System.Data.OleDb",
+        "System.Data.OracleClient",
+        "System.Data.SqlClient"
+      ]
+    },
+    "x86/rda": {
+      "status": "failed",
+      "resources": {
+        "exit": 1,
+        "timed_out": false,
+        "elapsed_s": 0.21794,
+        "sampled_peak_working_set_bytes": 31490048,
+        "sampled_cpu_s": 0.125,
+        "samples": 3
+      },
+      "category": "Failure COMException"
+    },
+    "x86/bridge": {
+      "status": "verified",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.31172,
+        "sampled_peak_working_set_bytes": 42504192,
+        "sampled_cpu_s": 0.15625,
+        "samples": 5
+      },
+      "transport": "Shared memory",
+      "sample_variance": 2.5
+    },
+    "x64/list": {
+      "status": "verified",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 8.60424,
+        "sampled_peak_working_set_bytes": 32169984,
+        "sampled_cpu_s": 0.48438,
+        "samples": 9
+      },
+      "OLE": [
+        "ADsDSOObject",
+        "MSDAOSP",
+        "MSDASQL",
+        "MSDASQL Enumerator",
+        "MSDataShape",
+        "MSOLAP",
+        "MSOLEDBSQL",
+        "MSOLEDBSQL Enumerator",
+        "MSOLEDBSQL19",
+        "MSOLEDBSQL19 Enumerator",
+        "SQLNCLIRDA11",
+        "SQLNCLIRDA11 Enumerator",
+        "SQLOLEDB",
+        "SQLOLEDB Enumerator",
+        "SSISOLEDB",
+        "Windows Search Data Source"
+      ],
+      "ADO": [
+        "System.Data.Odbc",
+        "System.Data.OleDb",
+        "System.Data.OracleClient",
+        "System.Data.SqlClient"
+      ]
+    },
+    "x64/rda": {
+      "status": "failed",
+      "resources": {
+        "exit": 1,
+        "timed_out": false,
+        "elapsed_s": 0.27763,
+        "sampled_peak_working_set_bytes": 38719488,
+        "sampled_cpu_s": 0.1875,
+        "samples": 4
+      },
+      "category": "Failure COMException"
+    },
+    "x64/bridge": {
+      "status": "verified",
+      "resources": {
+        "exit": 0,
+        "timed_out": false,
+        "elapsed_s": 0.68805,
+        "sampled_peak_working_set_bytes": 56266752,
+        "sampled_cpu_s": 0.51562,
+        "samples": 10
+      },
+      "transport": "Shared memory",
+      "sample_variance": 2.5
+    }
+  }
+}

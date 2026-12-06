@@ -24,6 +24,8 @@ def main(action):
         import unittest
         suite=unittest.defaultTestLoader.discover(str(HERE),pattern="test_fusion.py")
         return int(not unittest.TextTestRunner(verbosity=2).run(suite).wasSuccessful())
+    if action=="mcp-smoke":
+        return subprocess.call([sys.executable,"-I","-B",str(HERE/"science_mcp_probe.py")])
     dest=HERE/".tmp"/"runs"/uuid.uuid4().hex;dest.mkdir(parents=True)
     print("New local run",dest,flush=True)
     if action=="replay":
@@ -35,14 +37,16 @@ def main(action):
         from vendor_probe import run as vendor
         from publication import publish
         from labplot_smoke import observe
-        d=db(dest);drivers(dest);host(dest);rows=cycle(dest)
+        from provider_inventory import run as providers
+        d=db(dest);drivers(dest);providers(dest);host(dest);rows=cycle(dest)
         from time_series import run as timeseries
         timeseries(dest);observe(dest);ssms(dest);vendor(dest);publish(dest,dest/"CAPABILITY-REGISTRY.json")
         return int(any(d["probes"][k]["result"]["status"]!="verified" for k in ("postgresql","sqlserver")) or rows["sqlite"]["status"]!="verified" or any(v["status"]=="contradicted" for v in rows.values()))
     if action=="database":
         from database_cycle import cycle
         from driver_matrix import run
-        report=cycle(dest);run(dest)
+        from provider_inventory import run as providers
+        report=cycle(dest);run(dest);providers(dest)
         print(json.dumps({k:v["result"]["status"] for k,v in report["probes"].items()}))
         return 0 if all(report["probes"][k]["result"]["status"]=="verified" for k in ("postgresql","sqlserver")) else 1
     if action=="science":
@@ -55,8 +59,6 @@ def main(action):
         run(dest);return int(vendor(dest)["status"]!="catalog_verified")
     if action=="gui-smoke":
         return subprocess.call([sys.executable,"-I","-B",str(HERE/"center.py"),"--smoke",str(dest/"center.png")])
-    if action=="mcp-smoke":
-        return subprocess.call([sys.executable,"-I","-B",str(HERE/"science_mcp_probe.py")])
     if action=="gpu-viewer":
         from viewer import view
         return int(not view())

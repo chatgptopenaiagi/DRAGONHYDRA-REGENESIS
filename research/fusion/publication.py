@@ -39,7 +39,7 @@ def publish(dest,registry):
         from ssms_cards import extend
         extend(inventory,load_file(dest/"ssms.json"),load_file(dest/"microsoft-mcp.json"))
     write(registry,dict(schema=1,observed_utc=utc(),base_registry="../../CAPABILITY-REGISTRY.json",instruments=inventory,
-        database_details="observed/database.json",driver_details="observed/driver-matrix.json",host_details="observed/host.json"))
+        database_details="observed/database.json",driver_details="observed/driver-matrix.json",host_details="observed/host.json",provider_inventory="observed/provider-inventory.json"))
     comparisons=[(k,m,format(v,".17g")) for k,r in science.items() for m,v in r.get("values",{}).items() if type(v) in (float,int)]
     for k in ("postgresql","sqlserver"):
         comparisons.extend((k,m,format(v,".17g")) for m,v in db[k]["result"].get("descriptive",{}).get("values",{}).items())

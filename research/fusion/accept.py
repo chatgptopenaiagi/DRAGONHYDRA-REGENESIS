@@ -24,7 +24,7 @@ def run(dest):
         log+=["\n"+name]+kept
         cmd=dict(name=name,argv=list(map(str,args)),started_utc=stamp,exit=p.returncode,elapsed_s=round(time.monotonic()-start,3),
             checks=sum(counts)+checks,stdout_sha256=hashlib.sha256(p.stdout).hexdigest(),stderr_sha256=hashlib.sha256(p.stderr).hexdigest())
-        if name in ("Prospective verify","InstrumentCenter reference","InstrumentCenter mcp-smoke") and p.returncode==0:cmd["observation"]=json.loads(p.stdout)
+        if name in ("Prospective verify","InstrumentCenter reference","InstrumentCenter mcp-smoke") and p.returncode==0:cmd["observation"]=json.loads(p.stdout.strip().splitlines()[-1])
         commands.append(cmd);print(name,p.returncode,cmd["checks"],flush=True)
     post=protected()
     report=dict(observed_utc=utc(),tested_commit=subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip(),

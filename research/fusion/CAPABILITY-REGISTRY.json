@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "observed_utc": "2026-12-06T19:29:22.915676+00:00",
+  "observed_utc": "2026-12-06T19:36:34.322542+00:00",
   "base_registry": "../../CAPABILITY-REGISTRY.json",
   "instruments": {
     "postgresql": {
@@ -655,7 +655,7 @@
       "installed_file": true,
       "home": "https://www.anaconda.com/",
       "status": "verified",
-      "last_verified_utc": "2026-12-06T19:28:42.4449979Z",
+      "last_verified_utc": "2026-12-06T19:30:46.0388690Z",
       "artifacts": [
         "observed/host.json"
       ]
@@ -911,5 +911,6 @@
   },
   "database_details": "observed/database.json",
   "driver_details": "observed/driver-matrix.json",
-  "host_details": "observed/host.json"
+  "host_details": "observed/host.json",
+  "provider_inventory": "observed/provider-inventory.json"
 }
