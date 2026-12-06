@@ -1,0 +1,11 @@
+# Scientific method
+
+The first hypothesis is that a total-probability check can accept an incorrect assignment. The labeled reference and the reported transcription produce the same sum. The experiment permutes the values, permutes whole label/value rows as a control, removes evidence and injects invalid probabilities. A valid row reorder preserves its result. A swap across distinct labeled values changes it. Two equal probabilities would leave an exchange numerically unidentifiable.
+
+REPRODUCED means the supplied claim agrees with the labeled reference at the specified precision. CONTRADICTED means a supplied claim fails a structural or numerical check against sufficient reference evidence. ABSTAINED means evidence for comparison is missing, invalid or unavailable by the chosen clock. These statuses describe a document comparison. The historical match outcome and the model's original output require separate evidence.
+
+Source publication and local capture are independent fields. The observed clock requires both by the cutoff. The retrospective publication clock explicitly assumes availability at the published time even when this project acquired the source later. Later revisions carry new hashes. Removing a suffix from an otherwise valid chain requires comparison to an external frozen hash to detect.
+
+The development fixture has 30 invented results with exact event, publication and observation times. Twelve train two league-wide scoring rates and a smoothed outcome baseline. Eight subsequent results select a blend from five prespecified weights. Ten later results score the frozen forecasts. The smallest weight wins an exact calibration tie. Future, unpublished and late-captured results are withheld. A perturbation to holdout scores must leave model probabilities and selection unchanged.
+
+The independent score checks use closed-form expectations. The labeled acceptance expectations entered Git before the observation file was created. Archive totals describe the identified snapshots. Historical retrieval cannot establish a live forecasting advantage. Prospective model promotion requires independently collected, time-stamped forecasts and an untouched outcome cohort.

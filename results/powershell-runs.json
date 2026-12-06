@@ -1,0 +1,107 @@
+{
+  "observed_at": "2026-12-06T15:56:14.614455+00:00",
+  "cwd": "C:\\xampp\\DRAGONHYDRA-REGENESIS",
+  "runs": [
+    {
+      "action": "show",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Observatory.ps1"
+      ],
+      "exit": 0,
+      "elapsed_ns": 585416500,
+      "stdout_sha256": "137d4c736edaa47c349767b52b81d2c2a5edded538865ff92bc717da0d0dd1aa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 1614
+    },
+    {
+      "action": "compare",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Observatory.ps1",
+        "compare",
+        "-InputFile",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\fixtures\\swap-example.json"
+      ],
+      "exit": 0,
+      "elapsed_ns": 566635900,
+      "stdout_sha256": "229e0d88ea61ea458ed0bcd4daa3f93ba9f63f1667dbab84417bcef06fff377d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 320
+    },
+    {
+      "action": "test",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Observatory.ps1",
+        "test"
+      ],
+      "exit": 0,
+      "elapsed_ns": 954679300,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "1f8f2a8c84fc2721dbf569000aa7e7a458dbdcbecd8b8f766987372d8a949073",
+      "stdout_bytes": 0,
+      "tests": 72,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "action": "verify",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Observatory.ps1",
+        "verify"
+      ],
+      "exit": 0,
+      "elapsed_ns": 548075200,
+      "stdout_sha256": "9af94d5fea6d7e130572762f6a847f5e91d27d35bc57668f87a075691768d7fa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 98
+    },
+    {
+      "action": "replay",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Observatory.ps1",
+        "replay"
+      ],
+      "exit": 0,
+      "elapsed_ns": 500098300,
+      "stdout_sha256": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 16947,
+      "canonical_sha256": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+      "raw_matches_frozen": true
+    },
+    {
+      "action": "replay",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Observatory.ps1",
+        "replay"
+      ],
+      "exit": 0,
+      "elapsed_ns": 513419700,
+      "stdout_sha256": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 16947,
+      "canonical_sha256": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+      "raw_matches_frozen": true
+    }
+  ],
+  "repeat_stdout_identical": true,
+  "canonical_replay_sha256": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790"
+}

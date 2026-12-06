@@ -1,0 +1,116 @@
+{
+  "observed_at": "2026-12-06T15:53:59.379555+00:00",
+  "source": "J:\\DRAGONHYDRA-FOOTBALL-LIVE",
+  "public": "https://github.com/chatgptopenaiagi/DRAGONHYDRA-FOOTBALL-LIVE",
+  "head": "c7b46ccd957c7a40272dd8f0f4e65fa07a807c79",
+  "public_refs": {
+    "refs/remotes/public/feature/cognitive-browser-shell": "c7b46ccd957c7a40272dd8f0f4e65fa07a807c79",
+    "refs/remotes/public/feature/initial-football-live-platform": "f9511b6d550a3ecd0fe40ae4e69af91277d17786",
+    "refs/remotes/public/feature/living-runtime": "94b4808eb8e10d6f16369fcff5e4c3415b5c79df",
+    "refs/remotes/public/feature/public-distribution": "d25605e38e79305c094bcf9371edd49547122d7e",
+    "refs/remotes/public/gh-pages": "ed74affab86191c70f01d86c8624b8b9add92509",
+    "refs/remotes/public/main": "c414dec748fa4e5873ac0379c63504342fe7c2b0",
+    "refs/remotes/public/repair/v0.1.0-beta.1-r1": "51a9a054a0a0afbd37d3ad5fce65fa2d5cd70b9b",
+    "refs/tags/v0.1.0-beta.1": "1d9addafa90f0b26f46e3af012972b44360e6ec8",
+    "refs/tags/v0.1.0-beta.2": "ff568e88263f55e4e8df8482e0c86b8a3fbfd526",
+    "refs/tags/v0.1.0-beta.3": "94b4808eb8e10d6f16369fcff5e4c3415b5c79df",
+    "refs/tags/v0.1.0-beta.4": "ed6b920e2e75672681c6a03dce3674ecdfbff491",
+    "refs/tags/v0.1.0-beta.5": "763e8ed58a62d9f9564b12fc8783707b94c907d0"
+  },
+  "local_refs": {
+    "HEAD": "c7b46ccd957c7a40272dd8f0f4e65fa07a807c79",
+    "refs/heads/feature/cognitive-browser-shell": "c7b46ccd957c7a40272dd8f0f4e65fa07a807c79",
+    "refs/heads/feature/initial-football-live-platform": "f9511b6d550a3ecd0fe40ae4e69af91277d17786",
+    "refs/heads/feature/living-runtime": "3d08670fe586eb27b121802e6f676be8f57e9594",
+    "refs/heads/feature/public-distribution": "d25605e38e79305c094bcf9371edd49547122d7e",
+    "refs/heads/main": "cc89bf638ee3cf6fe79d147875271fb1d74cf26f",
+    "refs/heads/repair/v0.1.0-beta.1-r1": "51a9a054a0a0afbd37d3ad5fce65fa2d5cd70b9b",
+    "refs/remotes/origin/feature/cognitive-browser-shell": "c7b46ccd957c7a40272dd8f0f4e65fa07a807c79",
+    "refs/remotes/origin/feature/initial-football-live-platform": "f9511b6d550a3ecd0fe40ae4e69af91277d17786",
+    "refs/remotes/origin/feature/living-runtime": "94b4808eb8e10d6f16369fcff5e4c3415b5c79df",
+    "refs/remotes/origin/feature/public-distribution": "d25605e38e79305c094bcf9371edd49547122d7e",
+    "refs/remotes/origin/main": "c414dec748fa4e5873ac0379c63504342fe7c2b0",
+    "refs/remotes/origin/repair/v0.1.0-beta.1-r1": "51a9a054a0a0afbd37d3ad5fce65fa2d5cd70b9b",
+    "refs/tags/v0.1.0-beta.1": "f9511b6d550a3ecd0fe40ae4e69af91277d17786",
+    "refs/tags/v0.1.0-beta.2": "ff568e88263f55e4e8df8482e0c86b8a3fbfd526",
+    "refs/tags/v0.1.0-beta.3": "94b4808eb8e10d6f16369fcff5e4c3415b5c79df",
+    "refs/tags/v0.1.0-beta.4": "ed6b920e2e75672681c6a03dce3674ecdfbff491",
+    "refs/tags/v0.1.0-beta.5": "d25605e38e79305c094bcf9371edd49547122d7e",
+    "worktrees/beta1-repair-source/HEAD": "51a9a054a0a0afbd37d3ad5fce65fa2d5cd70b9b",
+    "worktrees/public-delivery-source/HEAD": "d25605e38e79305c094bcf9371edd49547122d7e",
+    "worktrees/published-documentation/HEAD": "c414dec748fa4e5873ac0379c63504342fe7c2b0"
+  },
+  "reachable_local": 22,
+  "reachable_public": 23,
+  "reachable_shared": 22,
+  "local_only": [],
+  "tracked": 195,
+  "head_paths": 195,
+  "staged": [],
+  "working_vs_index": {
+    "exact": 96,
+    "line-ending-equivalent": 99,
+    "missing": 0,
+    "unhashed": 0
+  },
+  "untracked": 34020,
+  "files": 34215,
+  "bytes": 7421028168,
+  "dispositions": {
+    "duplicate": 232,
+    "generated": 30000,
+    "uncertain": 3938,
+    "unique": 45
+  },
+  "unique_groups": {
+    "DRAGONHYDRA-REAL-FOOTBALL-VALIDATION": 11,
+    "DRAGONHYDRA-SCIENTIFIC-INTELLIGENCE": 34
+  },
+  "quarantine_files": 45,
+  "quarantine_distinct_sha256": 45,
+  "quarantine_logical_bytes": 434107,
+  "private_manifests": {
+    "quarantine/inventory.json": "57de19478db81debdc85b4dcee7f523d34cd118e62401d46da353f1ce7fbc43e",
+    "quarantine/comparison.json": "dc2578afd9964b2feff784f993942fee678b7367ac7278bfabdefda5c603545b"
+  },
+  "archive_package_files": 596,
+  "archive_types": {
+    ".apk": 23,
+    ".exe": 269,
+    ".zip": 60,
+    ".whl": 32,
+    ".gz": 212
+  },
+  "package_hash_checks": 42,
+  "package_hash_match": 37,
+  "package_hashed_bytes": 796756941,
+  "dbs": 40,
+  "database_types_by_suffix": {
+    ".sqlite3": 23,
+    ".db": 2,
+    ".sqlite": 15
+  },
+  "registry_schema_counts": {
+    "format": "SQLite 3",
+    "status": "immutable metadata only",
+    "table_rows": {
+      "decisions": 7,
+      "experiments": 7,
+      "replays": 7
+    }
+  },
+  "empty_ambiguous_names": [
+    ".gitignor",
+    "CHANGELOG.m",
+    "CONTINUITY.jso",
+    "MANIFEST.i",
+    "README.m",
+    "RUNTIME-MANIFEST.jso",
+    "go.mo",
+    "manifest.g",
+    "pyproject.tom"
+  ],
+  "uniqueness_scope": "Relative to all reachable Football Live public Git blobs; generated release packages separately compared against available asset digests.",
+  "protections": "Quarantine has protected Windows ACL, user and SYSTEM access, Git ignore, inert hash filenames. No working tree repair or donor Git config usage. Database metadata only; no database copied.",
+  "exclusions": "Private runtime/browser state, credential-like paths, rights-unclear source data, binaries and third-party packages. Package byte checks limited to eligible dist and release-history sizes and 768 MiB. Other database formats inferred from suffix only. Unreachable Git objects and unrelated projects not examined."
+}

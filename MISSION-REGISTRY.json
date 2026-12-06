@@ -1,0 +1,35 @@
+{
+  "id": "DHR-001",
+  "title": "DRAGONHYDRA REGENESIS — Scientific Genome Recovery",
+  "desktop_chat_id": "01a24bf8-b9a9-7893-aa7e-3906d1211488",
+  "host_id": "local",
+  "machine": "DESKTOP-5KFJFVE",
+  "project": "C:\\xampp\\DRAGONHYDRA-REGENESIS",
+  "objective": "Preserve traceable donor evidence and test an independent CPU observatory against numerical, semantic and temporal failures.",
+  "acceptance": [
+    "Identify donor commits, rights and checksums",
+    "Verify selected archival bytes",
+    "Reproduce labeled agreement, contradiction and abstention",
+    "Demonstrate deterministic offline replay",
+    "Prove temporal isolation with positive and adverse tests",
+    "Report source and execution limitations"
+  ],
+  "preflight": {
+    "target_absent": true,
+    "target_parent_normal_directory": true,
+    "physical_drive": "fixed local NTFS C:",
+    "cpu": "AMD Ryzen 5 5600G",
+    "logical_processors": 12,
+    "available_physical_bytes": 44641796096,
+    "free_volume_bytes": 635573710848,
+    "active_work_check": "Recent Desktop chat inventory plus exclusive creation; no other listed chat had the target path.",
+    "isolation": "One Desktop task; no service, installation, donor working-tree mutation, or remote publication requested."
+  },
+  "additional_scope": [
+    "Read-only comparison of J:\\DRAGONHYDRA-FOOTBALL-LIVE to public Git refs with private hash verification",
+    "Optional metadata-only Godot discovery; viewer design deferred"
+  ],
+  "p0_p3": "Acceptance tracked in ENGINEERING-RECEIPT.json",
+  "p4": "Prioritized hypotheses in RESEARCH-BACKLOG.md",
+  "p5": "Distribution investigation deferred pending further independent validation"
+}

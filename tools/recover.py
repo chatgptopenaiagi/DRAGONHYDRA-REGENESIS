@@ -106,7 +106,7 @@ def main():
                    tag_lead=TAGS.get(name), tag_lead_commit=tag_map.get(TAGS.get(name)),
                    rights=license_meta, disposition=scope,
                    components=[{'path':p, 'blob':x['sha'], 'bytes':x['size']}
-                               for p,x in files.items() if KEY.search(p) or (p.lower().endswith(('.py','.rs','.md','.sql','.csv','.db','.sqlite','.parquet')) and not '/' in p)],
+                               for p,x in files.items() if KEY.search(p) or p.lower().endswith(('.py','.rs','.md','.sql','.csv','.db','.sqlite','.sqlite3','.parquet')) or p in ('data/sources.json','data/strategy-sources.json','dragonhydra/assets/strategies.json')],
                    releases=[{'tag':x['tag_name'],'published_at':x['published_at'],'url':x['html_url'],
                               'assets':[{'name':a['name'],'bytes':a['size'],'digest':a['digest']}
                                         for a in x['assets']]} for x in releases])

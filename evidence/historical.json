@@ -1,0 +1,46 @@
+{
+  "id": "football-live-documented-transposition",
+  "domain": "football-1x2",
+  "teams": [
+    "Leyton Orient",
+    "Peterboro"
+  ],
+  "engine": "DragonHydra",
+  "narrator": "Qwen",
+  "expected_pct": [
+    [
+      "Home",
+      "54.8"
+    ],
+    [
+      "Draw",
+      "25.5"
+    ],
+    [
+      "Away",
+      "19.6"
+    ]
+  ],
+  "reported_claim_pct": [
+    [
+      "Home",
+      "54.8"
+    ],
+    [
+      "Draw",
+      "19.6"
+    ],
+    [
+      "Away",
+      "25.5"
+    ]
+  ],
+  "source_url": "https://github.com/chatgptopenaiagi/DRAGONHYDRA-FOOTBALL-LIVE/blob/d25605e38e79305c094bcf9371edd49547122d7e/docs/COGNITIVE-BROWSER.md",
+  "commit": "d25605e38e79305c094bcf9371edd49547122d7e",
+  "git_blob": "0157b626242a0ed9205624c9e4f329138c378a51",
+  "source_sha256": "6cb059027e36351626378c30ae31a3d3fc478fec3f5ad2097353eef829d5e76c",
+  "source_published_at": "2026-12-03T13:39:12Z",
+  "publication_basis": "tagged GitHub release",
+  "observed_at": "2026-12-06T15:53:09.145308+00:00",
+  "interpretation": "Derived from pinned narrative; original model transcript and event outcome unavailable."
+}

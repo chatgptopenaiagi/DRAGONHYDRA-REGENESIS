@@ -1,0 +1,11 @@
+{
+  "fixtures/season.json": "34aad5ce0b16f17b5e1164ab2295a2dc087adf5706ef4a5d5bd855183eaafb1f",
+  "fixtures/expectations.json": "b39515973fb3d105bc4719cf849ea5fd0ed8386ac0231af1c53b6a57812fbc26",
+  "fixtures/swap-example.json": "9f09636b2698c3297ead2d76aa9cbd889d6d999b1a0c0280e99c503307ac6761",
+  "RECOVERY-MANIFEST.json": "46869f19bd03912925a808ba50011c3b0ba095bea81fba8e05710ae5965c42ff",
+  "kernel.py": "3e579862fad3b6b8e4f01a7b8010ba3d92cf15b67978e47815fe307b2889f22d",
+  "experiment.py": "c51bc8d48fb4be61d2d215e4f3cdcdccd44fb5cc7a278a634799790d9507b420",
+  "instruments.py": "bb79b263ab8b31fa86115e469a7270b2f1d3954ef83a4b130c80dafa02167873",
+  "observatory.py": "92018c3b9abf920f6eb09b113f763fbc625b1dae802a1547d9450bff3a69ca83",
+  "scheduler.py": "5272121a3a838aa6906019861e22caf129222a72f6756700b6a5c7951a9f4e34"
+}

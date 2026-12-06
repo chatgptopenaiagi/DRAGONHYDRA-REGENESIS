@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "recorded_at": "2026-12-06T15:53:24.430460+00:00",
+  "local_sha256": {
+    "evidence/DRAGON-license.zip": "54450e6e53c285dc88648236216f0a465774588a77158609229e185f13de0610",
+    "evidence/historical.json": "f530eecfc5b28a34bf7f70eb75567fcfacd6b1f931337158bbba6754efd7b9fc",
+    "DONOR-REGISTRY.json": "a6c59e5f3c49ab3cf65c822b44437b0af1e19fad3ac4b97df5e9fcd99101c04d",
+    "evidence/cohort-audit.json": "efad37d928f9911d1b43ab3da639d884953ff220ad78da9e9241702158288c8c",
+    "evidence/survivor-summary.json": "8f3051ccb3aa44cc1f813bae06ad1860a6a6b1984bdad767087043afff2a0ec5",
+    "evidence/screenshot.json": "2cd0eaa4128583b89d00063bc1a6baf7bbc209f3d9b2b10ea48aa49e65b4efc2",
+    "evidence/openfootball-2018-19-de.1.json": "82cdafdead39129669dbae0368c294ca6372291ed095813157661c263793fac4",
+    "evidence/OpenFootball-CC0.txt": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673"
+  },
+  "release_archives": [
+    {
+      "name": "DRAGONHYDRA-Football-Live-0.1.0-beta.5-public-web.zip",
+      "url": "https://github.com/chatgptopenaiagi/DRAGONHYDRA-FOOTBALL-LIVE/releases/download/v0.1.0-beta.5/DRAGONHYDRA-Football-Live-0.1.0-beta.5-public-web.zip",
+      "tag": "v0.1.0-beta.5",
+      "commit": "d25605e38e79305c094bcf9371edd49547122d7e",
+      "expected_sha256": "8e62bf4c2c4265439f3260b6eea4bfa14446c0824dfd1a47644e55922eb4fbba",
+      "observed_sha256": "8e62bf4c2c4265439f3260b6eea4bfa14446c0824dfd1a47644e55922eb4fbba",
+      "bytes": 142628,
+      "published_at": "2026-12-03T13:39:12Z",
+      "observed_at": "2026-12-06T15:53:09.968806+00:00",
+      "rights": "uncleared; hashed opaque stream, no retained copy or execution"
+    },
+    {
+      "name": "DRAGONHYDRA-Football-Live-0.1.0-beta.5-python-offline.zip",
+      "url": "https://github.com/chatgptopenaiagi/DRAGONHYDRA-FOOTBALL-LIVE/releases/download/v0.1.0-beta.5/DRAGONHYDRA-Football-Live-0.1.0-beta.5-python-offline.zip",
+      "tag": "v0.1.0-beta.5",
+      "commit": "d25605e38e79305c094bcf9371edd49547122d7e",
+      "expected_sha256": "33a430a4a16e4253e5e7a3cd647b0a00eebe11455db2bee9280e649f3011fe10",
+      "observed_sha256": "33a430a4a16e4253e5e7a3cd647b0a00eebe11455db2bee9280e649f3011fe10",
+      "bytes": 590882,
+      "published_at": "2026-12-03T13:39:12Z",
+      "observed_at": "2026-12-06T15:53:10.887324+00:00",
+      "rights": "uncleared; hashed opaque stream, no retained copy or execution"
+    }
+  ],
+  "upstream_trust": "GitHub HTTPS, Git object identities and GitHub asset digests; no independent signer attestation.",
+  "local_survivor": {
+    "source": "J:\\DRAGONHYDRA-FOOTBALL-LIVE",
+    "head": "c7b46ccd957c7a40272dd8f0f4e65fa07a807c79",
+    "summary": "evidence/survivor-summary.json",
+    "private_manifests": {
+      "quarantine/inventory.json": "57de19478db81debdc85b4dcee7f523d34cd118e62401d46da353f1ce7fbc43e",
+      "quarantine/comparison.json": "dc2578afd9964b2feff784f993942fee678b7367ac7278bfabdefda5c603545b"
+    },
+    "dispositions": {
+      "duplicate": 232,
+      "generated": 30000,
+      "uncertain": 3938,
+      "unique": 45
+    }
+  },
+  "public_cohort_audit": "evidence/cohort-audit.json"
+}

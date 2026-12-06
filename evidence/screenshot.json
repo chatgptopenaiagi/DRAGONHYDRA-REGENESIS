@@ -1,0 +1,43 @@
+{
+  "id": "football-live-visible-forecast-and-prose",
+  "commit": "d25605e38e79305c094bcf9371edd49547122d7e",
+  "source_url": "https://github.com/chatgptopenaiagi/DRAGONHYDRA-FOOTBALL-LIVE/blob/d25605e38e79305c094bcf9371edd49547122d7e/docs/screenshots/cognitive-b4/ai-workspace.png",
+  "source_sha256": "4068b6bc62a3bb8a96bdc8c4317cb745bcc216eb734b0b62303f03d2b4c39452",
+  "git_blob": "214eef8e2747c6d9277332f699b8493ce6881168",
+  "source_published_at": "2026-12-03T13:39:12Z",
+  "publication_basis": "release containing the matched Git blob",
+  "observed_at": "2026-12-06T15:55:51.339940+00:00",
+  "kind": "manual transcription from matching local and tagged screenshot",
+  "forecast_pct": [
+    [
+      "Home",
+      "54.8"
+    ],
+    [
+      "Draw",
+      "25.5"
+    ],
+    [
+      "Away",
+      "19.6"
+    ]
+  ],
+  "displayed_claim_pct": [
+    [
+      "Home",
+      "54.8"
+    ],
+    [
+      "Away",
+      "25.5"
+    ],
+    [
+      "Draw",
+      "19.6"
+    ]
+  ],
+  "source_displayed_fixture_observed_at": "2026-12-03T12:45:12.931064Z",
+  "listed_kickoff": "2026-12-01T19:00:00Z",
+  "model_label": "Qwen / qwen-30b",
+  "interpretation": "Primary evidence of displayed text. Raw model invocation, actual forecast issuance and match outcome are unverified."
+}

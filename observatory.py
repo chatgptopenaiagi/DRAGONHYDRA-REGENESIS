@@ -5,7 +5,8 @@ import json
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from experiment import run
-from kernel import as_of, canonical, compare, decode, ledger, sha
+from scheduler import select_backend
+from kernel import instant, as_of, canonical, compare, decode, ledger, sha
 
 ROOT=Path(__file__).resolve().parent
 def read(name):
@@ -17,37 +18,44 @@ def verify_files(root, manifest):
         if not path.is_relative_to(root) or sha(path.read_bytes()) != digest:
             raise ValueError('frozen file mismatch: '+name)
 
-def experiment_receipts(card, labels):
+def experiment_receipts(card, screen, labels):
     chain=ledger([card])
-    pub,obs=card['source_published_at'],card['observed_at']
-    expected,claim=card['expected_pct'],card['reported_claim_pct']
+    screenshot_chain=ledger([screen])
+    pub=card['source_published_at']
+    observed=max((card['observed_at'],screen['observed_at']),key=instant)
+    visual=screen['forecast_pct']
     checks=[
-        ('documented-reference',expected,obs,'observed','reference transcription control'),
-        ('reported-transposition',claim,obs,'observed','labeled claim reconstructed from pinned narrative'),
-        ('incomplete-evidence',None,obs,'observed','synthetic omission'),
-        ('reformatted-order',list(reversed(expected)),obs,'observed','synthetic reorder'),
-        ('incomplete-claim',expected[:2],obs,'observed','synthetic missing label'),
-        ('impossible-value',[[labels[0],110],*expected[1:]],obs,'observed','synthetic invalid numeric'),
-        ('observed-at-publication',expected,pub,'observed','actual capture-clock control'),
-        ('reconstructed-at-publication',expected,pub,'reconstructed-publication','retrospective availability assumption')]
+        ('documented-reference',visual,observed,'observed','visible H/D/A row checked against release narrative'),
+        ('reported-transposition',screen['displayed_claim_pct'],observed,'observed','independent visual transcription of Qwen prose'),
+        ('incomplete-evidence',None,observed,'observed','synthetic omission'),
+        ('reformatted-order',list(reversed(visual)),observed,'observed','synthetic reorder'),
+        ('incomplete-claim',visual[:2],observed,'observed','synthetic missing label'),
+        ('impossible-value',[[labels[0],110],*visual[1:]],observed,'observed','synthetic invalid numeric'),
+        ('observed-at-publication',visual,pub,'observed','actual capture-clock control'),
+        ('reconstructed-at-publication',visual,pub,'reconstructed-publication','retrospective availability assumption'),
+        ('at-listed-kickoff',visual,screen['listed_kickoff'],'reconstructed-publication','release evidence unavailable at scheduled kickoff')]
     out=[]
-    for name,candidate,cutoff,mode,kind in checks:
-        rev=as_of(chain,cutoff,mode)
-        ref=rev['evidence']['expected_pct'] if rev else None
+    for name,value,cutoff,mode,kind in checks:
+        revision=as_of(chain,cutoff,mode)
+        screenshot=as_of(screenshot_chain,cutoff,mode)
+        ref=revision['evidence']['expected_pct'] if revision else None
+        candidate=value if screenshot else None
         result=compare(ref,candidate,labels)
         record=dict(id=name,origin=kind,clock=mode,cutoff=cutoff,source_published_at=pub,
-                    local_observed_at=obs,evidence_sha256=chain[0]['sha256'],source_url=card['source_url'],
+                    local_observed_at=observed,reference_observed_at=card['observed_at'],screenshot_observed_at=screen['observed_at'],
+                    evidence_sha256=chain[0]['sha256'],screenshot_evidence_sha256=screenshot_chain[0]['sha256'],
+                    source_url=card['source_url'],screenshot_url=screen['source_url'],screenshot_sha256=screen['source_sha256'],
                     source_sha256=card['source_sha256'],reference_pct=ref,candidate_pct=candidate,**result)
         out.append(dict(record,receipt_sha256=sha(canonical(record))))
-    return out,chain
+    return out,chain,screenshot_chain
 
 def replay():
     recovery=read('RECOVERY-MANIFEST.json')
     verify_files(ROOT,recovery['local_sha256'])
     verify_files(ROOT,read('fixtures/FROZEN.json'))
     fixture=read('fixtures/season.json')
-    receipts,chain=experiment_receipts(read('evidence/historical.json'),fixture['labels'])
-    return dict(schema=1,receipts=receipts,evidence_ledger=chain,comparison=run(fixture))
+    receipts,chain,screens=experiment_receipts(read('evidence/historical.json'),read('evidence/screenshot.json'),fixture['labels'])
+    return dict(schema=1,backend=select_backend(),receipts=receipts,evidence_ledger=chain,screenshot_ledger=screens,comparison=run(fixture))
 
 def check(report):
     expected=read('fixtures/expectations.json')['cases']
@@ -76,7 +84,7 @@ def main():
         parser.error('--input applies to compare')
     report=replay()
     if action=='replay':
-        print(canonical(report).decode())
+        sys.stdout.buffer.write(canonical(report)+b'\n')
     elif action=='verify':
         print('Verified offline replay SHA-256',check(report))
     else:
