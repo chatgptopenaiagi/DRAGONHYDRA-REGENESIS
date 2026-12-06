@@ -1,0 +1,51 @@
+test_exact_availability_withheld (__main__.ClockTests.test_exact_availability_withheld) ... ok
+test_frozen_earlier_artifacts (__main__.ClockTests.test_frozen_earlier_artifacts) ... ok
+test_later_game_cannot_change_forecast (__main__.ClockTests.test_later_game_cannot_change_forecast) ... ok
+test_later_revision (__main__.ClockTests.test_later_revision) ... ok
+test_outcome_key_swap (__main__.ClockTests.test_outcome_key_swap) ... ok
+test_projection_blind_to_score (__main__.ClockTests.test_projection_blind_to_score) ... ok
+test_projection_no_decode_of_heldout_value (__main__.ClockTests.test_projection_no_decode_of_heldout_value) ... ok
+test_revisions_wrong_or_duplicate_date (__main__.ClockTests.test_revisions_wrong_or_duplicate_date) ... ok
+test_same_day_isolation (__main__.ClockTests.test_same_day_isolation) ... ok
+test_tie_breaks_without_labels (__main__.ClockTests.test_tie_breaks_without_labels) ... ok
+test_unknown_truth_stays_missing (__main__.ClockTests.test_unknown_truth_stays_missing) ... ok
+test_cold_start (__main__.MathTests.test_cold_start) ... ok
+test_dc_zero_and_score_symmetry (__main__.MathTests.test_dc_zero_and_score_symmetry) ... ok
+test_draw_has_no_rating_update (__main__.MathTests.test_draw_has_no_rating_update) ... ok
+test_draw_limiting_behavior (__main__.MathTests.test_draw_limiting_behavior) ... ok
+test_equal_grid_budgets (__main__.MathTests.test_equal_grid_budgets) ... ok
+test_equal_strength (__main__.MathTests.test_equal_strength) ... ok
+test_half_life (__main__.MathTests.test_half_life) ... ok
+test_independent_score_grid_oracle (__main__.MathTests.test_independent_score_grid_oracle) ... ok
+test_js_limit_and_identity (__main__.MathTests.test_js_limit_and_identity) ... ok
+test_malformed_probability (__main__.MathTests.test_malformed_probability) ... ok
+test_shared_decisive_share (__main__.MathTests.test_shared_decisive_share) ... ok
+test_swap_symmetry (__main__.MathTests.test_swap_symmetry) ... ok
+test_tail_and_invalid_correction (__main__.MathTests.test_tail_and_invalid_correction) ... ok
+test_zero_rates (__main__.MathTests.test_zero_rates) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.093s
+
+OK
+test_adjusted_interval_percentile (__main__.Controls.test_adjusted_interval_percentile) ... ok
+test_cohort_mismatch (__main__.Controls.test_cohort_mismatch) ... ok
+test_empty_strata (__main__.Controls.test_empty_strata) ... ok
+test_explicit_ft_over_other_fields (__main__.Controls.test_explicit_ft_over_other_fields) ... ok
+test_identical_policy_effect (__main__.Controls.test_identical_policy_effect) ... ok
+test_invalid_nonmissing_score_stops (__main__.Controls.test_invalid_nonmissing_score_stops) ... ok
+test_issuance_rejects_labeled_fixture (__main__.Controls.test_issuance_rejects_labeled_fixture) ... ok
+test_js_and_gap_agree_on_issued (__main__.Controls.test_js_and_gap_agree_on_issued) ... ok
+test_matched_no_skill_control (__main__.Controls.test_matched_no_skill_control) ... ok
+test_missing_issue_seal_before_truth (__main__.Controls.test_missing_issue_seal_before_truth) ... ok
+test_operating_decision_independent_of_outcome (__main__.Controls.test_operating_decision_independent_of_outcome) ... ok
+test_reported_score_is_not_explicit_ft (__main__.Controls.test_reported_score_is_not_explicit_ft) ... ok
+test_sealed_forecasts_have_no_truth (__main__.Controls.test_sealed_forecasts_have_no_truth) ... ok
+test_separate_league_state (__main__.Controls.test_separate_league_state) ... ok
+test_test_state_fixed_across_season (__main__.Controls.test_test_state_fixed_across_season) ... ok
+test_undefined_conditional_effect (__main__.Controls.test_undefined_conditional_effect) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.177s
+
+OK

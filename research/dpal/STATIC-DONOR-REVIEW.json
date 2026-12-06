@@ -1,0 +1,90 @@
+{
+  "items": [
+    {
+      "source_path": "evidence/unchanged-mathematics.json",
+      "sha256": "0e27f31cc63e0ed24d18cfa6a6acbd2705e0e67d4b14a182dd99009b559e0687",
+      "review": "Historical test or characterization record only; no runtime or predictive evidence transferred."
+    },
+    {
+      "source_path": "evidence/backend-workflow-20261102-r1/math-workflow-r2.json",
+      "sha256": "9a7395ea357794a286c4aac18340385775392bc8fd299e6818f243963181c8bc",
+      "review": "Historical test or characterization record only; no runtime or predictive evidence transferred."
+    },
+    {
+      "source_path": "evidence/backend-workflow-20261102-r1/math-workflow.json",
+      "sha256": "36a77630a08130e3d0037b2c52b0580bd9b9411f518b140fe2ea85321af2762a",
+      "review": "Historical test or characterization record only; no runtime or predictive evidence transferred."
+    },
+    {
+      "source_path": "GENESIS-6-REALTIME-INTELLIGENCE/evidence/benchmark-r2/BENCHMARK.json",
+      "sha256": "cc2fcbb66e1b762c9c59221523087f8f0d4d2a270a2ae62d688b0460615f2dc7",
+      "review": "Synthetic forced/incremental comparison and failed preliminary run retained as provenance. Recurrence and direct joint-cell oracle independently checked."
+    },
+    {
+      "source_path": "GENESIS-6-REALTIME-INTELLIGENCE/evidence/benchmark-r2/CASE-100.json",
+      "sha256": "cf6de833025cd90cc7a0cb13716ec71296be311a9d759e401da8b8e3dc43c075",
+      "review": "Synthetic forced/incremental comparison and failed preliminary run retained as provenance. Recurrence and direct joint-cell oracle independently checked."
+    },
+    {
+      "source_path": "GENESIS-6-REALTIME-INTELLIGENCE/evidence/benchmark-r2/CASE-1000.json",
+      "sha256": "52a97dacb4078ea800676ec405767ae5f96ffc085f23060faed94c914fe44402",
+      "review": "Synthetic forced/incremental comparison and failed preliminary run retained as provenance. Recurrence and direct joint-cell oracle independently checked."
+    },
+    {
+      "source_path": "GENESIS-6-REALTIME-INTELLIGENCE/evidence/benchmark-r2/CASE-10000.json",
+      "sha256": "ae683d11d8d5c2a1a1351e3356ae9d80ccfa5a92700e77e6ca7561686189c58c",
+      "review": "Synthetic forced/incremental comparison and failed preliminary run retained as provenance. Recurrence and direct joint-cell oracle independently checked."
+    },
+    {
+      "source_path": "GENESIS-6-REALTIME-INTELLIGENCE/evidence/benchmark-preliminary-r1/BENCHMARK.json",
+      "sha256": "a8f4ed16b20b18034ef946770de6adde5baf9171faccfb68de3b749a87bb4f02",
+      "review": "Synthetic forced/incremental comparison and failed preliminary run retained as provenance. Recurrence and direct joint-cell oracle independently checked."
+    },
+    {
+      "source_path": "DRAGONHYDRA-OMNI/application/living/mission_stats.py",
+      "sha256": "1bbc6c256afa41ba33d689c46bb5ffb4ba448694708d525e2d9199c6c78ba319",
+      "review": "Empirical draw mass, score families and calibration motivated matched decisive odds and independent references."
+    },
+    {
+      "source_path": "DRAGONHYDRA-OMNI/application/living/season_models.py",
+      "sha256": "c3c1595da6330afdb4a3760a2550c2ab1790386972d295f674ab9565d9b1f5db",
+      "review": "Empirical draw mass, score families and calibration motivated matched decisive odds and independent references."
+    },
+    {
+      "source_path": "DRAGONHYDRA-SCRAPP-INTELLIGENCE/scrapp_lab/sentiment.py",
+      "sha256": "9bdb897c5effd26d7491de52a5f734c5e44336b3ee39c91f0828598e13dabfa4",
+      "review": "Sentiment feature excluded. No as-issued comparable data in selected cohorts."
+    },
+    {
+      "source_path": "DRAGONHYDRA-SCRAPP-INTELLIGENCE/scrapp_lab/temporal.py",
+      "sha256": "e3d760eda42aa56f8db1fd1990323db4aebe9b08b43f5ee3061b5a2417bfc3eb",
+      "review": "Clock separation motivated strict availability and revision tests. No dates localized from undocumented kickoff clocks."
+    },
+    {
+      "source_path": "DRAGONHYDRA-ODDS-MIRROR/FOOTBALL-DATA-UNIVERSE/DATASET-QUALITY-REPORT.md",
+      "sha256": "420fe8b2084752d2728974a6f7c7dc37510e9e88b4ff0e36dbe01fd71ac46108",
+      "review": "ODDS-MIRROR static schema, simulation or quality documentation used as provenance for labeled inputs and replay checks."
+    },
+    {
+      "source_path": "DRAGONHYDRA-ODDS-MIRROR/FOOTBALL-DATA-UNIVERSE/FOOTBALL-DATABASE-SCHEMA.md",
+      "sha256": "4d228f8c88193125e908a33ddf5e1cb7aac2c4ce8e935ff7966c5b33a40c5809",
+      "review": "ODDS-MIRROR static schema, simulation or quality documentation used as provenance for labeled inputs and replay checks."
+    },
+    {
+      "source_path": "DRAGONHYDRA-ODDS-MIRROR/FOOTBALL-DATA-UNIVERSE/SIMULATION-ENGINE.md",
+      "sha256": "ea7b27ebb2ef9c55120e80c815bca4708ad96890f2dab118a035b7961eaafb54",
+      "review": "ODDS-MIRROR static schema, simulation or quality documentation used as provenance for labeled inputs and replay checks."
+    },
+    {
+      "source_path": "DRAGONHYDRA-ODDS-MIRROR/FOOTBALL-DATA-UNIVERSE/STATISTICAL-ALGORITHMS.md",
+      "sha256": "6040d507024b6b9fa6b8d08adabb5bcc6095a27f86ff1e30dc3d4ce35a332648",
+      "review": "ODDS-MIRROR static schema, simulation or quality documentation used as provenance for labeled inputs and replay checks."
+    },
+    {
+      "source_path": "DRAGONHYDRA-ODDS-MIRROR/FOOTBALL-DATA-UNIVERSE/application/football/analytics.py",
+      "sha256": "eab42600a2bb8f5373cc813f5b19c1ce71acca3a5979d2332ff871fd5a2108c6",
+      "review": "Chronological replay, score probabilities and aggregate backtest entry points. Used independent issue and truth seals."
+    }
+  ],
+  "scope": "static only; private bytes neither changed nor executed"
+}

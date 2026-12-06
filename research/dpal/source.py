@@ -88,6 +88,19 @@ def schedule_projection(b):
         i=space(s,end_value(s,i))
         if s[i]==',':i=space(s,i+1)
 
+def explicit_ft(score):
+    if score is None:return None
+    if isinstance(score,list):
+        if len(score)!=2 or any(type(g) is not int or g<0 for g in score):
+            raise ValueError('invalid reported score')
+        # Upstream serializes @reported as a flat array, separately from explicit @ft.
+        return None
+    if not isinstance(score,dict):raise ValueError('unsupported score representation')
+    ft=score.get('ft')
+    if ft is not None and (not isinstance(ft,list) or len(ft)!=2 or any(type(g) is not int or g<0 for g in ft)):
+        raise ValueError('invalid FT score')
+    return ft
+
 def read_role(role,with_scores=False):
     p,manifest=frozen();all_rows=[]
     for name,meta in manifest['files'].items():
@@ -102,7 +115,7 @@ def read_role(role,with_scores=False):
             if not start<=day<stop:continue
             f=Fixture(league,season,day,row['team1'],row['team2'])
             if not f.home or not f.away or f.home==f.away:raise ValueError('invalid team keys')
-            ft=(row.get('score') or {}).get('ft') if with_scores else None
+            ft=explicit_ft(row.get('score')) if with_scores else None
             if ft is not None and (len(ft)!=2 or any(type(g) is not int or g<0 for g in ft)):raise ValueError('invalid FT score')
             all_rows.append(Record(f,() if ft is None else (Revision(day+timedelta(days=1),tuple(ft)),)))
     if len({r.fixture.key for r in all_rows})!=len(all_rows):raise ValueError('duplicate fixture identity')

@@ -1,0 +1,145 @@
+{
+  "id": "DHR-DPAL-001",
+  "recorded_at": "2026-12-06T17:02:02.134646+00:00",
+  "preregistration": "3b640aaaa68fd8c9b947365a75dc71ed4aeccf71",
+  "issuance": "2be9d372d2c5c393397ffc4e04d019a15983fdcd",
+  "recorded_results": {
+    "risk-coverage.json": "cc7021f14309f88bf274c53e440a834568987254b601a4ed8efe7896fdc6859e",
+    "strata.json": "1d0202e4b15245bc5b93481f825182e0d5e18a36d09828beec48bb3fdabf5f12",
+    "summary.json": "e489b748e8f3f6a75fc7f2d6137aed316375c5a5c3480d9b303b20f099a5ab3f",
+    "truth.jsonl": "59ee623b7d49887db51cf6cccf1441f2c391133f3fa45aef422e7677286a01ff"
+  },
+  "actual_runs": [
+    {
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\DynamicLab.ps1",
+        "show"
+      ],
+      "exit": 0,
+      "elapsed_ns": 500381900,
+      "stdout_sha256": "57a15a2bd4abb1121e97fe404756410cd1ba35e28d75f9be2c46ad6cd65e6ac6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\DynamicLab.ps1",
+        "test"
+      ],
+      "exit": 0,
+      "elapsed_ns": 1097538800,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "3f4b2ff53e3e2ac3be47506902424d6bb92e91a340f93d380fd70597647a3521"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\DynamicLab.ps1",
+        "verify"
+      ],
+      "exit": 0,
+      "elapsed_ns": 2356279000,
+      "stdout_sha256": "86731073ea0dae8e84ae8c2590dbba7fce373065b67b053159c0b0c181ab29ee",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\DynamicLab.ps1",
+        "replay"
+      ],
+      "exit": 0,
+      "elapsed_ns": 690521000,
+      "stdout_sha256": "e489b748e8f3f6a75fc7f2d6137aed316375c5a5c3480d9b303b20f099a5ab3f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\DynamicLab.ps1",
+        "replay"
+      ],
+      "exit": 0,
+      "elapsed_ns": 718220300,
+      "stdout_sha256": "e489b748e8f3f6a75fc7f2d6137aed316375c5a5c3480d9b303b20f099a5ab3f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "tests": {
+    "passed": 41,
+    "failed": 0,
+    "skipped": 0
+  },
+  "before": {
+    "original": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+    "bundesliga": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4",
+    "bundesliga_sqlite": "173512feb6bec2f4dfbda011461f8427770109292f5d6a31d45813fe56558a0c"
+  },
+  "after": {
+    "original": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+    "bundesliga": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4",
+    "bundesliga_sqlite": "173512feb6bec2f4dfbda011461f8427770109292f5d6a31d45813fe56558a0c"
+  },
+  "decision": "no promotion; all three primary endpoints failed",
+  "coverage": 0.697594501718213,
+  "eligible": 582,
+  "scheduled": 612,
+  "missing": 30,
+  "private_copies_rehashed": 17,
+  "source_commit": "e6744429ee395bc86f247348c6184bb08d4eb361",
+  "schema_reference": {
+    "pin": "05cd553144e3abee172c55a218bdb6d43989c947",
+    "file_sha256": "8fbfabfe01c6bacb6415a84d8d9166b12ee1cdd640c908028049db0c97a5456b"
+  },
+  "initial_failures": [
+    "Cold-start test required a numeric tolerance for one 2e-16 representation difference.",
+    "First truth reader assumed dict score; upstream confirmed bare reported arrays lack explicit FT. Forecast reissuance hash matched after parser repair."
+  ],
+  "limitations": [
+    "Retrospective clocks and schedule",
+    "30 missing explicit FT outcomes",
+    "independent shadow cohort absent",
+    "only two leagues and one test season"
+  ],
+  "artifact_sha256": {
+    "research/dpal/acquire.py": "578a03c3c65752dd82eb325dfea7b09b65340126880a6a8fb6c6f2b4e5a03f22",
+    "research/dpal/analysis.py": "436e3169df0b1c0c3fe6c7eb36c8b9295fe042519f04c501be1f17861f6dc40c",
+    "research/dpal/issuance.py": "34abd7df1290b437aea0bdcc2b7d8d9ed8a27c52be9858e66bd76fb89556ba7a",
+    "research/dpal/issued/forecasts.jsonl": "f2220eb030127f4eb9185d961690334083515d127c1b37ea8589dab1093f7c43",
+    "research/dpal/issued/validation.json": "61169da5d4bc5c1b3ea886def89405fc35d755d48eb7698a377668b441108326",
+    "research/dpal/lab.py": "8947368679a375636e4a8d332a4d3c380434e5d8fe339a057f0a3621480d9130",
+    "research/dpal/models.py": "57719606325eeb4cb42cb30727b5f46fa64caca55fb8fe9c0e6a58e623b52dca",
+    "research/dpal/protocol.json": "6e6e5b9564ba10502bfe3b9051137779d3c815f2610e3415135b1ea7f8906ee0",
+    "research/dpal/REPORT.md": "8e2b9c173ea50fdc99c26d800f0c41b2396f40edddcb9ee492e1a766d58ffcde",
+    "research/dpal/results/risk-coverage.json": "cc7021f14309f88bf274c53e440a834568987254b601a4ed8efe7896fdc6859e",
+    "research/dpal/results/SHA256.json": "9b9a2fbde7b212a1bcbed8afc613256db18d70e93c13c93f8925fedc2518f28e",
+    "research/dpal/results/strata.json": "1d0202e4b15245bc5b93481f825182e0d5e18a36d09828beec48bb3fdabf5f12",
+    "research/dpal/results/summary.json": "e489b748e8f3f6a75fc7f2d6137aed316375c5a5c3480d9b303b20f099a5ab3f",
+    "research/dpal/results/truth.jsonl": "59ee623b7d49887db51cf6cccf1441f2c391133f3fa45aef422e7677286a01ff",
+    "research/dpal/scoring.py": "cbf220bc89e332a5d5aa7a4bf7d722e31e73657d4740298e583919e7f50a92ce",
+    "research/dpal/SOURCE-MANIFEST.json": "cd12ddfcd2e3885fcdb3c20ff6ab8d20bd0d460156e353c3eea7e1c8014c6d9f",
+    "research/dpal/source.py": "2427e68cbd57f68d122277678745cfee302ca9d68a84ffc5ea31bf2eb6024389",
+    "research/dpal/sources/LICENSE.md": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+    "research/dpal/sources/nl-2023-24.json": "7fca2acdd40027c59890e68cc5b8cba667eebed353c2e4870315ae02f3ef5380",
+    "research/dpal/sources/nl-2024-25.json": "e6398379f3d68eb2863cc7dcac12c60219ab186614366bb86560039638b2f6c5",
+    "research/dpal/sources/nl-2025-26.json": "67b38b62062641055946f99f0f393e44ac22a7df3021d4fc7ba1bb6adf94df30",
+    "research/dpal/sources/pt-2023-24.json": "70ae548487e9c3afb38d4af97f5896f90ec268b6aea9cb95e0da4765af0cee75",
+    "research/dpal/sources/pt-2024-25.json": "204a047e80abae556e9aed6afede82335d93866a49b479f585313ae5e7a9ecff",
+    "research/dpal/sources/pt-2025-26.json": "c35c7b249ce7f3eb21c543d89ca32a3654cb218ed79c22ce6a9765fead5334da",
+    "research/dpal/STATIC-DONOR-REVIEW.json": "e6bcbfb0fca94d0a510e91c0401dce66296864afef037552b2c0bd866180ef1c",
+    "research/dpal/test-log.txt": "bdce99f5f150a970a469f574a887b8d3f1ad41ddf8e0d9d12fc48d222a59f50c",
+    "research/dpal/test_analysis.py": "34f915330813f7535644fbcb2c9ad0ea6f07e859f15686b00ffa9606a131e715",
+    "research/dpal/test_lab.py": "727e0beb4b6b7937a088a7fd235e63c2bf17021490cebea85895f228a9f11c8d"
+  }
+}
