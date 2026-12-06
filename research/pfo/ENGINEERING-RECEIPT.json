@@ -1,0 +1,623 @@
+{
+  "schema": 1,
+  "study": "DHR-PFO-001",
+  "chat": "01a24bf8-b9a9-7893-aa7e-3906d1211488",
+  "host": "DESKTOP-5KFJFVE",
+  "engineering_status": "passed first engineering milestone",
+  "scientific_status": "collecting, no observed prospective outcomes, no promotion",
+  "started_utc": "2026-12-06T18:34:05.184766+00:00",
+  "finished_utc": "2026-12-06T18:34:33.632007+00:00",
+  "tested_commit": "f4fccf2fb27f84404ecce2c60bfa611cb54a15cf",
+  "preregistration_commit": "a7a705a3a444ca1f5d13098a9f470bc7e6b8a8f1",
+  "first_issuance_engine_commit": "1b1474e0a71b5c01483a19438159e8b28e60ff73",
+  "first_seal_commit": "19a945b2b1ff53bef8c53000e6caa21d49ed0004",
+  "first_seal": {
+    "seq": 20,
+    "head": "15028640d0a99ccf85d06c11c2710c7ccbab54407a2e83db8e62ac856c983ca5",
+    "preregistration": "a7a705a3a444ca1f5d13098a9f470bc7e6b8a8f1",
+    "implementation": "1b1474e0a71b5c01483a19438159e8b28e60ff73",
+    "first_issue_utc": "2026-12-06T18:23:00.856583Z",
+    "last_issue_utc": "2026-12-06T18:23:01.069120Z",
+    "first_kickoff_utc": "2026-12-11T17:30:00.000000Z",
+    "protocol_sha256": "afbd9fa8d29a37cce6b96483150c7b3ba78762edb9256b39df415a7f7e19be4b",
+    "sqlite_at_seal_sha256": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+    "witness": "local UTC and private Git only",
+    "forecast_bundles": 18,
+    "model_records": 180
+  },
+  "commands": [
+    {
+      "id": "test",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoLogo",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Prospective.ps1",
+        "test"
+      ],
+      "started_utc": "2026-12-06T18:34:05.184813+00:00",
+      "exit": 0,
+      "elapsed_seconds": 2.1197,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e69839a595ef0ac9231f64ebeee2d8f1efeeeb22ab8667dd8765bb4d790bf3c8",
+      "stdout": "",
+      "stderr": "test_future_capture_and_lock (test_pfo.LedgerTests.test_future_capture_and_lock) ... ok\r\ntest_idempotent_forecast_and_replay (test_pfo.LedgerTests.test_idempotent_forecast_and_replay) ... ok\r\ntest_incomplete_live_snapshot_is_atomic (test_pfo.LedgerTests.test_incomplete_live_snapshot_is_atomic) ... ok\r\ntest_issuance_horizon_edges (test_pfo.LedgerTests.test_issuance_horizon_edges) ... ok\r\ntest_local_checkpoint_exposes_truncated_tail (test_pfo.LedgerTests.test_local_checkpoint_exposes_truncated_tail) ... ok\r\ntest_manual_shadow_only (test_pfo.LedgerTests.test_manual_shadow_only) ... ok\r\ntest_observation_arrival_reordering_is_rejected (test_pfo.LedgerTests.test_observation_arrival_reordering_is_rejected) ... ok\r\ntest_outcome_join_uses_exact_fixture_id (test_pfo.LedgerTests.test_outcome_join_uses_exact_fixture_id) ... ok\r\ntest_pending_reconciliation_never_reuses_old_truth (test_pfo.LedgerTests.test_pending_reconciliation_never_reuses_old_truth) ... ok\r\ntest_resurrected_fixture_blocked (test_pfo.LedgerTests.test_resurrected_fixture_blocked) ... ok\r\ntest_retraction (test_pfo.LedgerTests.test_retraction) ... ok\r\ntest_revised_result_linked_and_first_issue_stable (test_pfo.LedgerTests.test_revised_result_linked_and_first_issue_stable) ... ok\r\ntest_rollback_atomic (test_pfo.LedgerTests.test_rollback_atomic) ... ok\r\ntest_source_published_is_unknown_for_manual_import (test_pfo.LedgerTests.test_source_published_is_unknown_for_manual_import) ... ok\r\ntest_sql_update_and_delete_denied (test_pfo.LedgerTests.test_sql_update_and_delete_denied) ... ok\r\ntest_stale_data (test_pfo.LedgerTests.test_stale_data) ... ok\r\ntest_unbacked_anchor_or_corrupted_blob (test_pfo.LedgerTests.test_unbacked_anchor_or_corrupted_blob) ... ok\r\ntest_void_is_permanent (test_pfo.LedgerTests.test_void_is_permanent) ... ok\r\ntest_all_models_and_repeatability (test_pfo.MathTests.test_all_models_and_repeatability) ... ok\r\ntest_bad_labels_or_numerics (test_pfo.MathTests.test_bad_labels_or_numerics) ... ok\r\ntest_cluster_interval_and_calibration (test_pfo.MathTests.test_cluster_interval_and_calibration) ... ok\r\ntest_empty_is_not_zero_loss (test_pfo.MathTests.test_empty_is_not_zero_loss) ... ok\r\ntest_future_result_cannot_change_model_or_seed (test_pfo.MathTests.test_future_result_cannot_change_model_or_seed) ... ok\r\ntest_history_minimum (test_pfo.MathTests.test_history_minimum) ... ok\r\ntest_label_scoring_oracle (test_pfo.MathTests.test_label_scoring_oracle) ... ok\r\ntest_duplicate_and_wrong_cohort (test_pfo.SourceTests.test_duplicate_and_wrong_cohort) ... ok\r\ntest_exact_ninety_minutes_withheld (test_pfo.SourceTests.test_exact_ninety_minutes_withheld) ... ok\r\ntest_final_type_and_numeric (test_pfo.SourceTests.test_final_type_and_numeric) ... ok\r\ntest_manual_not_primary (test_pfo.SourceTests.test_manual_not_primary) ... ok\r\ntest_missing_data_and_future_revision (test_pfo.SourceTests.test_missing_data_and_future_revision) ... ok\r\ntest_never_use_pregame_scores (test_pfo.SourceTests.test_never_use_pregame_scores) ... ok\r\ntest_offsets (test_pfo.SourceTests.test_offsets) ... ok\r\ntest_reordered_result_types (test_pfo.SourceTests.test_reordered_result_types) ... ok\r\ntest_strict_cutoff_includes_commit_clock (test_pfo.SourceTests.test_strict_cutoff_includes_commit_clock) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 34 tests in 1.375s\r\n\r\nOK"
+    },
+    {
+      "id": "show",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoLogo",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Prospective.ps1",
+        "show"
+      ],
+      "started_utc": "2026-12-06T18:34:07.304679+00:00",
+      "exit": 0,
+      "elapsed_seconds": 0.9967,
+      "stdout_sha256": "4f1ca6d665b51344ecae7e82a1f1bdca9162d66d4698ddc9986665c231efa068",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "observed": {
+        "status": "Collecting prospective outcomes",
+        "promoted": false,
+        "integrity": {
+          "seq": 20,
+          "head": "15028640d0a99ccf85d06c11c2710c7ccbab54407a2e83db8e62ac856c983ca5",
+          "forecasts": 18,
+          "model_records": 180,
+          "captures": 2,
+          "reconciliations": 0,
+          "pending_reconciliations": 0
+        },
+        "cohorts": {
+          "bl1": {
+            "observed_window_ids": 198,
+            "due_or_issued": 9,
+            "issued": 9,
+            "scored": 0,
+            "gate_predict": 2,
+            "coverage": 1.0,
+            "score_ascertainment": 0.0,
+            "primary": {
+              "n": 0,
+              "scored_weeks": 0,
+              "delta": null,
+              "ci975": null
+            }
+          },
+          "bl2": {
+            "observed_window_ids": 180,
+            "due_or_issued": 9,
+            "issued": 9,
+            "scored": 0,
+            "gate_predict": 3,
+            "coverage": 1.0,
+            "score_ascertainment": 0.0,
+            "primary": {
+              "n": 0,
+              "scored_weeks": 0,
+              "delta": null,
+              "ci975": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "verify",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoLogo",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Prospective.ps1",
+        "verify"
+      ],
+      "started_utc": "2026-12-06T18:34:08.301607+00:00",
+      "exit": 0,
+      "elapsed_seconds": 0.7838,
+      "stdout_sha256": "ed46526f01758e20288b1d01dd3cf3950054accc3ab236b349cf76825fdf43db",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "observed": {
+        "seq": 20,
+        "head": "15028640d0a99ccf85d06c11c2710c7ccbab54407a2e83db8e62ac856c983ca5",
+        "forecasts": 18,
+        "model_records": 180,
+        "captures": 2,
+        "reconciliations": 0,
+        "pending_reconciliations": 0
+      }
+    },
+    {
+      "id": "export",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoLogo",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Prospective.ps1",
+        "export"
+      ],
+      "started_utc": "2026-12-06T18:34:09.085598+00:00",
+      "exit": 0,
+      "elapsed_seconds": 0.9871,
+      "stdout_sha256": "8a2578d136a6b8f7dbc635eed32d901b2d5e0e560675040c6dda7468804711f7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "observed": {
+        "forecasts": 18,
+        "result_count": 0,
+        "export_bytes": 173729
+      }
+    },
+    {
+      "id": "issue",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoLogo",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Prospective.ps1",
+        "issue"
+      ],
+      "started_utc": "2026-12-06T18:34:10.074562+00:00",
+      "exit": 0,
+      "elapsed_seconds": 0.6405,
+      "stdout_sha256": "3d73607bf19379cf7febbfd709401e5b5d01daccba955493f5f1cf88654600c7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "New sealed fixture bundles 0"
+    },
+    {
+      "id": "reconcile",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoLogo",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Prospective.ps1",
+        "reconcile"
+      ],
+      "started_utc": "2026-12-06T18:34:10.715181+00:00",
+      "exit": 0,
+      "elapsed_seconds": 0.5891,
+      "stdout_sha256": "950e268d6ddea8b5cd5512cdeac9d098327bf6aa7f02c200e1ed3ab786c72626",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "New outcome revisions 0"
+    },
+    {
+      "id": "oracles",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoLogo",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Prospective.ps1",
+        "oracles"
+      ],
+      "started_utc": "2026-12-06T18:34:11.304391+00:00",
+      "exit": 0,
+      "elapsed_seconds": 3.3733,
+      "stdout_sha256": "a6d7e555a185f8f70c088c42a349db3ab330460a037b2370045563c7abc2afb0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "observed": {
+        "Anaconda SciPy": {
+          "exit": 0,
+          "cases": 58,
+          "probabilities": 174,
+          "max_abs_error": 1.3322676295501878e-15,
+          "argv": [
+            "C:\\Users\\Administrator\\anaconda3\\python.exe",
+            "-I",
+            "-B",
+            "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\pfo\\oracle_scipy.py"
+          ],
+          "stderr": ""
+        },
+        "R": {
+          "exit": 0,
+          "cases": 58,
+          "probabilities": 174,
+          "max_abs_error": 1.4432899320127035e-15,
+          "argv": [
+            "C:\\Program Files\\R\\R-4.6.2\\bin\\Rscript.exe",
+            "--vanilla",
+            "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\pfo\\oracle.R"
+          ],
+          "stderr": "During startup - Warning messages:\n1: Setting LC_COLLATE=C.UTF-8 failed \n2: Setting LC_CTYPE=C.UTF-8 failed \n3: Setting LC_MONETARY=C.UTF-8 failed \n4: Setting LC_TIME=C.UTF-8 failed"
+        },
+        "GNU Octave": {
+          "exit": 0,
+          "cases": 58,
+          "probabilities": 174,
+          "max_abs_error": 1.1102230246251565e-15,
+          "argv": [
+            "C:\\Users\\Administrator\\AppData\\Local\\Programs\\GNU Octave\\Octave-11.3.0\\mingw64\\bin\\octave-cli.exe",
+            "--no-gui",
+            "--no-init-file",
+            "--no-site-file",
+            "--no-history",
+            "--quiet",
+            "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\pfo\\oracle.m"
+          ],
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "id": "gui-smoke",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoLogo",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Prospective.ps1",
+        "gui-smoke"
+      ],
+      "started_utc": "2026-12-06T18:34:14.677847+00:00",
+      "exit": 0,
+      "elapsed_seconds": 2.1001,
+      "stdout_sha256": "19d918f83b54a0e6e20f360fddc01c1247029683c850ef4ac6f42b124749166d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "Native UI verified: five tabs, ten models, both cohorts, interactive probabilities; C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\pfo\\.tmp\\observatory.png"
+    },
+    {
+      "id": "manual_import_witness",
+      "argv": [
+        "C:\\Python315\\python.exe",
+        "-I",
+        "-B",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\pfo\\cli_witness.py"
+      ],
+      "started_utc": "2026-12-06T18:34:16.778028+00:00",
+      "exit": 0,
+      "elapsed_seconds": 2.2898,
+      "stdout_sha256": "7a6eb863a36e5937778f161c9d86d38e1178bf44b0098f86a4b3b1b736c343d5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "observed": {
+        "import_exit": 0,
+        "wrong_competition_expected_exit": 1,
+        "replay_exit": 0,
+        "copied_live_seal_unchanged": true,
+        "study_forecast_count": 18
+      }
+    },
+    {
+      "id": "parquet_parity",
+      "argv": [
+        "C:\\Users\\Administrator\\anaconda3\\python.exe",
+        "-I",
+        "-B",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\pfo\\storage_probe.py"
+      ],
+      "started_utc": "2026-12-06T18:34:19.068016+00:00",
+      "exit": 0,
+      "elapsed_seconds": 1.2294,
+      "stdout_sha256": "980cc700d7b3d6265292c7dda0829429934aff527c4b03e07134432e552ae42e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "observed": {
+        "rows": 180,
+        "keyed_probability_cells": 540,
+        "exact_parity": true,
+        "sqlite_projection_median_ms": 1.9619,
+        "parquet_read_median_ms": 1.7043,
+        "repetitions": 5,
+        "warmups": 1,
+        "parquet_bytes": 5683,
+        "sqlite_file_bytes": 897024,
+        "projection_sha256": "51500662430ea906bdd19ccbd5b3863301628e1fb4b718c58f4175bd1c63de3e",
+        "scope": "same projection; SQLite includes JSON extraction, Parquet pre-materialized. Excludes export time; no comparative engine ranking."
+      }
+    },
+    {
+      "id": "godot_headless",
+      "argv": [
+        "C:\\Python315\\python.exe",
+        "-I",
+        "-B",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\pfo\\godot_probe.py",
+        "check"
+      ],
+      "started_utc": "2026-12-06T18:34:20.297548+00:00",
+      "exit": 0,
+      "elapsed_seconds": 1.221,
+      "stdout_sha256": "10afe6d7a3bac27e04128baa0e2ea40aa325db3100cadd83be51ba2103d0e22a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "observed": {
+        "mode": "check",
+        "expected_cells": 540,
+        "executable_sha256": "ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424",
+        "exit": 0
+      }
+    },
+    {
+      "id": "Observatory.ps1/verify",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoLogo",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Observatory.ps1",
+        "verify"
+      ],
+      "started_utc": "2026-12-06T18:34:21.518737+00:00",
+      "exit": 0,
+      "elapsed_seconds": 0.5219,
+      "stdout_sha256": "9af94d5fea6d7e130572762f6a847f5e91d27d35bc57668f87a075691768d7fa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "Verified offline replay SHA-256 e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790"
+    },
+    {
+      "id": "Research.ps1/verify",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoLogo",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Research.ps1",
+        "verify"
+      ],
+      "started_utc": "2026-12-06T18:34:22.040796+00:00",
+      "exit": 0,
+      "elapsed_seconds": 0.9483,
+      "stdout_sha256": "03fe7c96d0bfcf6d532087fb7838ff4035785a10d4ceecfd572f95e6211eccd1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "Checkpoint, replay, SQL, outcome associations and hashes verified 7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4"
+    },
+    {
+      "id": "Research.ps1/test",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoLogo",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Research.ps1",
+        "test"
+      ],
+      "started_utc": "2026-12-06T18:34:22.989223+00:00",
+      "exit": 0,
+      "elapsed_seconds": 0.9548,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "7f278965c83d3cce9aff78b81174ac3901e43b7c34afd640c0422d5f23af44b3",
+      "stdout": "",
+      "stderr": "test_adapted_labels (__main__.ExperimentTests.test_adapted_labels) ... ok\r\ntest_capture_predates_event (__main__.ExperimentTests.test_capture_predates_event) ... ok\r\ntest_cutoff_order (__main__.ExperimentTests.test_cutoff_order) ... ok\r\ntest_disjoint_phases (__main__.ExperimentTests.test_disjoint_phases) ... ok\r\ntest_duplicate_id (__main__.ExperimentTests.test_duplicate_id) ... ok\r\ntest_future_outcome_withheld_from_scoring (__main__.ExperimentTests.test_future_outcome_withheld_from_scoring) ... ok\r\ntest_holdout_perturbation (__main__.ExperimentTests.test_holdout_perturbation) ... ok\r\ntest_late_calibration_result (__main__.ExperimentTests.test_late_calibration_result) ... ok\r\ntest_late_training_result (__main__.ExperimentTests.test_late_training_result) ... ok\r\ntest_published_after_cutoff (__main__.ExperimentTests.test_published_after_cutoff) ... ok\r\ntest_reference_hash_mismatch (__main__.ExperimentTests.test_reference_hash_mismatch) ... ok\r\ntest_result_predates_event (__main__.ExperimentTests.test_result_predates_event) ... ok\r\ntest_archives (__main__.FrozenRecoveryTests.test_archives) ... ok\r\ntest_cohort_hash_and_counts (__main__.FrozenRecoveryTests.test_cohort_hash_and_counts) ... ok\r\ntest_historical_dates_distinct (__main__.FrozenRecoveryTests.test_historical_dates_distinct) ... ok\r\ntest_local_archive (__main__.FrozenRecoveryTests.test_local_archive) ... ok\r\ntest_negative_oracle_rejected (__main__.FrozenRecoveryTests.test_negative_oracle_rejected) ... ok\r\ntest_receipt_identity (__main__.FrozenRecoveryTests.test_receipt_identity) ... ok\r\ntest_replay_and_expectations (__main__.FrozenRecoveryTests.test_replay_and_expectations) ... ok\r\ntest_survivor_scope_accounting (__main__.FrozenRecoveryTests.test_survivor_scope_accounting) ... ok\r\ntest_visible_fixture_after_kickoff (__main__.FrozenRecoveryTests.test_visible_fixture_after_kickoff) ... ok\r\ntest_all_row_permutations (__main__.LabelTests.test_all_row_permutations) ... ok\r\ntest_all_wrong_permutations_preserve_total (__main__.LabelTests.test_all_wrong_permutations_preserve_total) ... ok\r\ntest_bad_total (__main__.LabelTests.test_bad_total) ... ok\r\ntest_correct_labels (__main__.LabelTests.test_correct_labels) ... ok\r\ntest_duplicate_json_key (__main__.LabelTests.test_duplicate_json_key) ... ok\r\ntest_duplicate_label (__main__.LabelTests.test_duplicate_label) ... ok\r\ntest_exact_transposition (__main__.LabelTests.test_exact_transposition) ... ok\r\ntest_extra_label (__main__.LabelTests.test_extra_label) ... ok\r\ntest_invalid_numerics (__main__.LabelTests.test_invalid_numerics) ... ok\r\ntest_invalid_source_abstains (__main__.LabelTests.test_invalid_source_abstains) ... ok\r\ntest_missing_evidence (__main__.LabelTests.test_missing_evidence) ... ok\r\ntest_missing_label (__main__.LabelTests.test_missing_label) ... ok\r\ntest_nonfootball_labels (__main__.LabelTests.test_nonfootball_labels) ... ok\r\ntest_nonstandard_json_number (__main__.LabelTests.test_nonstandard_json_number) ... ok\r\ntest_rounding_tolerance_boundary (__main__.LabelTests.test_rounding_tolerance_boundary) ... ok\r\ntest_unknown_label (__main__.LabelTests.test_unknown_label) ... ok\r\ntest_bayes (__main__.MathTests.test_bayes) ... ok\r\ntest_brier_log_loss (__main__.MathTests.test_brier_log_loss) ... ok\r\ntest_calibration (__main__.MathTests.test_calibration) ... ok\r\ntest_conditional (__main__.MathTests.test_conditional) ... ok\r\ntest_dc_closed_form_change (__main__.MathTests.test_dc_closed_form_change) ... ok\r\ntest_dc_negative_cell (__main__.MathTests.test_dc_negative_cell) ... ok\r\ntest_elo (__main__.MathTests.test_elo) ... ok\r\ntest_ensemble (__main__.MathTests.test_ensemble) ... ok\r\ntest_entropy (__main__.MathTests.test_entropy) ... ok\r\ntest_impossible_evidence (__main__.MathTests.test_impossible_evidence) ... ok\r\ntest_mc_seed_and_distribution (__main__.MathTests.test_mc_seed_and_distribution) ... ok\r\ntest_odds (__main__.MathTests.test_odds) ... ok\r\ntest_poisson (__main__.MathTests.test_poisson) ... ok\r\ntest_poisson_invalid (__main__.MathTests.test_poisson_invalid) ... ok\r\ntest_probability_scale (__main__.MathTests.test_probability_scale) ... ok\r\ntest_regression (__main__.MathTests.test_regression) ... ok\r\ntest_scheduler_reference (__main__.MathTests.test_scheduler_reference) ... ok\r\ntest_score_grid_tail (__main__.MathTests.test_score_grid_tail) ... ok\r\ntest_unknown_truth (__main__.MathTests.test_unknown_truth) ... ok\r\ntest_wilson (__main__.MathTests.test_wilson) ... ok\r\ntest_zero_probability_loss (__main__.MathTests.test_zero_probability_loss) ... ok\r\ntest_backwards_capture (__main__.TimeTests.test_backwards_capture) ... ok\r\ntest_exact_instant_and_zone (__main__.TimeTests.test_exact_instant_and_zone) ... ok\r\ntest_explicit_reconstruction (__main__.TimeTests.test_explicit_reconstruction) ... ok\r\ntest_future_publication_hidden_after_capture (__main__.TimeTests.test_future_publication_hidden_after_capture) ... ok\r\ntest_late_capture_hidden (__main__.TimeTests.test_late_capture_hidden) ... ok\r\ntest_mixed_identities (__main__.TimeTests.test_mixed_identities) ... ok\r\ntest_naive_timestamp (__main__.TimeTests.test_naive_timestamp) ... ok\r\ntest_prepublication (__main__.TimeTests.test_prepublication) ... ok\r\ntest_reconstructed_order (__main__.TimeTests.test_reconstructed_order) ... ok\r\ntest_revision_before_observation (__main__.TimeTests.test_revision_before_observation) ... ok\r\ntest_source_mutation_isolated (__main__.TimeTests.test_source_mutation_isolated) ... ok\r\ntest_tampered_revision (__main__.TimeTests.test_tampered_revision) ... ok\r\ntest_unknown_clock (__main__.TimeTests.test_unknown_clock) ... ok\r\ntest_wrong_predecessor (__main__.TimeTests.test_wrong_predecessor) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 72 tests in 0.063s\r\n\r\nOK\r\ntest_cold_start (__main__.Algebra.test_cold_start) ... ok\r\ntest_equal_teams_draw_mass (__main__.Algebra.test_equal_teams_draw_mass) ... ok\r\ntest_label_direction (__main__.Algebra.test_label_direction) ... ok\r\ntest_rating_conservation (__main__.Algebra.test_rating_conservation) ... ok\r\ntest_rating_ratio (__main__.Algebra.test_rating_ratio) ... ok\r\ntest_shrinkage_oracle (__main__.Algebra.test_shrinkage_oracle) ... ok\r\ntest_threshold_equality (__main__.Algebra.test_threshold_equality) ... ok\r\ntest_uniform_score_oracle (__main__.Algebra.test_uniform_score_oracle) ... ok\r\ntest_duplicate_identity (__main__.Clocks.test_duplicate_identity) ... ok\r\ntest_future_revision_withheld_from_scoring (__main__.Clocks.test_future_revision_withheld_from_scoring) ... ok\r\ntest_input_order_invariant (__main__.Clocks.test_input_order_invariant) ... ok\r\ntest_invalid_revision (__main__.Clocks.test_invalid_revision) ... ok\r\ntest_late_revision_applies_only_after_availability (__main__.Clocks.test_late_revision_applies_only_after_availability) ... ok\r\ntest_later_game_cannot_change_earlier_forecasts (__main__.Clocks.test_later_game_cannot_change_earlier_forecasts) ... ok\r\ntest_missing_result_scheduled_and_unscored (__main__.Clocks.test_missing_result_scheduled_and_unscored) ... ok\r\ntest_same_day_isolation (__main__.Clocks.test_same_day_isolation) ... ok\r\ntest_scoring_cutoff_inclusive (__main__.Clocks.test_scoring_cutoff_inclusive) ... ok\r\ntest_missing_stored_label (__main__.Persistence.test_missing_stored_label) ... ok\r\ntest_original_checksums (__main__.Persistence.test_original_checksums) ... ok\r\ntest_outcome_truth_tamper (__main__.Persistence.test_outcome_truth_tamper) ... ok\r\ntest_sql_loss_and_json_equivalence (__main__.Persistence.test_sql_loss_and_json_equivalence) ... ok\r\ntest_swapped_stored_labels_detected (__main__.Persistence.test_swapped_stored_labels_detected) ... ok\r\ntest_bootstrap_seed (__main__.Statistics.test_bootstrap_seed) ... ok\r\ntest_closed_form_contrasts (__main__.Statistics.test_closed_form_contrasts) ... ok\r\ntest_empty_retained_mask (__main__.Statistics.test_empty_retained_mask) ... ok\r\ntest_identical_forecast_shared_fixture (__main__.Statistics.test_identical_forecast_shared_fixture) ... ok\r\ntest_linear_percentile (__main__.Statistics.test_linear_percentile) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 27 tests in 0.076s\r\n\r\nOK"
+    },
+    {
+      "id": "DynamicLab.ps1/verify",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoLogo",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\DynamicLab.ps1",
+        "verify"
+      ],
+      "started_utc": "2026-12-06T18:34:23.944167+00:00",
+      "exit": 0,
+      "elapsed_seconds": 2.3902,
+      "stdout_sha256": "86731073ea0dae8e84ae8c2590dbba7fce373065b67b053159c0b0c181ab29ee",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "Verified selection, issuance, scoring, strata and all risk curves e489b748e8f3f6a75fc7f2d6137aed316375c5a5c3480d9b303b20f099a5ab3f"
+    },
+    {
+      "id": "DynamicLab.ps1/test",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoLogo",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\DynamicLab.ps1",
+        "test"
+      ],
+      "started_utc": "2026-12-06T18:34:26.334580+00:00",
+      "exit": 0,
+      "elapsed_seconds": 1.1599,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "405f7dbf1fd2a630d7ee1a11bf29bba498a9fc61c64c836a45a7576f53f1819b",
+      "stdout": "",
+      "stderr": "test_exact_availability_withheld (__main__.ClockTests.test_exact_availability_withheld) ... ok\r\ntest_frozen_earlier_artifacts (__main__.ClockTests.test_frozen_earlier_artifacts) ... ok\r\ntest_later_game_cannot_change_forecast (__main__.ClockTests.test_later_game_cannot_change_forecast) ... ok\r\ntest_later_revision (__main__.ClockTests.test_later_revision) ... ok\r\ntest_outcome_key_swap (__main__.ClockTests.test_outcome_key_swap) ... ok\r\ntest_projection_blind_to_score (__main__.ClockTests.test_projection_blind_to_score) ... ok\r\ntest_projection_no_decode_of_heldout_value (__main__.ClockTests.test_projection_no_decode_of_heldout_value) ... ok\r\ntest_revisions_wrong_or_duplicate_date (__main__.ClockTests.test_revisions_wrong_or_duplicate_date) ... ok\r\ntest_same_day_isolation (__main__.ClockTests.test_same_day_isolation) ... ok\r\ntest_tie_breaks_without_labels (__main__.ClockTests.test_tie_breaks_without_labels) ... ok\r\ntest_unknown_truth_stays_missing (__main__.ClockTests.test_unknown_truth_stays_missing) ... ok\r\ntest_cold_start (__main__.MathTests.test_cold_start) ... ok\r\ntest_dc_zero_and_score_symmetry (__main__.MathTests.test_dc_zero_and_score_symmetry) ... ok\r\ntest_draw_has_no_rating_update (__main__.MathTests.test_draw_has_no_rating_update) ... ok\r\ntest_draw_limiting_behavior (__main__.MathTests.test_draw_limiting_behavior) ... ok\r\ntest_equal_grid_budgets (__main__.MathTests.test_equal_grid_budgets) ... ok\r\ntest_equal_strength (__main__.MathTests.test_equal_strength) ... ok\r\ntest_half_life (__main__.MathTests.test_half_life) ... ok\r\ntest_independent_score_grid_oracle (__main__.MathTests.test_independent_score_grid_oracle) ... ok\r\ntest_js_limit_and_identity (__main__.MathTests.test_js_limit_and_identity) ... ok\r\ntest_malformed_probability (__main__.MathTests.test_malformed_probability) ... ok\r\ntest_shared_decisive_share (__main__.MathTests.test_shared_decisive_share) ... ok\r\ntest_swap_symmetry (__main__.MathTests.test_swap_symmetry) ... ok\r\ntest_tail_and_invalid_correction (__main__.MathTests.test_tail_and_invalid_correction) ... ok\r\ntest_zero_rates (__main__.MathTests.test_zero_rates) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 25 tests in 0.095s\r\n\r\nOK\r\ntest_adjusted_interval_percentile (__main__.Controls.test_adjusted_interval_percentile) ... ok\r\ntest_cohort_mismatch (__main__.Controls.test_cohort_mismatch) ... ok\r\ntest_empty_strata (__main__.Controls.test_empty_strata) ... ok\r\ntest_explicit_ft_over_other_fields (__main__.Controls.test_explicit_ft_over_other_fields) ... ok\r\ntest_identical_policy_effect (__main__.Controls.test_identical_policy_effect) ... ok\r\ntest_invalid_nonmissing_score_stops (__main__.Controls.test_invalid_nonmissing_score_stops) ... ok\r\ntest_issuance_rejects_labeled_fixture (__main__.Controls.test_issuance_rejects_labeled_fixture) ... ok\r\ntest_js_and_gap_agree_on_issued (__main__.Controls.test_js_and_gap_agree_on_issued) ... ok\r\ntest_matched_no_skill_control (__main__.Controls.test_matched_no_skill_control) ... ok\r\ntest_missing_issue_seal_before_truth (__main__.Controls.test_missing_issue_seal_before_truth) ... ok\r\ntest_operating_decision_independent_of_outcome (__main__.Controls.test_operating_decision_independent_of_outcome) ... ok\r\ntest_reported_score_is_not_explicit_ft (__main__.Controls.test_reported_score_is_not_explicit_ft) ... ok\r\ntest_sealed_forecasts_have_no_truth (__main__.Controls.test_sealed_forecasts_have_no_truth) ... ok\r\ntest_separate_league_state (__main__.Controls.test_separate_league_state) ... ok\r\ntest_test_state_fixed_across_season (__main__.Controls.test_test_state_fixed_across_season) ... ok\r\ntest_undefined_conditional_effect (__main__.Controls.test_undefined_conditional_effect) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 16 tests in 0.196s\r\n\r\nOK"
+    },
+    {
+      "id": "ProviderCenter.ps1/test",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoLogo",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\ProviderCenter.ps1",
+        "test"
+      ],
+      "started_utc": "2026-12-06T18:34:27.494643+00:00",
+      "exit": 0,
+      "elapsed_seconds": 1.9876,
+      "stdout_sha256": "e2d483eb9409426d05f1f3654bc883bd3a0ed766a07bd85195cb7cf53f56be36",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "PASS twelve distinct ids and names\r\nPASS exactly one documented exempt metadata endpoint\r\nPASS fixed official links\r\nPASS foreign navigation denied\r\nPASS legacy identity has no navigation or network route\r\nPASS reject altered endpoint v3.football.api-sports.io/status\r\nPASS reject altered endpoint v3.football.api-sports.io.evil.invalid/status\r\nPASS reject altered endpoint v3.football.api-sports.io/status\r\nPASS reject altered endpoint v3.football.api-sports.io/status/\r\nPASS reject altered endpoint v3.football.api-sports.io/status\r\nPASS reject altered endpoint v3.football.api-sports.io/status\r\nPASS reject altered endpoint v3.football.api-sports.io/fixtures\r\nPASS method and provider binding\r\nPASS header-only direct bounded request\r\nPASS invalid certificate fails closed\r\nPASS no request for forbidden transport target\r\nPASS redirect 301\r\nPASS redirect 302\r\nPASS redirect 307\r\nPASS redirect 308\r\nPASS authentication denied\r\nPASS ambiguous forbidden reported\r\nPASS explicit scope denied\r\nPASS body-level token error\r\nPASS rate limited\r\nPASS provider outage\r\nPASS expected authenticated shape\r\nPASS inactive subscription reported separately\r\nPASS empty account cannot verify\r\nPASS wrong result count cannot verify\r\nPASS status response never cached\r\nPASS public listing cannot verify\r\nPASS unexpected errors cannot verify\r\nPASS malformed response\r\nPASS oversized response\r\nPASS login HTML cannot verify\r\nPASS initially untested\r\nPASS no call on cancellation\r\nPASS disabled provider never reads secret\r\nPASS missing key never egresses\r\nPASS invalid input rejected\r\nPASS save never connects\r\nPASS confirmed success stored UTC\r\nPASS credential read buffer cleared\r\nPASS state blob excludes secret\r\nPASS redacted transition AuthDenied\r\nPASS redacted transition InsufficientScope\r\nPASS redacted transition Timeout\r\nPASS redacted transition ProviderUnavailable\r\nPASS redacted transition RedirectBlocked\r\nPASS redacted transition TlsFailure\r\nPASS replace invalidates previous verification\r\nPASS replace is scoped\r\nPASS remove isolated\r\nPASS invalid status record cannot verify\r\nPASS test vault target isolated and per provider\r\nChecks 56; failures 0"
+    },
+    {
+      "id": "ProviderCenter.ps1/smoke",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoLogo",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\ProviderCenter.ps1",
+        "smoke"
+      ],
+      "started_utc": "2026-12-06T18:34:29.482330+00:00",
+      "exit": 0,
+      "elapsed_seconds": 2.3037,
+      "stdout_sha256": "4b4248e9605735b4be59ee661d4cebc0023455f1922ab8abf46090f183c6ec94",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "PASS real native form visible\r\nPASS twelve keyboard-selectable cards\r\nPASS all card controls bound to catalog\r\nPASS startup and card navigation read no key and never connect\r\nPASS explicit reveal affects only new input\r\nPASS save clears and remasks\r\nPASS cancelled click remains offline\r\nPASS dummy confirmed check reaches fake only\r\nPASS explicit navigation invokes injected link action\r\nPASS switch discards unsaved entry\r\nPASS remove invalidates form status\r\nChecks 11; failures 0"
+    },
+    {
+      "id": "ProviderCenter.ps1/vault-test",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoLogo",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\ProviderCenter.ps1",
+        "vault-test"
+      ],
+      "started_utc": "2026-12-06T18:34:31.786188+00:00",
+      "exit": 0,
+      "elapsed_seconds": 1.5023,
+      "stdout_sha256": "fa903c411acaaada3812b21872144df892eb9b258e072daa4cf000c40792331b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "PASS test-namespace Windows generic write/read\r\nPASS test-namespace replace isolated\r\nPASS test-namespace remove\r\nPASS test-namespace cleanup verified\r\nChecks 4; failures 0"
+    }
+  ],
+  "test_counts": {
+    "prospective_kernel": 34,
+    "prior_math": 72,
+    "prior_bundesliga": 27,
+    "prior_dynamic": 41,
+    "prior_provider_center_offline": 56,
+    "prior_provider_center_gui": 11,
+    "prior_provider_center_dummy_vault": 4,
+    "total": 245,
+    "failures": 0,
+    "skipped_tests": 0
+  },
+  "captures": [
+    {
+      "acquired_utc": "2026-12-06T18:15:31.790900Z",
+      "bytes": 388322,
+      "http_date": "Sun, 06 Dec 2026 18:15:30 GMT",
+      "league": "bl1",
+      "mode": "live",
+      "previous_capture": null,
+      "published_utc": null,
+      "rights": "OpenLigaDB / ODbL 1.0",
+      "rows": 306,
+      "season": 2026,
+      "sha256": "8f63941378671f5603ce3b1cb38704808680337c7858c8142bebf9ac022637d6",
+      "url": "https://api.openligadb.de/getmatchdata/bl1/2026"
+    },
+    {
+      "acquired_utc": "2026-12-06T18:15:33.790892Z",
+      "bytes": 404618,
+      "http_date": "Sun, 06 Dec 2026 18:15:31 GMT",
+      "league": "bl2",
+      "mode": "live",
+      "previous_capture": null,
+      "published_utc": null,
+      "rights": "OpenLigaDB / ODbL 1.0",
+      "rows": 306,
+      "season": 2026,
+      "sha256": "3474248b041cc695a75d387dac55aa4672b159a04b279aff16e63d8dc1c71b70",
+      "url": "https://api.openligadb.de/getmatchdata/bl2/2026"
+    }
+  ],
+  "results": {
+    "eligible_prior_finished": {
+      "bl1": 107,
+      "bl2": 126
+    },
+    "issued_by_cohort": {
+      "bl1": {
+        "predict": 2,
+        "abstain": 7
+      },
+      "bl2": {
+        "predict": 3,
+        "abstain": 6
+      }
+    },
+    "fixtures": 18,
+    "probability_vectors": 180,
+    "truth": 0,
+    "promotion": false
+  },
+  "separate_first_operations": {
+    "capture": "Two bounded public GETs to the registered season paths, both HTTP 200; raw content and dates in capture events. No credential supplied.",
+    "cycle": {
+      "argv": [
+        "pwsh",
+        "-NoLogo",
+        "-NoProfile",
+        "-File",
+        ".\\Prospective.ps1",
+        "cycle"
+      ],
+      "exit": 0,
+      "capture_cache_hits": 2,
+      "new_forecasts": 0,
+      "new_reconciliations": 0
+    }
+  },
+  "preservation_before_suite": {
+    "pre_pfo_commit": "6e1820411db154bbaf85642e40a504ee9aa40e02",
+    "original_tracked_files_matched": 127,
+    "j_private_files": 45,
+    "j_private_bytes": 434107,
+    "g_private_check": "17 isolated copies, 114572 bytes, matched the anchored capture manifest.",
+    "original_observatory": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+    "bundesliga_observatory": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4",
+    "bundesliga_sqlite": "173512feb6bec2f4dfbda011461f8427770109292f5d6a31d45813fe56558a0c",
+    "dynamic_lab_result": "e489b748e8f3f6a75fc7f2d6137aed316375c5a5c3480d9b303b20f099a5ab3f",
+    "provider_center_receipt": "dcf67a4b6e47a980eb2c2c922b71bca2fd9e9543ea0bde803e4b230d25ed0ac9"
+  },
+  "preservation_after_suite": {
+    "pre_pfo_commit": "6e1820411db154bbaf85642e40a504ee9aa40e02",
+    "original_tracked_files_matched": 127,
+    "j_private_files": 45,
+    "j_private_bytes": 434107,
+    "g_private_check": "17 isolated copies, 114572 bytes, matched the anchored capture manifest.",
+    "original_observatory": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+    "bundesliga_observatory": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4",
+    "bundesliga_sqlite": "173512feb6bec2f4dfbda011461f8427770109292f5d6a31d45813fe56558a0c",
+    "dynamic_lab_result": "e489b748e8f3f6a75fc7f2d6137aed316375c5a5c3480d9b303b20f099a5ab3f",
+    "provider_center_receipt": "dcf67a4b6e47a980eb2c2c922b71bca2fd9e9543ea0bde803e4b230d25ed0ac9"
+  },
+  "ledger_sha256_before_after": [
+    "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+    "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3"
+  ],
+  "artifact_sha256": {
+    "Prospective.ps1": "46e655e1f9fcbfeadbde511f0944a6423b2deae24c1e7d2973ca34ae606ef5e4",
+    "research/pfo/.gitignore": "f2f43674d7d8cf9bd4ec434c32e9f77b3c134da63394b8877ba581a74b4b6142",
+    "research/pfo/FIRST-SEAL.json": "639490042e21e183b05f667868a119e5c32a80eff766a04df0451d174c6df9fc",
+    "research/pfo/README.md": "0e760ee2e616f95d215cd6bbdab998652604eb0539ee9ac5fb22ac40ae72574a",
+    "research/pfo/SOURCES.json": "6aaee64532ef6dd6120c8ea84aee552d399ecb1089e2b7b0e9511a1a5e283105",
+    "research/pfo/acquire.py": "991367739185215bc51c375fc01d406d0df18880a13760a5c122266a1cf660eb",
+    "research/pfo/anchors.py": "cd22035fa8d8fc791f7d9e076606dc51030c59bfc0a87d3c649add9cd2c33337",
+    "research/pfo/cli_witness.py": "06e6f4a8868961be815ef69da714e923e7a45243ab1b984c916bd52f5dfd0df9",
+    "research/pfo/desktop.py": "f325de0dff20b0998f5790365c2493cca8e971b31c4968200778de5da98c4bbc",
+    "research/pfo/forecast.py": "7bcf3a86e186b9317a4151fb072af57131da8683b5b7853ac47115e2ac92935e",
+    "research/pfo/godot_probe.py": "2a853cd2320dbb5f7020fabbb68fb1e0a523454645ae0ab23e499c5c32cdf95e",
+    "research/pfo/godot_view.gd": "684846a565b70a9dd6194fce3b28a8e785e4b1ea053971ce4e756759b04b47ea",
+    "research/pfo/ledger.py": "1bb2b7314019253bb5176ca71996b5e8a3be7f11316a2ba6012306a9590ed6a9",
+    "research/pfo/live/observatory.sqlite3": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+    "research/pfo/observatory.png": "03165725c1fb98187552a78aa72138ba437c4400e3e77d4a17d4d236603a2092",
+    "research/pfo/oracle.R": "7eb9895beee4b8104216b9672efd6fefa7cec44f1a815c245031dbd475a26946",
+    "research/pfo/oracle.m": "3c903a4df2b18d181c84b5686e80bb326fdb1c4093625543019969b2c7e77ed8",
+    "research/pfo/oracle_scipy.py": "3afb2f925c8b46758490cce138599a1c0c063aa008c6b54e6b23786ad27e4fc6",
+    "research/pfo/oracles.py": "0a44fd68c1a20331208351c221a8c8491588b2c197b05d68f47a5dab60da37a9",
+    "research/pfo/performance.py": "31af599da4d8fcab718620b6537a7d7d816007cffc0347e159809389e45331b0",
+    "research/pfo/prior_integrity.py": "d714f336a636c8eb011400f8658f3ca04613acc9ac2eea3a8e43a410ff36df2a",
+    "research/pfo/projection.py": "d352e70de968a12f48a2ea909cb943cb464ada2e5cd67f92592cd0bfe8d020b0",
+    "research/pfo/protocol.json": "afbd9fa8d29a37cce6b96483150c7b3ba78762edb9256b39df415a7f7e19be4b",
+    "research/pfo/run.py": "f89d126afc1f70381f19b0939ad169390bfb3ffc34889521ba5e95d685e826de",
+    "research/pfo/storage_probe.py": "1b8efc2e7c7f3c224db6404bbc9e684ed46b49556c193a457ac91d323d4ec131",
+    "research/pfo/test_pfo.py": "f1a7431a6840aa821a51ac8aa3eacbc2350cc682c3842f8ff47c46e852e1e318",
+    "research/pfo/window_capture.py": "bd2ada3d7feb9d6ea2e2c62dca267b7cebaa698eeeabbbaaa737d038d653b415",
+    "research/pfo/workflow.py": "330ef8f3245720afc455a5363e3a54d23cf4201bd630aa8e8a25c09e4367b614"
+  },
+  "initial_development_failures": [
+    "An early import selected the historical acquire module via path precedence; fixed before issue and covered by replay.",
+    "A unittest invocation collected zero tests and exited 1. The entry point now uses explicit discovery.",
+    "An initial test expected the horizon to end at seven days. The test was corrected to the registered eight days; the protocol and model were untouched."
+  ],
+  "limitations": [
+    "Local wall-clock and Git evidence only. No independent time witness. Publication time unknown.",
+    "Genuine sample scored: zero. No measured predictive performance. The human must run a later capture cycle for results.",
+    "No credentials, account access, metered API, xG, injuries, squad feed or market odds used. Manual captures shadow only.",
+    "R startup produced host locale warnings; numerical cases passed. Godot checked headless controls; hardware rendering unverified.",
+    "DuckDB unavailable on checked PATH and in base/reference interpreters. PostgreSQL/SQL Server integration, Rust, jamovi, Scilab and GPU speedups untested in this workload.",
+    "Task Scheduler switches inspected; no schedule or background service installed.",
+    "No claims about donor drives beyond prior baseline records and the locally preserved screened copies."
+  ]
+}
