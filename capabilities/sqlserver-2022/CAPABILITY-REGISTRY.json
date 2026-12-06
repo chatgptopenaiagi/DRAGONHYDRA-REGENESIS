@@ -1,0 +1,389 @@
+{
+  "schema": 1,
+  "scope": "Additive extension of the frozen root CAPABILITY-REGISTRY.json",
+  "command": "pwsh -NoLogo -NoProfile -File capabilities/sqlserver-2022/Inspect.ps1",
+  "exit_code": 0,
+  "observation": {
+    "observed_utc": "2026-12-06T17:12:42.5009597Z",
+    "host_name": "DESKTOP-5KFJFVE",
+    "setup_lines": [
+      "Exit code (Decimal):           0",
+      "Feature:                       Master Data Services",
+      "Status:                        Passed",
+      "Feature:                       Data Quality Services",
+      "Status:                        Passed",
+      "Feature:                       Full-Text and Semantic Extractions for Search",
+      "Status:                        Passed",
+      "Feature:                       PolyBase Query Service for External Data",
+      "Status:                        Passed",
+      "Feature:                       Machine Learning Services and Language Extensions",
+      "Status:                        Passed",
+      "Feature:                       Database Engine Services",
+      "Status:                        Passed",
+      "Feature:                       SQL Server Replication",
+      "Status:                        Passed",
+      "Feature:                       Analysis Services",
+      "Status:                        Passed",
+      "Feature:                       SQL Browser",
+      "Status:                        Passed",
+      "Feature:                       SQL Writer",
+      "Status:                        Passed",
+      "Feature:                       Scale Out Worker",
+      "Status:                        Passed",
+      "Feature:                       Scale Out Master",
+      "Status:                        Passed",
+      "Feature:                       Integration Services",
+      "Status:                        Passed",
+      "Feature:                       Data Quality Client",
+      "Status:                        Passed",
+      "Feature:                       Setup Support Files",
+      "Status:                        Passed"
+    ],
+    "setup": {
+      "Edition": "Developer Edition",
+      "Version": "16.0.1000.6",
+      "PatchLevel": "16.0.1000.6"
+    },
+    "analysis_setup": {
+      "Edition": "Developer Edition",
+      "Version": "16.0.1000.6",
+      "PatchLevel": "16.0.1000.6"
+    },
+    "analysis_mode": 0,
+    "services": [
+      {
+        "name": "MSSQLSERVER",
+        "registered": true,
+        "startup_code": 2,
+        "sc_exit": 5,
+        "sc_state": []
+      },
+      {
+        "name": "SQLSERVERAGENT",
+        "registered": true,
+        "startup_code": 3,
+        "sc_exit": 5,
+        "sc_state": []
+      },
+      {
+        "name": "MSSQLServerOLAPService",
+        "registered": true,
+        "startup_code": 2,
+        "sc_exit": 5,
+        "sc_state": []
+      },
+      {
+        "name": "MsDtsServer160",
+        "registered": true,
+        "startup_code": 2,
+        "sc_exit": 5,
+        "sc_state": []
+      },
+      {
+        "name": "SSISScaleOutMaster160",
+        "registered": true,
+        "startup_code": 2,
+        "sc_exit": 5,
+        "sc_state": []
+      },
+      {
+        "name": "SSISScaleOutWorker160",
+        "registered": true,
+        "startup_code": 2,
+        "sc_exit": 5,
+        "sc_state": []
+      },
+      {
+        "name": "SQLPBENGINE",
+        "registered": true,
+        "startup_code": 2,
+        "sc_exit": 5,
+        "sc_state": []
+      },
+      {
+        "name": "SQLPBDMS",
+        "registered": true,
+        "startup_code": 2,
+        "sc_exit": 5,
+        "sc_state": []
+      },
+      {
+        "name": "MSSQLFDLauncher",
+        "registered": true,
+        "startup_code": 3,
+        "sc_exit": 5,
+        "sc_state": []
+      },
+      {
+        "name": "MSSQLLaunchpad",
+        "registered": true,
+        "startup_code": 2,
+        "sc_exit": 5,
+        "sc_state": []
+      },
+      {
+        "name": "SQLBrowser",
+        "registered": true,
+        "startup_code": 4,
+        "sc_exit": 5,
+        "sc_state": []
+      },
+      {
+        "name": "SQLWriter",
+        "registered": true,
+        "startup_code": 2,
+        "sc_exit": 5,
+        "sc_state": []
+      },
+      {
+        "name": "postgresql-x64-18",
+        "registered": true,
+        "startup_code": 2,
+        "sc_exit": 5,
+        "sc_state": []
+      }
+    ],
+    "binaries": [
+      {
+        "path": "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\Binn\\sqlservr.exe",
+        "visible": true,
+        "version": "2022.0160.1000.06 ((SQL22_RTM).221008-0913)"
+      },
+      {
+        "path": "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\Binn\\fdlauncher.exe",
+        "visible": true,
+        "version": "2022.0160.1000.06 ((SQL22_RTM).221008-0913)"
+      },
+      {
+        "path": "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\Binn\\Launchpad.exe",
+        "visible": true,
+        "version": "2022.0160.1000.06 ((SQL22_RTM).221008-0913)"
+      },
+      {
+        "path": "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\Binn\\DQSInstaller.exe",
+        "visible": true,
+        "version": "16.0.1000.6"
+      },
+      {
+        "path": "C:\\Program Files\\Microsoft SQL Server\\MSAS16.MSSQLSERVER\\OLAP\\bin\\msmdsrv.exe",
+        "visible": true,
+        "version": "2022.0160.0042.209 ((releases/SQL22).220906-0628)"
+      },
+      {
+        "path": "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\MsDtsSrvr.exe",
+        "visible": true,
+        "version": "16.0.1000.6"
+      },
+      {
+        "path": "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\SQLCMD.EXE",
+        "visible": true,
+        "version": "2022.0160.1000.06 ((SQL22_RTM).221008-0913)"
+      },
+      {
+        "path": "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\bcp.exe",
+        "visible": true,
+        "version": "2022.0160.1000.06 ((SQL22_RTM).221008-0913)"
+      },
+      {
+        "path": "C:\\WINDOWS\\System32\\msodbcsql17.dll",
+        "visible": true,
+        "version": "2017.1710.0006.01 ((DS_Main).170626-2112)"
+      },
+      {
+        "path": "C:\\WINDOWS\\System32\\msodbcsql18.dll",
+        "visible": true,
+        "version": "2018.0187.0001.01"
+      },
+      {
+        "path": "C:\\Program Files\\PostgreSQL\\18\\lib\\libpq.dll",
+        "visible": false,
+        "version": null
+      },
+      {
+        "path": "C:\\Users\\Administrator\\anaconda3\\python.exe",
+        "visible": true,
+        "version": "3.14.6"
+      },
+      {
+        "path": "C:\\Python315\\python.exe",
+        "visible": true,
+        "version": "3.15.2"
+      }
+    ],
+    "drivers": [
+      "SQL Server",
+      "ODBC Driver 17 for SQL Server",
+      "ODBC Driver 18 for SQL Server",
+      "SQL Server Native Client RDA 11.0",
+      "PostgreSQL ODBC Driver(ANSI)",
+      "PostgreSQL ODBC Driver(UNICODE)"
+    ],
+    "runtime_files": [
+      {
+        "path": "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\PYTHON_SERVICES\\python.exe",
+        "visible": false,
+        "version": null
+      },
+      {
+        "path": "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\R_SERVICES\\bin\\R.exe",
+        "visible": false,
+        "version": null
+      },
+      {
+        "path": "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\PYTHON_SERVICES\\python.exe",
+        "visible": false,
+        "version": null
+      },
+      {
+        "path": "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\R_SERVICES\\bin\\R.exe",
+        "visible": false,
+        "version": null
+      },
+      {
+        "path": "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\ExternalLanguages\\java.exe",
+        "visible": false,
+        "version": null
+      }
+    ],
+    "external_language_top_level_count": 0,
+    "commands": [
+      {
+        "name": "python",
+        "path": "C:\\Python315\\python.exe"
+      },
+      {
+        "name": "conda",
+        "path": "C:\\Users\\Administrator\\anaconda3\\Library\\bin\\conda.bat"
+      },
+      {
+        "name": "rustc",
+        "path": null
+      },
+      {
+        "name": "cargo",
+        "path": null
+      },
+      {
+        "name": "cl",
+        "path": null
+      },
+      {
+        "name": "dotnet",
+        "path": "C:\\Program Files\\dotnet\\dotnet.exe"
+      },
+      {
+        "name": "java",
+        "path": "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path\\java.exe"
+      },
+      {
+        "name": "Rscript",
+        "path": null
+      },
+      {
+        "name": "sqlcmd",
+        "path": "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\SQLCMD.EXE"
+      },
+      {
+        "name": "bcp",
+        "path": "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\bcp.exe"
+      }
+    ],
+    "shared_memory": {
+      "query": "SET NOCOUNT ON; SELECT CAST(SERVERPROPERTY('ProductVersion') AS nvarchar(32)),CAST(SERVERPROPERTY('Edition') AS nvarchar(80)); SELECT name,value_in_use FROM sys.configurations WHERE name = 'external scripts enabled'; SELECT FULLTEXTSERVICEPROPERTY('IsFullTextInstalled');",
+      "exit": 1,
+      "category": "local access denied",
+      "metadata": null
+    },
+    "sample": {
+      "elapsed_seconds": 2.0190258,
+      "groups": [
+        {
+          "name": "pwsh",
+          "visible": 2,
+          "cpu_matched": 2,
+          "cpu_seconds": 0.453125,
+          "ws_end_bytes": 212025344,
+          "private_end_bytes": 89821184
+        }
+      ]
+    }
+  },
+  "interpretation": {
+    "installed": "15 setup features passed. Database Engine and Analysis Services registry show Developer Edition RTM 16.0.1000.6. Analysis Services configuration DeploymentMode 0 indicates multidimensional. Runtime server versions and running mode remain unverified.",
+    "configured": "Numeric service startup codes 2 automatic, 3 demand, 4 disabled. Local service registry includes postgresql-x64-18 at this observation; this supersedes the earlier coordinator observation of no visible registration.",
+    "reachable": "All 13 service state queries exited 5. Integrated shared-memory SQL metadata query exited 1, access denied. SSIS Scale Out master/worker and both PolyBase services have registrations. Actual service states unknown.",
+    "functional": "DQS client/services, semantic extraction, full-text, ML extensions and MDS have successful setup records. DQS databases, semantic statistics database, full-text catalogs, SSAS processing, SSIS execution, external scripts policy, registered languages and effective Python/R/Java within SQL remain unverified. Host Java/Python presence is separate.",
+    "sample": "Restricted session process view, idle two-second interval, same-PID CPU seconds only. No SQL or PostgreSQL process visible to this token; their memory and CPU are unavailable. No load or process start requested.",
+    "transport": "Windows integrated shared memory with client -C locally as supplied; no password or SQL writes."
+  },
+  "odbc64": [
+    {
+      "name": "ODBC Driver 17 for SQL Server",
+      "path": "C:\\WINDOWS\\system32\\msodbcsql17.dll",
+      "version": "2017.1710.0006.01 ((DS_Main).170626-2112)"
+    },
+    {
+      "name": "ODBC Driver 18 for SQL Server",
+      "path": "C:\\WINDOWS\\system32\\msodbcsql18.dll",
+      "version": "2018.0187.0001.01"
+    },
+    {
+      "name": "PostgreSQL ODBC Driver(ANSI)",
+      "path": "C:\\Program Files\\PostgreSQL\\psqlODBC\\bin\\psqlodbc30a.dll",
+      "version": "13.02.0000"
+    },
+    {
+      "name": "PostgreSQL ODBC Driver(UNICODE)",
+      "path": "C:\\Program Files\\PostgreSQL\\psqlODBC\\bin\\psqlodbc35w.dll",
+      "version": "13.02.0000"
+    }
+  ],
+  "additional_commands": [
+    "Anaconda python.exe -I -B -c \"import sys,importlib.util; print(sys.version.split()[0], {k:bool(importlib.util.find_spec(k)) for k in ('pyodbc','pymssql','psycopg','psycopg2','duckdb','pyarrow','sqlite3')})\"",
+    "Get-ItemPropertyValue HKLM:\\SOFTWARE\\ODBC\\ODBCINST.INI\\<named driver> Driver; (Get-Item -LiteralPath <driver path>).VersionInfo.FileVersion",
+    "dotnet --list-sdks"
+  ],
+  "python_discovery": "3.14.6 {'pyodbc': True, 'pymssql': False, 'psycopg': False, 'psycopg2': False, 'duckdb': False, 'pyarrow': True, 'sqlite3': True}",
+  "dotnet_sdks": [
+    "10.0.401 [C:\\Program Files\\dotnet\\sdk]",
+    "11.0.100-preview.6.26359.118 [C:\\Program Files\\dotnet\\sdk]",
+    "11.0.100 [C:\\Program Files\\dotnet\\sdk]"
+  ],
+  "adapters": "pyodbc discovery only. C++ ODBC and .NET SqlClient candidates. rustc/cargo/cl unresolved on this PATH. MCP could expose bounded typed read-only views. No connector activation or integration check.",
+  "official_servicing": {
+    "url": "https://support.microsoft.com/en-us/servicing/sql/kb321185-download-and-install-latest-updates",
+    "observed_date": "2026-12-06",
+    "listed_2022_cu": "CU28 16.0.4325.4 (November 2026)",
+    "action": "documentation only"
+  },
+  "preserved_baseline": [
+    {
+      "path": "results/observed.json",
+      "sha256": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790"
+    },
+    {
+      "path": "results/powershell-runs.json",
+      "sha256": "743967d07a9ec924a824dfe9f5e7db3d00e993f540dc65c2aab97988618f7042"
+    },
+    {
+      "path": "research/bundesliga/v1/observatory.json",
+      "sha256": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4"
+    },
+    {
+      "path": "research/bundesliga/v1/experiment.sqlite3",
+      "sha256": "173512feb6bec2f4dfbda011461f8427770109292f5d6a31d45813fe56558a0c"
+    },
+    {
+      "path": "research/dpal/results/summary.json",
+      "sha256": "e489b748e8f3f6a75fc7f2d6137aed316375c5a5c3480d9b303b20f099a5ab3f"
+    },
+    {
+      "path": "CAPABILITY-REGISTRY.json",
+      "sha256": "1cd8e0b9edf9afb50ef8a1ebfd0e01b826c40cc3ec82c6705aaa6ada34714e13"
+    },
+    {
+      "path": "RESEARCH-BACKLOG.md",
+      "sha256": "79b3dabeb4a989a02997ebd08bf6b7c394f08181d78c92af34b49fb0d32e3a47"
+    }
+  ]
+}
