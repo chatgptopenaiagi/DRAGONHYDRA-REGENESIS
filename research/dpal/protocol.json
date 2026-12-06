@@ -1,0 +1,129 @@
+{
+  "id": "DHR-DPAL-001",
+  "schema": 1,
+  "question": "Do a strength-responsive draw probability, recency-weighted score model and validation-selected abstention policy improve prespecified losses?",
+  "source_manifest": "SOURCE-MANIFEST.json",
+  "source_revision": "e6744429ee395bc86f247348c6184bb08d4eb361",
+  "leagues": [
+    "nl",
+    "pt"
+  ],
+  "seasons": {
+    "2023-24": "development",
+    "2024-25": "validation",
+    "2025-26": "sealed-test"
+  },
+  "labels": [
+    "Home",
+    "Draw",
+    "Away"
+  ],
+  "calendar": {
+    "start": "2023-07-01",
+    "validation": "2024-07-01",
+    "policy": "2025-01-01",
+    "test": "2025-07-01",
+    "end_exclusive": "2026-07-01",
+    "score_cutoff": "2026-07-03"
+  },
+  "selection": "NL and PT both have all three season files and were absent from the prior major-league archive audit. No German data. No test outcome decoded before registration. All dated unique fixtures in the named season window receive forecasts; final nonnegative integer FT pairs qualify for scoring, with missing outcomes reported. Use FT even where other score fields exist. Duplicate identity or invalid nonmissing score stops the run. No unseen-season additions.",
+  "clocks": "Issuance at 00:00 UTC on the listed date. An initial FT result is hypothetically available at 00:00 UTC on the next date. Only eligible_at < fit cutoff enters training; equality is withheld. Effective revisions follow the same strict rule. Prior-day games whose availability equals the cutoff are withheld. Same-day predictions share a pre-day state. Feature data are league, listed date and the archived team identifiers, whose as-issued availability is unverified. Local capture clocks from source manifest are independent.",
+  "fitting": "Development builds league-specific ratings and rate statistics; online expanding validation histories use strictly past reconstructed results. First validation half selects model parameters by pooled mean log loss. Second half selects operating rules using only earlier fitted model choices. Earlier eligible validation results can update model states. For test, fit state and all decay weights stop at 2025-07-01 00:00 UTC for the ENTIRE season; no test outcomes or revisions enter the forecast stage. Commit all schedule-only test forecasts first. Unseal truth only at the subsequent scoring stage.",
+  "model": {
+    "rating": {
+      "initial": 1500,
+      "home_adv": 60,
+      "k": 20,
+      "scale": 400,
+      "decisive": "Use only decisive results for paired Elo updates against r/(1+r), r=10^((Rhome+60-Raway)/400). Batch rating changes by event date; draws give no update. Identical r and decisive share for constant and Davidson models.",
+      "draw_grid": [
+        0.18,
+        0.22,
+        0.26,
+        0.3,
+        0.34
+      ],
+      "draw": "Each family gets exactly five validation candidates. Constant pD=p0. Davidson nu=2*p0/(1-p0), pD=nu*sqrt(r)/(1+r+nu*sqrt(r)); split remaining mass by the same r/(1+r)."
+    },
+    "scores": {
+      "half_lives_days": [
+        90,
+        180,
+        365
+      ],
+      "rho_grid": [
+        -0.08,
+        -0.04,
+        0
+      ],
+      "league_prior_games": 8,
+      "team_prior_games": 6,
+      "home_prior": 1.5,
+      "away_prior": 1.2,
+      "rate_min": 0.1,
+      "rate_max": 4.5,
+      "max_goals": 32,
+      "tail_tolerance": 1e-10,
+      "description": "Static weights 1. Dynamic w=2^(-age_days/half_life). Shrink competition rates toward listed priors; venue-specific team attack and opponent concession toward that league rate. Multiply divided by league rate and clip. Static/dynamic Poisson and static/dynamic Dixon-Coles each select their lowest validation log loss in their registered grid. Dixon-Coles four-cell multipliers 1-lambda*mu*rho, 1+lambda*rho, 1+mu*rho, 1-rho for 00,01,10,11 respectively. Reject negative cells and tail mass above tolerance. Normalize the retained score grid."
+    },
+    "baselines": "Uniform and league-frequency Laplace +1 per label. First-listed candidate wins ties. No optimization outside grids.",
+    "mixture": "Equal weights for selected Davidson and dynamic Dixon-Coles. Same mixture probabilities on every accepted/rejected comparison."
+  },
+  "strength_bins": "Absolute pregame rating gap including home advantage [0,75), [75,200), [200,infinity), in Elo points.",
+  "policy": {
+    "target": 0.7,
+    "features": [
+      "tv",
+      "js",
+      "entropy",
+      "entropy_gap",
+      "confidence",
+      "hash"
+    ],
+    "definitions": "TV is half the class L1 difference. JS is the equal-weight mean KL in bits to mixture. Entropy is mixture entropy divided by log2(3); entropy gap is mixture entropy minus mean component entropy in bits. JS and entropy gap are mathematical identities, checked independently. Confidence proxy is 1-max mixture. Hash is SHA256 of protocol ID and fixture key.",
+    "adaptive_grid": [
+      "entropy",
+      "tv",
+      "sqrt_js",
+      "half_entropy_tv",
+      "half_entropy_sqrt_js"
+    ],
+    "selector": "For every candidate, rank increasing uncertainty on scored validation-half-2 rows and retain ceil(0.70*n). Minimize mean mixture Brier among those rows; first listed breaks ties. Freeze each rule's score and hash boundary from that validation order. Round uncertainty scores to 12 decimals for ordering, break ties with deterministic fixture hash. No test recalibration.",
+    "controls": "Issue independently with validation-frozen boundaries. Additionally compare policies at exactly adaptive's realized retained count k using the lowest test scores for each control, including confidence, entropy and deterministic hash. These matched-size rankings and all prefix risk-coverage curves are descriptive, retrospective controls. Policy contrasts use different selected fixtures from one shared cohort; prediction contrasts use identical fixtures."
+  },
+  "measurement": {
+    "metrics": [
+      "multiclass unscaled Brier",
+      "natural-log loss",
+      "draw reliability in 5 fixed equal-width bins"
+    ],
+    "strata": "Full population and by league, early/late test period split 2026-01-01, strength bin, plus joint cells, including empty cells. Report counts and calibration, without inferential subgroup claims.",
+    "endpoints": [
+      "Davidson minus constant-draw paired log loss",
+      "dynamic Dixon-Coles minus static Poisson paired log loss",
+      "adaptive retained mixture Brier minus entropy-only mixture Brier at matched coverage"
+    ],
+    "multiplicity": "One family of 3 two-sided Bonferroni-adjusted percentile intervals at 1-0.05/3. Use pooled calendar-week circular moving blocks of four weeks, both leagues and masks carried together. Seed 641903, 2000 replicates, linear quantiles; report defined draws. Also report paired Brier and log-loss intervals for model contrasts, nominal 95%, descriptive; label all remaining analyses exploratory.",
+    "partial_season_split": "2026-01-01",
+    "seed": 641903,
+    "replicates": 2000,
+    "block_weeks": 4
+  },
+  "decision": {
+    "min_test_per_league": 250,
+    "min_validation_half_pooled": 200,
+    "min_development_per_league": 250,
+    "min_scorable_fraction": 0.95,
+    "min_selected_per_league": 100,
+    "min_operating_coverage": 0.65,
+    "max_operating_coverage": 0.8,
+    "log_gain": 0.005,
+    "brier_gain": 0.01,
+    "rule": "All sample, coverage and integrity requirements must hold. Each primary point improvement must reach its minimum (delta <= negative minimum), all three adjusted upper limits strictly below zero with 2000 defined replicates. No promotion without a separate as-issued shadow replication, even on a numerical pass. Inadequate coverage/inconclusive results are reported with the original criteria."
+  },
+  "before": {
+    "original": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+    "bundesliga": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4",
+    "bundesliga_sqlite": "173512feb6bec2f4dfbda011461f8427770109292f5d6a31d45813fe56558a0c"
+  }
+}

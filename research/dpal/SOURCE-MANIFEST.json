@@ -1,0 +1,70 @@
+{
+  "commit": "e6744429ee395bc86f247348c6184bb08d4eb361",
+  "selection": "All available common files for Netherlands and Portugal, three consecutive complete season directories. These leagues were outside the earlier five-league cohort audit. Selection used filenames and source rights. No outcome-based screen.",
+  "policy": "CC0-1.0",
+  "files": {
+    "LICENSE.md": {
+      "role": "license",
+      "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/LICENSE.md",
+      "bytes": 6555,
+      "git_blob": "670154e3538863b2d9891fd5483160fbdfc89164",
+      "sha256": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+      "source_publication_at": null,
+      "local_observed_at": "2026-12-06T16:48:41.151683+00:00"
+    },
+    "nl-2023-24.json": {
+      "role": "development",
+      "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2023-24/nl.1.json",
+      "bytes": 90812,
+      "git_blob": "120f472510c3565f08affc248694d1953b542b08",
+      "sha256": "7fca2acdd40027c59890e68cc5b8cba667eebed353c2e4870315ae02f3ef5380",
+      "source_publication_at": null,
+      "local_observed_at": "2026-12-06T16:48:41.758079+00:00"
+    },
+    "pt-2023-24.json": {
+      "role": "development",
+      "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2023-24/pt.1.json",
+      "bytes": 92494,
+      "git_blob": "ba1b9a9427cc003d747895ff8385f51d588939f2",
+      "sha256": "70ae548487e9c3afb38d4af97f5896f90ec268b6aea9cb95e0da4765af0cee75",
+      "source_publication_at": null,
+      "local_observed_at": "2026-12-06T16:48:42.689864+00:00"
+    },
+    "nl-2024-25.json": {
+      "role": "validation",
+      "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2024-25/nl.1.json",
+      "bytes": 85924,
+      "git_blob": "668124659dac4fe9ab3a956a7b72b8b91b7c7bbb",
+      "sha256": "e6398379f3d68eb2863cc7dcac12c60219ab186614366bb86560039638b2f6c5",
+      "source_publication_at": null,
+      "local_observed_at": "2026-12-06T16:48:43.182890+00:00"
+    },
+    "pt-2024-25.json": {
+      "role": "validation",
+      "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2024-25/pt.1.json",
+      "bytes": 87194,
+      "git_blob": "1d210317fba610536c4fad676cbb1a46b36413e3",
+      "sha256": "204a047e80abae556e9aed6afede82335d93866a49b479f585313ae5e7a9ecff",
+      "source_publication_at": null,
+      "local_observed_at": "2026-12-06T16:48:43.708049+00:00"
+    },
+    "nl-2025-26.json": {
+      "role": "sealed-test",
+      "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2025-26/nl.1.json",
+      "bytes": 85389,
+      "git_blob": "99889d39d14dd5fb379864f6036faf253d055dd7",
+      "sha256": "67b38b62062641055946f99f0f393e44ac22a7df3021d4fc7ba1bb6adf94df30",
+      "source_publication_at": null,
+      "local_observed_at": "2026-12-06T16:48:44.224204+00:00"
+    },
+    "pt-2025-26.json": {
+      "role": "sealed-test",
+      "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2025-26/pt.1.json",
+      "bytes": 86590,
+      "git_blob": "8985030c51a10cc192aeb1d5adb4f925541f8360",
+      "sha256": "c35c7b249ce7f3eb21c543d89ca32a3654cb218ed79c22ce6a9765fead5334da",
+      "source_publication_at": null,
+      "local_observed_at": "2026-12-06T16:48:44.758907+00:00"
+    }
+  }
+}
