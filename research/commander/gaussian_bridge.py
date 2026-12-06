@@ -10,7 +10,8 @@ from gaussian import sql_fixture
 NAME="verify_gaussian_square";ARGS={"experiment":"DHR-GSQ-001"}
 TOOL={"type":"function","function":{"name":NAME,"description":"Independently verify the registered centered Gaussian square moments and sampling experiment.",
       "parameters":{"type":"object","properties":{"experiment":{"type":"string","enum":["DHR-GSQ-001"]}},"required":["experiment"],"additionalProperties":False}}}
-def accepted(calls):
+def accepted(calls,finish_reason):
+    if finish_reason!="tool_calls":raise ValueError("incomplete tool request")
     if type(calls)!=list or len(calls)!=1:raise ValueError("expected exactly one tool request")
     c=calls[0]
     if type(c)!=dict or type(c.get("function"))!=dict:raise ValueError("invalid tool envelope")
@@ -32,7 +33,7 @@ def run():
         temperature=0,seed=89,max_tokens=120,stream=False,cache_prompt=False),65)
     choice=msg["choices"][0];calls=choice["message"].get("tool_calls")
     result=dict(observed_utc=utc(),identity=identity,prompt_tokens=msg["usage"]["prompt_tokens"],finish_reason=choice["finish_reason"],model_requested=False)
-    try:cid=accepted(calls)
+    try:cid=accepted(calls,choice.get("finish_reason"))
     except (ValueError,TypeError,KeyError):
         return dict(result,status="unverified",reason="model did not request exactly the permitted tool")
     result.update(model_requested=True,accepted_tool=NAME,validated_arguments=ARGS)

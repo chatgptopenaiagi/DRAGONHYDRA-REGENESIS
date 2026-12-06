@@ -62,7 +62,7 @@ def main(action):
         from review import review
         from attached import identity
         _,ident=identity()
-        r=review(excerpt=min(ident["context"])<=4096);dest=directory(SCRATCH/("review-receipt-"+uuid.uuid4().hex))/"receipt.json";write(dest,r)
+        r=review(excerpt=min(ident["context"])<=4096,provider_defaults=True);dest=directory(SCRATCH/("review-receipt-"+uuid.uuid4().hex))/"receipt.json";write(dest,r)
         print(json.dumps({"status":r["status"],"receipt":str(dest)}));return int(r["status"]!="verified")
     raise ValueError("unregistered action")
 if __name__=="__main__":sys.exit(main(sys.argv[1] if len(sys.argv)>1 else "gui"))

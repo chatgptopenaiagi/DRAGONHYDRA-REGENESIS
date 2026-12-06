@@ -82,6 +82,9 @@ class Routing(unittest.TestCase):
     def test_unmeasured_context_requires_review(self):
         from planner import plan
         self.assertIn("requires explicit",plan("code_review",True,16384)["external_review"])
+    def test_observed_prompt_cost(self):
+        from planner import plan
+        self.assertEqual(plan("code_review",True,12288)["engine"],"compact local source review")
     def test_no_model_authority(self):
         from planner import plan
         self.assertFalse(plan("association",True,4096)["can_execute_model_output"])

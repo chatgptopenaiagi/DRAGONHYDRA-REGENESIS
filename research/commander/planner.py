@@ -1,6 +1,6 @@
 """Choose roles only for registered engineering missions; use measured context and verification status."""
 from guard import HERE,sha
-import json
+import json,re
 def plan(intent,local_available,context):
     if intent not in ("association","spread","implementation","code_review"):raise ValueError("unregistered intent")
     if type(local_available)!=bool or type(context)!=int or context<0:raise ValueError("invalid capability metadata")
@@ -13,7 +13,10 @@ def plan(intent,local_available,context):
         larger=HERE/"observed/copilot-provider-default.json"
         if larger.is_file():
             extra=json.loads(larger.read_bytes())
-            if extra["status"]!="verified":observed_limit=max(observed_limit,min(extra["server_identity"]["context"]))
+            if extra["status"]!="verified":
+                observed_limit=max(observed_limit,min(extra["server_identity"]["context"]))
+                match=re.search(r"(\d+) tokens exceeds", " ".join(extra.get("safe_context_diagnostics",[])))
+                if match:observed_limit=max(observed_limit,int(match[1])+128+32-1)
         if not local_available:return dict(selected,engine="exact reference and compiler",external_review="unavailable")
         if context<=observed_limit and previous["status"]!="verified":
             return dict(selected,engine="compact local source review",external_review="full Copilot review exceeded measured context",

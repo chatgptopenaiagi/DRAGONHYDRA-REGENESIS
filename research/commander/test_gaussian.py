@@ -48,20 +48,22 @@ class Gaussian(unittest.TestCase):
 class ToolPolicy(unittest.TestCase):
     def setUp(self):
         self.call={"id":"call_1","type":"function","function":{"name":NAME,"arguments":'{"experiment":"DHR-GSQ-001"}'}}
-    def test_registered(self):self.assertEqual(accepted([self.call]),"call_1")
+    def test_registered(self):self.assertEqual(accepted([self.call],"tool_calls"),"call_1")
     def test_extra_calls(self):
-        with self.assertRaises(ValueError):accepted([self.call,self.call])
+        with self.assertRaises(ValueError):accepted([self.call,self.call],"tool_calls")
     def test_missing_tool(self):
-        with self.assertRaises(ValueError):accepted([])
+        with self.assertRaises(ValueError):accepted([],"tool_calls")
     def test_null_id(self):
         self.call["id"]=None
-        with self.assertRaises(ValueError):accepted([self.call])
+        with self.assertRaises(ValueError):accepted([self.call],"tool_calls")
     def test_shell_denied(self):
         self.call["function"]["name"]="exec_shell_command"
-        with self.assertRaises(ValueError):accepted([self.call])
+        with self.assertRaises(ValueError):accepted([self.call],"tool_calls")
     def test_sql_argument_denied(self):
         self.call["function"]["arguments"]='{"experiment":"DHR-GSQ-001","sql":"SELECT 1"}'
-        with self.assertRaises(ValueError):accepted([self.call])
+        with self.assertRaises(ValueError):accepted([self.call],"tool_calls")
+    def test_incomplete_tool_request(self):
+        with self.assertRaises(ValueError):accepted([self.call],"length")
     def test_seed_override_denied(self):
         self.call["function"]["arguments"]='{"experiment":"DHR-GSQ-001","seed":1}'
-        with self.assertRaises(ValueError):accepted([self.call])
+        with self.assertRaises(ValueError):accepted([self.call],"tool_calls")
