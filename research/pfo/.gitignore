@@ -1,0 +1,4 @@
+live/*-journal
+live/*-shm
+live/*-wal
+.tmp/
