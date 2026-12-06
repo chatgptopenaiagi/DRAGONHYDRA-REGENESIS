@@ -1,0 +1,80 @@
+{
+  "study": "DHR-PFO-001",
+  "observed": "2026-12-06",
+  "primary": [
+    {
+      "acquired_utc": "2026-12-06T18:15:31.790900Z",
+      "bytes": 388322,
+      "http_date": "Sun, 06 Dec 2026 18:15:30 GMT",
+      "league": "bl1",
+      "mode": "live",
+      "previous_capture": null,
+      "published_utc": null,
+      "rights": "OpenLigaDB / ODbL 1.0",
+      "rows": 306,
+      "season": 2026,
+      "sha256": "8f63941378671f5603ce3b1cb38704808680337c7858c8142bebf9ac022637d6",
+      "url": "https://api.openligadb.de/getmatchdata/bl1/2026"
+    },
+    {
+      "acquired_utc": "2026-12-06T18:15:33.790892Z",
+      "bytes": 404618,
+      "http_date": "Sun, 06 Dec 2026 18:15:31 GMT",
+      "league": "bl2",
+      "mode": "live",
+      "previous_capture": null,
+      "published_utc": null,
+      "rights": "OpenLigaDB / ODbL 1.0",
+      "rows": 306,
+      "season": 2026,
+      "sha256": "3474248b041cc695a75d387dac55aa4672b159a04b279aff16e63d8dc1c71b70",
+      "url": "https://api.openligadb.de/getmatchdata/bl2/2026"
+    }
+  ],
+  "api_schema": {
+    "url": "https://api.openligadb.de/swagger/v1/swagger.json",
+    "sha256": "a6be26029559c544e4349ea934c0e07e39647faee4fee38ee445e30f46a698f7",
+    "bytes": 47313
+  },
+  "rights": {
+    "data": "OpenLigaDB community data, ODbL 1.0",
+    "home": "https://www.openligadb.de/",
+    "license": "https://www.openligadb.de/en/license",
+    "api_terms": "https://www.openligadb.de/en/terms-of-use",
+    "legal_text": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "scope": "Public match facts and the captured API JSON only. No logo or image assets fetched; preserve attribution and applicable database share-alike conditions upon distribution."
+  },
+  "sources_reviewed": [
+    {
+      "domain": "OpenLigaDB",
+      "availability": "Live public keyless GET, no paid requests. Fixed season/competition paths. at most two season reads per ordinary foreground cycle. Per-competition cache 15 minutes. Prefer before matchday and after results rather than frequent polling.",
+      "applied": [
+        "upcoming fixtures, team IDs, schedule changes, flags, status, explicit regular-time results, observed revisions"
+      ],
+      "available_but_unused": [
+        "getbltable and getgrouptable standings, getgoalgetters, team scoring/conceding aggregates from observed results"
+      ],
+      "timestamps": "HTTP Date retained as response metadata. Match-level lastUpdateDateTime preserved verbatim. Neither establishes public release time. Actual local capture follows complete response read."
+    },
+    {
+      "domain": "API-Football / API-Sports",
+      "docs": "https://www.api-football.com/documentation-v3",
+      "available_but_unused": "Documents squads, injuries and fixture statistics. Library contains a user-confirmed status-only connection check. A zero-cost data and redistribution authorization for those endpoints was not established. No account or key read, no data calls."
+    },
+    {
+      "domain": "Hudl StatsBomb open data",
+      "docs": "https://github.com/hudl/open-data",
+      "available_but_unused": "Selected released competitions include historical shot events and xG. No timely coverage, publication history or competition match for these two active cohorts established. No import."
+    },
+    {
+      "domain": "The Odds API",
+      "docs": "https://the-odds-api.com/liveapi/guides/v4/",
+      "available_but_unused": "Key and quota-sensitive market data. No authorized paid or authenticated acquisition in this protocol; market odds are missing by design. Legacy nonhyphenated identity remains excluded."
+    },
+    {
+      "domain": "Manual imports",
+      "availability": "Original OpenLigaDB season JSON, received locally now, preserved as a private local shadow capture with raw hash. Human import cannot backdate or enter primary evaluation."
+    }
+  ],
+  "model_inputs": "Only captured scheduled fixture identity, sides, kickoff and eligible historical goals. No silently imputed injury, availability, xG or odds features."
+}

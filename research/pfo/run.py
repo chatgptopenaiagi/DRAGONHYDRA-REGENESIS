@@ -19,8 +19,13 @@ def main():
     if a.action=="import" and (not a.league or not a.input):parser.error("import needs --league and --input")
     if a.input and a.action!="import" or a.league and a.action not in ("capture","import","cycle"):parser.error("invalid action options")
     write=a.action in ("capture","import","issue","reconcile","cycle")
+    from anchors import first,validate,checkpoint
+    first()
     with closing(open_db(write=write)) as db:
-        if a.action=="import":print(capture(db,a.league,a.input));return 0
+        if not write:db.execute("BEGIN")
+        validate(db)
+        if a.action=="import":
+            print(capture(db,a.league,a.input));checkpoint(db);return 0
         errors=[]
         if a.action in ("capture","cycle"):
             for league in [a.league] if a.league else protocol()["competitions"]:
@@ -29,6 +34,7 @@ def main():
         if a.action in ("reconcile","cycle"):print("New outcome revisions",reconcile(db))
         if a.action in ("issue","cycle"):print("New sealed fixture bundles",issue(db))
         if write:
+            checkpoint(db)
             for e in errors:print(e,file=sys.stderr)
             return 1 if errors else 0
         integrity=verify(db)
@@ -37,6 +43,7 @@ def main():
             from oracles import audit
             print(json.dumps(audit(db),indent=2));return 0
         view=report(db);view["integrity"]=integrity
+        db.rollback()  # Release the read snapshot before an interactive window waits for input.
         if a.action=="export":print(json.dumps(view,ensure_ascii=False));return 0
         if a.action in ("gui","gui-smoke"):
             from desktop import display

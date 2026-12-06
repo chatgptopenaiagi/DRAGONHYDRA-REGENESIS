@@ -1,9 +1,7 @@
 """Explicit bounded, credential-free OpenLigaDB reads and separate manual shadow captures."""
 import json
 from pathlib import Path
-import time
 import urllib.request
-from urllib.parse import urlsplit
 from ledger import append, clock, digest, events, protocol, stamp, transaction, verify_chain, anchor
 
 MAX_BYTES=6*1024*1024
@@ -36,11 +34,15 @@ def save_capture(db,league,data,acquired,mode,transport_date=None):
     with transaction(db):
         verify_chain(db,anchor())
         prior=[e for e in events(db,"capture") if e["payload"]["league"]==league and e["payload"]["mode"]==mode]
+        from ledger import instant
+        recorded=clock()
+        if acquired>recorded or prior and acquired<=instant(prior[-1]["payload"]["acquired_utc"]):
+            raise ValueError("out-of-order acquisition clock")
         payload={"league":league,"season":2026,"mode":mode,"url":url,"acquired_utc":t,
             "published_utc":None,"http_date":transport_date,"sha256":h,"bytes":len(data),"rows":len(rows),
             "previous_capture":prior[-1]["hash"] if prior else None,"rights":"OpenLigaDB / ODbL 1.0"}
         db.execute("INSERT OR IGNORE INTO blobs VALUES(?,?)",(h,data))
-        return append(db,"capture",league+"/"+mode+"/"+t,payload,clock())
+        return append(db,"capture",league+"/"+mode+"/"+t,payload,recorded)
 
 def capture(db,league,path=None):
     url=source_url(league)

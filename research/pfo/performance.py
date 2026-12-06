@@ -15,16 +15,19 @@ def scores(p,y):
     return (sum((p[k]-(k==y))**2 for k in LABELS),-math.log(p[y]),int(max(LABELS,key=p.get)==y))
 
 def stats(rows,model):
-    if not rows:return {"n":0,"brier":None,"log_loss":None,"accuracy":None,"calibration":[],"ece":None}
-    vals=[];bins=defaultdict(list)
+    if not rows:return {"n":0,"brier":None,"log_loss":None,"accuracy":None,"calibration":[],"ece":None,"top_probability_bins":[]}
+    vals=[];bins=defaultdict(list);top_bins=defaultdict(list)
     for f,y in rows:
         p=f["models"][model]["p"];vals.append(scores(p,y))
+        top_bins[min(int(max(p.values())*10),9)].append(vals[-1])
         for k in LABELS:bins[k,min(int(p[k]*10),9)].append((p[k],int(k==y)))
     cal=[]
     for (k,b),pairs in sorted(bins.items()):
         cal.append(dict(outcome=k,bin=b,n=len(pairs),forecast=mean(x for x,_ in pairs),observed=mean(y for _,y in pairs)))
     return {"n":len(rows),"brier":mean(v[0] for v in vals),"log_loss":mean(v[1] for v in vals),
             "accuracy":mean(v[2] for v in vals),"calibration":cal,
+            "top_probability_bins":[{"bin":b,"n":len(z),"brier":mean(v[0] for v in z),"log_loss":mean(v[1] for v in z),
+                "accuracy":mean(v[2] for v in z)} for b,z in sorted(top_bins.items())],
             "ece":sum(c["n"]*abs(c["forecast"]-c["observed"]) for c in cal)/(3*len(rows))}
 
 def interval(rows):
@@ -68,7 +71,9 @@ def report(db,now=None):
     for e in caps:
         c=e["payload"];rows=snapshot(db,e)
         if c["mode"]!="live":
-            manual.append(dict(league=c["league"],acquired=c["acquired_utc"],rows=len(rows),hash=e["hash"]));continue
+            manual.append(dict(league=c["league"],acquired=c["acquired_utc"],rows=len(rows),hash=e["hash"],
+                source_sha256=c["sha256"],confirmed_results=sum(f["score"] is not None and not f["issues"] for f in rows.values()),
+                pristine_schedules=sum(f["pristine"] for f in rows.values())));continue
         latest_live[c["league"]]=c
         for f in rows.values():
             if in_window(f):universe[fid(f)]=f
@@ -102,9 +107,16 @@ def report(db,now=None):
         gates.append(passes)
         months=defaultdict(list)
         for f,y in pairs:months[f["scheduled_utc"][:7]].append((f,y))
-        monthly=[];last=None
+        monthly=[];last=None;last_difference=None;last_month=None
         for month,rr in sorted(months.items()):
-            v=stats(rr,"ensemble")["log_loss"];monthly.append(dict(month=month,n=len(rr),log_loss=v,change_from_previous_observed_month=None if last is None else v-last));last=v
+            v=stats(rr,"ensemble")["log_loss"]
+            diff=v-stats(rr,"frequency")["log_loss"]
+            year,number=map(int,month.split("-"));index=year*12+number
+            consecutive=last_month==index-1
+            monthly.append(dict(month=month,n=len(rr),log_loss=v,paired_minus_frequency=diff,
+                loss_change_from_previous_month=v-last if consecutive else None,
+                paired_change_from_previous_month=diff-last_difference if consecutive else None))
+            last,last_difference,last_month=v,diff,index
         cohorts[league]={"observed_window_ids":sum(f["league"]==league for f in universe.values()),"due_or_issued":len(denominator),
             "issued":len(keys),"missed":sorted(due-keys),"score_ascertainment":ascertain,"coverage":coverage,"scored":len(pairs),
             "gate_predict":sum(issued[k]["decision"]=="predict" for k in keys),"primary":primary,

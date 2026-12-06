@@ -101,7 +101,8 @@ class MathTests(unittest.TestCase):
 
 class LedgerTests(unittest.TestCase):
     def setUp(self):
-        self.temp=tempfile.TemporaryDirectory()
+        scratch=HERE/".tmp";scratch.mkdir(exist_ok=True)
+        self.temp=tempfile.TemporaryDirectory(dir=scratch)
         self.db=open_db(Path(self.temp.name)/"test.db",True)
         self.guard=patch("workflow.anchor",return_value=None);self.guard.start()
     def tearDown(self):
@@ -154,6 +155,41 @@ class LedgerTests(unittest.TestCase):
         rr=rows();add(self.db,rr,T);issued(self.db)
         rr[-1]=match(t=T+timedelta(days=2),finished=True);add(self.db,rr,instant(protocol()["outcome_lock_utc"])+timedelta(days=1))
         self.assertFalse(reconcile(self.db));self.assertEqual(verify(self.db)["reconciliations"],0)
+    def test_observation_arrival_reordering_is_rejected(self):
+        add(self.db,rows(),T)
+        with self.assertRaises(ValueError):add(self.db,rows(),T-timedelta(seconds=1))
+        self.assertEqual(len(events(self.db)),1)
+    def test_incomplete_live_snapshot_is_atomic(self):
+        with self.assertRaises(ValueError):add(self.db,[match()],T)
+        self.assertEqual(len(events(self.db)),0)
+    def test_pending_reconciliation_never_reuses_old_truth(self):
+        rr=rows();add(self.db,rr,T);issued(self.db)
+        t=T+timedelta(days=3);rr[-1]=match(t=T+timedelta(days=2),finished=True,h=3,a=0)
+        add(self.db,rr,t)
+        with patch("workflow.clock",return_value=t+timedelta(seconds=1)):reconcile(self.db)
+        rr[-1]=match();add(self.db,rr,t+timedelta(minutes=1))
+        v=report(self.db,t+timedelta(minutes=2))
+        self.assertEqual(v["scored"],0);self.assertEqual(v["outcomes"]["bl1/2026/1"]["status"],"unresolved")
+    def test_local_checkpoint_exposes_truncated_tail(self):
+        import anchors
+        root=Path(self.temp.name);db_path=root/"test.db"
+        add(self.db,rows(),T)
+        tip=verify_chain(self.db)
+        with patch.object(anchors,"DB",db_path),patch.object(anchors,"first",return_value=tip):
+            issued(self.db);anchors.checkpoint(self.db);self.assertEqual(anchors.validate(self.db),2)
+            self.db.execute("DROP TRIGGER protect_events_DELETE")
+            self.db.execute("DELETE FROM events WHERE seq=2")
+            with self.assertRaises(ValueError):anchors.validate(self.db)
+    def test_source_published_is_unknown_for_manual_import(self):
+        add(self.db,[match()],T,"manual-shadow");v=report(self.db,T+timedelta(days=1))
+        self.assertEqual(v["manual_shadow"][0]["pristine_schedules"],1)
+        self.assertIsNone(events(self.db)[0]["payload"]["published_utc"])
+    def test_outcome_join_uses_exact_fixture_id(self):
+        rr=rows();add(self.db,rr,T);issued(self.db)
+        rr[-1]=match(777,t=T+timedelta(days=2),finished=True)
+        t=T+timedelta(days=3);add(self.db,rr,t)
+        with patch("workflow.clock",return_value=t+timedelta(seconds=1)):reconcile(self.db)
+        self.assertEqual(report(self.db,t+timedelta(seconds=2))["outcomes"]["bl1/2026/1"]["status"],"void")
     def test_retraction(self):
         r=projected([match()])[1];f={"scheduled_utc":r["kickoff"],"home":1,"away":2}
         self.assertEqual(truth_state(f,r,{"status":"final","score":[1,0]})["status"],"pending")
