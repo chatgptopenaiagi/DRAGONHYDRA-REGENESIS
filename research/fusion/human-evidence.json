@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "source": "Pavel, direct report in DHR-001",
+  "date": "2026-12-06",
+  "classification": "human-supplied independent verification",
+  "engines": [
+    "PostgreSQL 18 via native authentication",
+    "Microsoft SQL Server 2022 via Windows integrated authentication"
+  ],
+  "inputs": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "observations": 5,
+  "mean": 3,
+  "sample_variance": 2.5,
+  "population_variance": 2,
+  "sample_sd_display": "1.58113883008419",
+  "population_sd_display": "1.41421356237310",
+  "reported_max_display_difference": "1e-16",
+  "supporting_capabilities": [
+    "SQLCMD",
+    "Microsoft ODBC Driver 18",
+    "Microsoft OLE DB Driver 19",
+    "PowerShell 7.7.0"
+  ],
+  "limitation": "Raw paired output and additional digits were not supplied. The displayed values suffice for checking rounded agreement; the reported maximum is attributed to the human."
+}

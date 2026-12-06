@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "DHR-XMATH-001",
+  "kind": "Synthetic engineering verification",
+  "x": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "y": [
+    2,
+    1,
+    4,
+    3,
+    5
+  ],
+  "reference": {
+    "n": 5,
+    "mean": 3,
+    "var_sample": 2.5,
+    "var_pop": 2,
+    "sd_sample": 1.5811388300841898,
+    "sd_pop": 1.4142135623730951,
+    "cov_sample": 2,
+    "correlation": 0.8,
+    "slope": 0.8,
+    "binom_p2": 0.2109375,
+    "beta_mean": 0.46153846153846156,
+    "entropy_nats": 0.6931471805599453,
+    "optimal_p": 0.375,
+    "mc_hits": 1504
+  },
+  "exact": [
+    "5",
+    "3",
+    "5/2",
+    "2",
+    "sqrt(5/2)",
+    "sqrt(2)",
+    "2",
+    "4/5",
+    "4/5",
+    "27/128",
+    "6/13",
+    "log(2)",
+    "3/8",
+    "1504"
+  ],
+  "methods": {
+    "binom_p2": "Binomial(4,1/4) point mass at k=2",
+    "beta_mean": "Beta(2,3) prior; four successes among eight Bernoulli observations",
+    "entropy_nats": "Bernoulli(1/2), natural logarithm",
+    "optimal_p": "Minimize (3/8)(1-p)^2+(5/8)p^2 over [0,1]",
+    "mc_hits": "Park-Miller: seed 1729, modulus 2147483647, multiplier 16807; compare 8*state <= 3*modulus after each of 4096 updates",
+    "var_sample": "n-1 denominator",
+    "cov_sample": "n-1 denominator"
+  },
+  "abs_tol": 1e-10,
+  "optimization_abs_tol": 1e-7,
+  "integer_fields": [
+    "n",
+    "mc_hits"
+  ],
+  "sql_fields": [
+    "n",
+    "mean",
+    "var_sample",
+    "var_pop",
+    "sd_sample",
+    "sd_pop"
+  ],
+  "exploratory": "Translate x by 1e9 and measure variance with centered and raw second-moment formulas. Expected population variance 2. A raw formula mismatch is retained as a failure of that formula.",
+  "decision": "Check each declared endpoint and shape. Keep missing engines and nonfinite values distinct. No power, runtime superiority or forecasting claims."
+}
