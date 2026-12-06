@@ -1,0 +1,647 @@
+{
+  "schema": 1,
+  "id": "DHR-001",
+  "desktop_chat_id": "01a24bf8-b9a9-7893-aa7e-3906d1211488",
+  "timestamp": "2026-12-06T16:08:36.907135+00:00",
+  "host": "DESKTOP-5KFJFVE",
+  "project_root": "C:\\xampp\\DRAGONHYDRA-REGENESIS",
+  "status": "initial P0-P3 acceptance passed",
+  "verified_implementation_commit": "1d15dba53cf61908cfe6049214ab457380fc7133",
+  "expectation_commit": "d3788afff79635b21c131b3f016a729b0a5d086a",
+  "extended_expectation_commit": "67b650aaf20a88c70833595b8303c91b3d9855e6",
+  "root_repository_remotes": [],
+  "commit_scope": "Hashes cover every file tracked at the verified implementation commit. The following receipt-only commit avoids a self-referential digest.",
+  "observed": {
+    "public_records": 54,
+    "primary_donors": 6,
+    "complementary_donors": 4,
+    "primary_branches": 40,
+    "primary_tags": 24,
+    "primary_releases": 24,
+    "primary_release_assets": 282,
+    "instruments": 25,
+    "league_fixtures": 17991,
+    "tournament_matches": 52,
+    "receipts": {
+      "REPRODUCED": 3,
+      "CONTRADICTED": 3,
+      "ABSTAINED": 3
+    }
+  },
+  "local_survivor": {
+    "observed_at": "2026-12-06T15:53:59.379555+00:00",
+    "source": "J:\\DRAGONHYDRA-FOOTBALL-LIVE",
+    "public": "https://github.com/chatgptopenaiagi/DRAGONHYDRA-FOOTBALL-LIVE",
+    "head": "c7b46ccd957c7a40272dd8f0f4e65fa07a807c79",
+    "public_refs": {
+      "refs/remotes/public/feature/cognitive-browser-shell": "c7b46ccd957c7a40272dd8f0f4e65fa07a807c79",
+      "refs/remotes/public/feature/initial-football-live-platform": "f9511b6d550a3ecd0fe40ae4e69af91277d17786",
+      "refs/remotes/public/feature/living-runtime": "94b4808eb8e10d6f16369fcff5e4c3415b5c79df",
+      "refs/remotes/public/feature/public-distribution": "d25605e38e79305c094bcf9371edd49547122d7e",
+      "refs/remotes/public/gh-pages": "ed74affab86191c70f01d86c8624b8b9add92509",
+      "refs/remotes/public/main": "c414dec748fa4e5873ac0379c63504342fe7c2b0",
+      "refs/remotes/public/repair/v0.1.0-beta.1-r1": "51a9a054a0a0afbd37d3ad5fce65fa2d5cd70b9b",
+      "refs/tags/v0.1.0-beta.1": "1d9addafa90f0b26f46e3af012972b44360e6ec8",
+      "refs/tags/v0.1.0-beta.2": "ff568e88263f55e4e8df8482e0c86b8a3fbfd526",
+      "refs/tags/v0.1.0-beta.3": "94b4808eb8e10d6f16369fcff5e4c3415b5c79df",
+      "refs/tags/v0.1.0-beta.4": "ed6b920e2e75672681c6a03dce3674ecdfbff491",
+      "refs/tags/v0.1.0-beta.5": "763e8ed58a62d9f9564b12fc8783707b94c907d0"
+    },
+    "local_refs": {
+      "HEAD": "c7b46ccd957c7a40272dd8f0f4e65fa07a807c79",
+      "refs/heads/feature/cognitive-browser-shell": "c7b46ccd957c7a40272dd8f0f4e65fa07a807c79",
+      "refs/heads/feature/initial-football-live-platform": "f9511b6d550a3ecd0fe40ae4e69af91277d17786",
+      "refs/heads/feature/living-runtime": "3d08670fe586eb27b121802e6f676be8f57e9594",
+      "refs/heads/feature/public-distribution": "d25605e38e79305c094bcf9371edd49547122d7e",
+      "refs/heads/main": "cc89bf638ee3cf6fe79d147875271fb1d74cf26f",
+      "refs/heads/repair/v0.1.0-beta.1-r1": "51a9a054a0a0afbd37d3ad5fce65fa2d5cd70b9b",
+      "refs/remotes/origin/feature/cognitive-browser-shell": "c7b46ccd957c7a40272dd8f0f4e65fa07a807c79",
+      "refs/remotes/origin/feature/initial-football-live-platform": "f9511b6d550a3ecd0fe40ae4e69af91277d17786",
+      "refs/remotes/origin/feature/living-runtime": "94b4808eb8e10d6f16369fcff5e4c3415b5c79df",
+      "refs/remotes/origin/feature/public-distribution": "d25605e38e79305c094bcf9371edd49547122d7e",
+      "refs/remotes/origin/main": "c414dec748fa4e5873ac0379c63504342fe7c2b0",
+      "refs/remotes/origin/repair/v0.1.0-beta.1-r1": "51a9a054a0a0afbd37d3ad5fce65fa2d5cd70b9b",
+      "refs/tags/v0.1.0-beta.1": "f9511b6d550a3ecd0fe40ae4e69af91277d17786",
+      "refs/tags/v0.1.0-beta.2": "ff568e88263f55e4e8df8482e0c86b8a3fbfd526",
+      "refs/tags/v0.1.0-beta.3": "94b4808eb8e10d6f16369fcff5e4c3415b5c79df",
+      "refs/tags/v0.1.0-beta.4": "ed6b920e2e75672681c6a03dce3674ecdfbff491",
+      "refs/tags/v0.1.0-beta.5": "d25605e38e79305c094bcf9371edd49547122d7e",
+      "worktrees/beta1-repair-source/HEAD": "51a9a054a0a0afbd37d3ad5fce65fa2d5cd70b9b",
+      "worktrees/public-delivery-source/HEAD": "d25605e38e79305c094bcf9371edd49547122d7e",
+      "worktrees/published-documentation/HEAD": "c414dec748fa4e5873ac0379c63504342fe7c2b0"
+    },
+    "reachable_local": 22,
+    "reachable_public": 23,
+    "reachable_shared": 22,
+    "local_only": [],
+    "tracked": 195,
+    "head_paths": 195,
+    "staged": [],
+    "working_vs_index": {
+      "exact": 96,
+      "line-ending-equivalent": 99,
+      "missing": 0,
+      "unhashed": 0
+    },
+    "untracked": 34020,
+    "files": 34215,
+    "bytes": 7421028168,
+    "dispositions": {
+      "duplicate": 232,
+      "generated": 30000,
+      "uncertain": 3938,
+      "unique": 45
+    },
+    "unique_groups": {
+      "DRAGONHYDRA-REAL-FOOTBALL-VALIDATION": 11,
+      "DRAGONHYDRA-SCIENTIFIC-INTELLIGENCE": 34
+    },
+    "quarantine_files": 45,
+    "quarantine_distinct_sha256": 45,
+    "quarantine_logical_bytes": 434107,
+    "private_manifests": {
+      "quarantine/inventory.json": "57de19478db81debdc85b4dcee7f523d34cd118e62401d46da353f1ce7fbc43e",
+      "quarantine/comparison.json": "dc2578afd9964b2feff784f993942fee678b7367ac7278bfabdefda5c603545b"
+    },
+    "archive_package_files": 596,
+    "archive_types": {
+      ".apk": 23,
+      ".exe": 269,
+      ".zip": 60,
+      ".whl": 32,
+      ".gz": 212
+    },
+    "package_hash_checks": 42,
+    "package_hash_match": 37,
+    "package_hashed_bytes": 796756941,
+    "dbs": 40,
+    "database_types_by_suffix": {
+      ".sqlite3": 23,
+      ".db": 2,
+      ".sqlite": 15
+    },
+    "registry_schema_counts": {
+      "format": "SQLite 3",
+      "status": "immutable metadata only",
+      "table_rows": {
+        "decisions": 7,
+        "experiments": 7,
+        "replays": 7
+      }
+    },
+    "empty_ambiguous_names": [
+      ".gitignor",
+      "CHANGELOG.m",
+      "CONTINUITY.jso",
+      "MANIFEST.i",
+      "README.m",
+      "RUNTIME-MANIFEST.jso",
+      "go.mo",
+      "manifest.g",
+      "pyproject.tom"
+    ],
+    "uniqueness_scope": "Relative to all reachable Football Live public Git blobs; generated release packages separately compared against available asset digests.",
+    "protections": "Quarantine has protected Windows ACL, user and SYSTEM access, Git ignore, inert hash filenames. No working tree repair or donor Git config usage. Database metadata only; no database copied.",
+    "exclusions": "Private runtime/browser state, credential-like paths, rights-unclear source data, binaries and third-party packages. Package byte checks limited to eligible dist and release-history sizes and 768 MiB. Other database formats inferred from suffix only. Unreachable Git objects and unrelated projects not examined."
+  },
+  "release_archives": [
+    {
+      "name": "DRAGONHYDRA-Football-Live-0.1.0-beta.5-public-web.zip",
+      "url": "https://github.com/chatgptopenaiagi/DRAGONHYDRA-FOOTBALL-LIVE/releases/download/v0.1.0-beta.5/DRAGONHYDRA-Football-Live-0.1.0-beta.5-public-web.zip",
+      "tag": "v0.1.0-beta.5",
+      "commit": "d25605e38e79305c094bcf9371edd49547122d7e",
+      "expected_sha256": "8e62bf4c2c4265439f3260b6eea4bfa14446c0824dfd1a47644e55922eb4fbba",
+      "observed_sha256": "8e62bf4c2c4265439f3260b6eea4bfa14446c0824dfd1a47644e55922eb4fbba",
+      "bytes": 142628,
+      "published_at": "2026-12-03T13:39:12Z",
+      "observed_at": "2026-12-06T15:53:09.968806+00:00",
+      "rights": "uncleared; hashed opaque stream, no retained copy or execution"
+    },
+    {
+      "name": "DRAGONHYDRA-Football-Live-0.1.0-beta.5-python-offline.zip",
+      "url": "https://github.com/chatgptopenaiagi/DRAGONHYDRA-FOOTBALL-LIVE/releases/download/v0.1.0-beta.5/DRAGONHYDRA-Football-Live-0.1.0-beta.5-python-offline.zip",
+      "tag": "v0.1.0-beta.5",
+      "commit": "d25605e38e79305c094bcf9371edd49547122d7e",
+      "expected_sha256": "33a430a4a16e4253e5e7a3cd647b0a00eebe11455db2bee9280e649f3011fe10",
+      "observed_sha256": "33a430a4a16e4253e5e7a3cd647b0a00eebe11455db2bee9280e649f3011fe10",
+      "bytes": 590882,
+      "published_at": "2026-12-03T13:39:12Z",
+      "observed_at": "2026-12-06T15:53:10.887324+00:00",
+      "rights": "uncleared; hashed opaque stream, no retained copy or execution"
+    }
+  ],
+  "successful": [
+    "Host and exclusive project creation verified on fixed C:",
+    "Ten public donors pinned to commits; rights and selected Git blobs recorded",
+    "Two bounded public release ZIP streams matched independent recorded asset digests",
+    "Fifty league source documents and one tournament catalog matched published data hashes",
+    "Screened private unique material recovered without executing donor code",
+    "Three scientific statuses demonstrated on actual labeled evidence and controls",
+    "72 of 72 tests passed via PowerShell",
+    "Two fresh PowerShell replay outputs byte-identical to frozen JSON",
+    "Independent sandbox rerun of show, verify and 72 tests passed"
+  ],
+  "partial": [
+    "J: generated and private material inventoried with bounded hashing; five of 42 selected package bytes had no matching public digest",
+    "Installed GPU, Godot and PostgreSQL metadata verified with the scopes and timestamps in CAPABILITY-REGISTRY.json"
+  ],
+  "failed_initial_then_recovered": [
+    "CIM unavailable and QueryDosDevice lookup unsuccessful in restricted preflight; local OS, registry, fixed-volume and memory probes supplied bounded checks",
+    "Sandbox DNS failed; scoped anonymous GitHub access succeeded",
+    "Anonymous API rate exceeded in first pass; checkpointed run after reset completed",
+    "Ordinary Git ownership check refused new repository context; exact command-local safe.directory resolved read-only inspection"
+  ],
+  "failed_final_tests": 0,
+  "skipped_tests": 0,
+  "skipped_operations": [
+    "Other 39 local database-like files received metadata only",
+    "GPU kernels, new installations, daemons and packaging",
+    "Raw distributions of rights-unclear donor libraries",
+    "Godot project launch, rendering and export",
+    "PostgreSQL connection, service changes and restore"
+  ],
+  "unverified": [
+    "Original Qwen invocation and actual forecast issue time",
+    "Prospective forecast performance",
+    "Why historical catalog discovery counted 60",
+    "Unreachable donor Git objects and unrelated protected workspace contents",
+    "Identity of release signer independent of GitHub",
+    "Godot rendering, export and integration",
+    "PostgreSQL SQL access, settings, active extensions, custom services and clusters"
+  ],
+  "acceptance_runs": [
+    {
+      "action": "show",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Observatory.ps1"
+      ],
+      "exit": 0,
+      "elapsed_ns": 585416500,
+      "stdout_sha256": "137d4c736edaa47c349767b52b81d2c2a5edded538865ff92bc717da0d0dd1aa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 1614
+    },
+    {
+      "action": "compare",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Observatory.ps1",
+        "compare",
+        "-InputFile",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\fixtures\\swap-example.json"
+      ],
+      "exit": 0,
+      "elapsed_ns": 566635900,
+      "stdout_sha256": "229e0d88ea61ea458ed0bcd4daa3f93ba9f63f1667dbab84417bcef06fff377d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 320
+    },
+    {
+      "action": "test",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Observatory.ps1",
+        "test"
+      ],
+      "exit": 0,
+      "elapsed_ns": 954679300,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "1f8f2a8c84fc2721dbf569000aa7e7a458dbdcbecd8b8f766987372d8a949073",
+      "stdout_bytes": 0,
+      "tests": 72,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "action": "verify",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Observatory.ps1",
+        "verify"
+      ],
+      "exit": 0,
+      "elapsed_ns": 548075200,
+      "stdout_sha256": "9af94d5fea6d7e130572762f6a847f5e91d27d35bc57668f87a075691768d7fa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 98
+    },
+    {
+      "action": "replay",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Observatory.ps1",
+        "replay"
+      ],
+      "exit": 0,
+      "elapsed_ns": 500098300,
+      "stdout_sha256": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 16947,
+      "canonical_sha256": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+      "raw_matches_frozen": true
+    },
+    {
+      "action": "replay",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Observatory.ps1",
+        "replay"
+      ],
+      "exit": 0,
+      "elapsed_ns": 513419700,
+      "stdout_sha256": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 16947,
+      "canonical_sha256": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+      "raw_matches_frozen": true
+    }
+  ],
+  "canonical_replay_sha256": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+  "repeated_stdout_identical": true,
+  "operations": {
+    "project_workdir": "C:\\xampp\\DRAGONHYDRA-REGENESIS",
+    "acquisition_and_validation_argv": [
+      [
+        "C:\\Python315\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/recover.py"
+      ],
+      [
+        "C:\\Python315\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/cohorts.py"
+      ],
+      [
+        "C:\\Python315\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/inspect_survivor.py"
+      ],
+      [
+        "C:\\Python315\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/finish_survivor.py"
+      ],
+      [
+        "C:\\Python315\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/capabilities.py"
+      ],
+      [
+        "C:\\Python315\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/record_godot.py"
+      ],
+      [
+        "C:\\Python315\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/seal.py"
+      ],
+      [
+        "C:\\Python315\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/verify_run.py"
+      ]
+    ],
+    "public_history_fetch_argv": [
+      "git",
+      "--git-dir",
+      "C:\\xampp\\DRAGONHYDRA-REGENESIS\\.capture\\public-football.git",
+      "fetch",
+      "--filter=blob:none",
+      "--no-write-fetch-head",
+      "--no-recurse-submodules",
+      "--no-tags",
+      "https://github.com/chatgptopenaiagi/DRAGONHYDRA-FOOTBALL-LIVE.git",
+      "+refs/heads/*:refs/remotes/public/*",
+      "+refs/tags/*:refs/tags/*"
+    ],
+    "public_fetch_controls": "Isolated environment, anonymous HTTPS only, Git system/global config and credential helpers disabled, template empty, no original Git settings read.",
+    "git_initialization": "git init --template= -b main",
+    "offline_from_project": [
+      ".\\Observatory.ps1",
+      ".\\Observatory.ps1 compare -InputFile .\\fixtures\\swap-example.json",
+      ".\\Observatory.ps1 test",
+      ".\\Observatory.ps1 verify",
+      ".\\Observatory.ps1 replay"
+    ]
+  },
+  "supplemental_capabilities": {
+    "registry": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\CAPABILITY-REGISTRY.json",
+    "godot": {
+      "role": "optional downstream viewer",
+      "path": "C:\\GODOT\\Godot_v4.7.2-stable_win64.exe",
+      "bytes": 180858888,
+      "sha256": "ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424",
+      "observed_at": "2026-12-06T15:49:19.091750+00:00",
+      "directly_verified": [
+        "file type, byte count and hash",
+        "export template directory metadata"
+      ],
+      "coordinator_verified": {
+        "version_stdout": "4.7.2.stable.official.ed1daf0bf",
+        "version_exit": 0,
+        "help_flags": [
+          "vulkan",
+          "d3d12",
+          "opengl3",
+          "opengl3_angle",
+          "dummy",
+          "headless",
+          "export"
+        ],
+        "separate_vulkaninfo": "Vulkan 1.4.357 on NVIDIA GeForce RTX 3050; driver 621.40, 6144 MiB"
+      },
+      "templates": [
+        {
+          "path": "C:\\Users\\Administrator\\AppData\\Roaming\\Godot\\export_templates",
+          "exists": true,
+          "installed_versions": []
+        },
+        {
+          "path": "C:\\GODOT\\editor_data\\export_templates",
+          "exists": false,
+          "installed_versions": []
+        }
+      ],
+      "proposed": [
+        "receipt lanes",
+        "as-of timeline",
+        "synthetic seeded heatmap and pitch replay"
+      ],
+      "unverified": [
+        "rendered frame",
+        "Windows export",
+        "Android export",
+        "application integration",
+        "performance advantage"
+      ]
+    },
+    "postgresql": {
+      "role": "optional scientific catalog",
+      "install": "C:\\Program Files\\PostgreSQL\\18",
+      "scope": "read-only metadata; no database session",
+      "coordinator_observations": {
+        "attribution": "coordinator report received in this chat; original probe time unspecified",
+        "version_probes": {
+          "postgres": "18.6",
+          "psql": "18.6",
+          "pg_isready": "18.6",
+          "pg_dump": "18.6",
+          "pg_restore": "18.6",
+          "pg_basebackup": "18.6",
+          "pg_verifybackup": "18.6",
+          "pg_dumpall": "18.6"
+        },
+        "client_library": "C:\\Program Files\\PostgreSQL\\18\\bin\\libpq.dll",
+        "header": "C:\\Program Files\\PostgreSQL\\18\\include\\libpq-fe.h",
+        "extension_control_count": 62,
+        "extension_control_examples": [
+          "btree_gist",
+          "hstore",
+          "pg_stat_statements",
+          "pgcrypto",
+          "plpgsql",
+          "plpython3u",
+          "postgres_fdw"
+        ],
+        "extension_activation": "unknown",
+        "endpoint": {
+          "command": "pg_isready -h 127.0.0.1 -p 5432",
+          "exit": 2,
+          "result": "no response at coordinator probe"
+        },
+        "postgres_processes_visible": 0,
+        "named_service": {
+          "name": "postgresql-x64-18",
+          "sc_query_exit": 1060
+        },
+        "readable_service_registry": "no postgres/pgsql names observed",
+        "broader_scm_enumeration": "access denied",
+        "default_data_directory_observed": "absent at coordinator check",
+        "anaconda_base": {
+          "python": "3.14.6",
+          "resolvable": [
+            "pyarrow",
+            "sqlite3"
+          ],
+          "unresolvable": [
+            "psycopg",
+            "psycopg2",
+            "asyncpg",
+            "duckdb"
+          ],
+          "basis": "import discovery; integration untested"
+        }
+      },
+      "local_observations": {
+        "source": "physical local host metadata in restricted task context",
+        "postgres_exe_product_version": "18.6",
+        "psql_executable_exists": true,
+        "libpq_dll_exists": true,
+        "libpq_header_exists": true,
+        "extension_control_count": 62,
+        "data_directory": {
+          "path": "C:\\Program Files\\PostgreSQL\\18\\data",
+          "exists": true,
+          "attributes": "Directory",
+          "link_type": null,
+          "creation_time_utc": "2026-12-06T15:58:23.4321771Z",
+          "last_write_time_utc": "2026-12-06T15:58:38.1527706Z",
+          "observed_at": "2026-12-06T15:58:40.8808723Z",
+          "contents": "uninspected"
+        },
+        "process_service_probe": {
+          "observed_at": "2026-12-06T15:58:49.9644662Z",
+          "postgres_processes_visible": 0,
+          "command": "sc.exe query postgresql-x64-18",
+          "exit": 5,
+          "result": "access denied in this context"
+        }
+      },
+      "interpretation": "The two directory observations describe different observation contexts/times. Directory existence does not establish a running or usable database.",
+      "integration_status": "blocked: no independently established least-privilege access",
+      "unverified": [
+        "custom services and clusters",
+        "current accepting endpoint",
+        "database names and settings",
+        "active extensions",
+        "SQL privileges",
+        "driver integration",
+        "restore behavior"
+      ],
+      "proposed": {
+        "default_local_receipt_database": "SQLite",
+        "frozen_analytics": "Parquet plus DuckDB",
+        "concurrent_catalog": "optional PostgreSQL with append-only writers and read-only views",
+        "candidate_clients": [
+          "Python/Anaconda adapter",
+          "Rust adapter",
+          "C++ libpq",
+          "C#/.NET Npgsql"
+        ],
+        "viewer": "read-only REST/JSON adapter",
+        "mcp": "typed, bounded, read-only tools",
+        "restore_validation": "later isolated synthetic fixture restore"
+      },
+      "recorded_at": "2026-12-06T16:07:45.349291+00:00"
+    }
+  },
+  "resource_evidence": {
+    "preflight": {
+      "target_absent": true,
+      "target_parent_normal_directory": true,
+      "physical_drive": "fixed local NTFS C:",
+      "cpu": "AMD Ryzen 5 5600G",
+      "logical_processors": 12,
+      "available_physical_bytes": 44641796096,
+      "free_volume_bytes": 635573710848,
+      "active_work_check": "Recent Desktop chat inventory plus exclusive creation; no other listed chat had the target path.",
+      "isolation": "One Desktop task; no service, installation, donor working-tree mutation, or remote publication requested."
+    },
+    "cpu_benchmark": {
+      "selected": "python-cpu",
+      "operation": "100 Dixon-Coles grids, means 1.3/1.1, rho -0.07",
+      "samples_ns": [
+        6742500,
+        8909600,
+        6861700,
+        9376000,
+        8055800
+      ],
+      "median_ns": 8055800,
+      "workers": 1,
+      "acceleration": "No alternative has demonstrated parity and a measured speedup here."
+    },
+    "db_query_scope": "one immutable donor registry, aggregate counts only",
+    "private_files_preserved": 45,
+    "private_preserved_bytes": 434107
+  },
+  "tests_and_expectations": {
+    "observed": "results/observed.json",
+    "predeclared": "fixtures/expectations.json",
+    "test_log": "results/test-run.txt",
+    "expected_input_digests": "fixtures/FROZEN.json"
+  },
+  "artifact_sha256": {
+    ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+    ".gitignore": "78db15750dba81162caa60d494e7d100c86f9838543b807acd79e4fc4d3ed900",
+    "AGENTS.md": "9d90d55b6a2dc34ea5a101f4ab659f36604d33e7482ef3af79fe74f4b6dd7512",
+    "ARCHITECTURE.md": "ad45fbc9df109e8176edd3bad8479219d41418872fb20f2fb876bfee0d8ce15c",
+    "CAPABILITY-REGISTRY.json": "1cd8e0b9edf9afb50ef8a1ebfd0e01b826c40cc3ec82c6705aaa6ada34714e13",
+    "DONOR-REGISTRY.json": "a6c59e5f3c49ab3cf65c822b44437b0af1e19fad3ac4b97df5e9fcd99101c04d",
+    "MATHEMATICAL-INSTRUMENTS.md": "6d7457c21ec0308e8046ffdb5a00e8a3ba5a781c51e0725f54298462f69209c7",
+    "MISSION-REGISTRY.json": "8d99c85488fa63a93574f77aface007a8430f780febe9043d526ad7d3922bba2",
+    "Observatory.ps1": "65097dba4cdb00af5c51c6817bf526f2fe9af254acf361bf8ae6c2dca68b120c",
+    "README.md": "aa75ed33cca2f123a4464a2e3fd980053620dc24842c446666aed491652c901b",
+    "RECOVERY-MANIFEST.json": "46869f19bd03912925a808ba50011c3b0ba095bea81fba8e05710ae5965c42ff",
+    "RESEARCH-BACKLOG.md": "79b3dabeb4a989a02997ebd08bf6b7c394f08181d78c92af34b49fb0d32e3a47",
+    "SCIENTIFIC-METHOD.md": "8708bb9dc180dee0bb99fba5fb69a596367fc0b7fd75163f791c4432db2c0441",
+    "VERIFICATION-REPORT.md": "e8157ec71676e41cb4b47b5b34a6a2f960bc5148028b9f1ed392a8242fd8ba76",
+    "evidence/DRAGON-license.zip": "54450e6e53c285dc88648236216f0a465774588a77158609229e185f13de0610",
+    "evidence/OpenFootball-CC0.txt": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+    "evidence/cohort-audit.json": "efad37d928f9911d1b43ab3da639d884953ff220ad78da9e9241702158288c8c",
+    "evidence/historical.json": "f530eecfc5b28a34bf7f70eb75567fcfacd6b1f931337158bbba6754efd7b9fc",
+    "evidence/openfootball-2018-19-de.1.json": "82cdafdead39129669dbae0368c294ca6372291ed095813157661c263793fac4",
+    "evidence/screenshot.json": "2cd0eaa4128583b89d00063bc1a6baf7bbc209f3d9b2b10ea48aa49e65b4efc2",
+    "evidence/survivor-summary.json": "8f3051ccb3aa44cc1f813bae06ad1860a6a6b1984bdad767087043afff2a0ec5",
+    "experiment.py": "c51bc8d48fb4be61d2d215e4f3cdcdccd44fb5cc7a278a634799790d9507b420",
+    "fixtures/FROZEN.json": "89cd25509f49e9b25ff526f4d3bc834735e446c8d0feba2e8622bacc126f6b3e",
+    "fixtures/expectations.json": "b39515973fb3d105bc4719cf849ea5fd0ed8386ac0231af1c53b6a57812fbc26",
+    "fixtures/season.json": "34aad5ce0b16f17b5e1164ab2295a2dc087adf5706ef4a5d5bd855183eaafb1f",
+    "fixtures/swap-example.json": "9f09636b2698c3297ead2d76aa9cbd889d6d999b1a0c0280e99c503307ac6761",
+    "instruments.py": "bb79b263ab8b31fa86115e469a7270b2f1d3954ef83a4b130c80dafa02167873",
+    "kernel.py": "3e579862fad3b6b8e4f01a7b8010ba3d92cf15b67978e47815fe307b2889f22d",
+    "observatory.py": "92018c3b9abf920f6eb09b113f763fbc625b1dae802a1547d9450bff3a69ca83",
+    "results/observed.json": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+    "results/powershell-runs.json": "743967d07a9ec924a824dfe9f5e7db3d00e993f540dc65c2aab97988618f7042",
+    "results/test-run.txt": "25eef82f475668a704902a1658d5a077ca9a9c110d96b882e65eb8a9ec59d058",
+    "scheduler.py": "5272121a3a838aa6906019861e22caf129222a72f6756700b6a5c7951a9f4e34",
+    "tests/test_science.py": "6c298df9581633debce9cee781a8980cd45e3a19943e58985e0446f49d98d852",
+    "tools/capabilities.py": "0cd3bd2384293e8d91bb756b5603fbf25a9b6e0625a5f01db270ee4fe131d3a0",
+    "tools/cohorts.py": "c137c2ba8bff89171326b16deedfa1092b635a75de826cce6adccb2eb594abf3",
+    "tools/finish_survivor.py": "ca9e302d805eb6450b59eb216d9646ff9e4c26568b2de046ba0b3f4feeef4189",
+    "tools/inspect_survivor.py": "edc1a2f2d497ad09b993f6b377c865681d4d60b275042be1699f0d3a4d4cc84a",
+    "tools/record_godot.py": "6ee5ffae501ab4c56a3321c46c0bf6c7e919da2b7974bc1a31e7d070753ce7fa",
+    "tools/recover.py": "f18bf24d411189518683c3fb4cd87f802a4e73f129e98038d8908ecfddca51db",
+    "tools/seal.py": "615234853d48672200ec060cbf932276fe08778b4df07024306f43fa437a7097",
+    "tools/verify_run.py": "c4c8175d29c2eb346898f85c4684c2635117e45dd86ce6ac9a21ac4c99b9e5fb"
+  }
+}
