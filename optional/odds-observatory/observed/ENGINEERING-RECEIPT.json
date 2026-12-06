@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "project": "DHR-001",
+  "application": "DragonHydra Odds Observatory",
+  "chat_id": "01a24bf8-b9a9-7893-aa7e-3906d1211488",
+  "base_commit": "c17fa6f8e6ac547dcf308ec08e9f051307607155",
+  "tested_commit": "d87de4b0c76028eb65b642e8c1b43bf17955a37f",
+  "checked_utc": "2026-12-06T22:14:27.938426Z",
+  "operator_authorization": [
+    "Create the two named databases and verify 18 fixtures, 180 sealed forecasts in each",
+    "Leave MariaDB stopped; use SQL directly",
+    "One fixture-scoped verification append for Hamburger SV and FC Schalke 04 in both stores"
+  ],
+  "workstation": {
+    "host_name": "DESKTOP-5KFJFVE",
+    "apache": "2.4.71",
+    "php": "8.5.13",
+    "dotnet": "11.0.100",
+    "webview": "158.0.4370.61",
+    "python": "3.14.6",
+    "state_sqlite": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+    "archive_index": "ea223fa7a004a94924886e309f7ceb3fba700bfa379203e92e30b03c300dce72",
+    "repo_project_sdk": "10.0.401",
+    "default_sdk_outside_optional_project": "11.0.100"
+  },
+  "tests": {
+    "observatory": 37,
+    "prospective": 34,
+    "failures": 0,
+    "skipped": 0,
+    "total": 71,
+    "observatory_live_http": 14
+  },
+  "stores": {
+    "PostgreSQL": "dragonhydra_odds",
+    "SQL_Server": "DragonHydraOdds",
+    "counts_per_engine": {
+      "pg": {
+        "cognitive_instrument_results": 558,
+        "cohort_metrics": 40,
+        "contradiction_log": 0,
+        "fixtures": 18,
+        "historical_matches": 153,
+        "model_runs": 180,
+        "odds_snapshots": 0,
+        "publication_chunks": 1060,
+        "publications": 2,
+        "scoreline_grids": 41353,
+        "sealed_forecasts": 180,
+        "verification_receipts": 109
+      },
+      "ms": {
+        "cognitive_instrument_results": 558,
+        "cohort_metrics": 40,
+        "contradiction_log": 0,
+        "fixtures": 18,
+        "historical_matches": 153,
+        "model_runs": 180,
+        "odds_snapshots": 0,
+        "publication_chunks": 1060,
+        "publications": 2,
+        "scoreline_grids": 41353,
+        "sealed_forecasts": 180,
+        "verification_receipts": 109
+      }
+    },
+    "publication": {
+      "committed": {
+        "ms": {
+          "rows": {
+            "cognitive_instrument_results": 558,
+            "cohort_metrics": 40,
+            "fixtures": 18,
+            "historical_matches": 153,
+            "model_runs": 180,
+            "publication_chunks": 549,
+            "publications": 1,
+            "scoreline_grids": 41353,
+            "sealed_forecasts": 180,
+            "verification_receipts": 108
+          },
+          "status": "verified"
+        },
+        "pg": {
+          "rows": {
+            "cognitive_instrument_results": 558,
+            "cohort_metrics": 40,
+            "fixtures": 18,
+            "historical_matches": 153,
+            "model_runs": 180,
+            "publication_chunks": 549,
+            "publications": 1,
+            "scoreline_grids": 41353,
+            "sealed_forecasts": 180,
+            "verification_receipts": 108
+          },
+          "status": "verified"
+        }
+      },
+      "head": "15028640d0a99ccf85d06c11c2710c7ccbab54407a2e83db8e62ac856c983ca5",
+      "models": 180,
+      "publication": "13b4fc6d1854bfc970cc7607a586f338a24437d6fd217ec6f5481b7cb27d9fe6",
+      "rows": 18,
+      "verified_utc": "2026-12-06T21:53:11.671815Z"
+    },
+    "cohorts": {
+      "bl1": {
+        "coverage": 1,
+        "issued": 9,
+        "retained": 2,
+        "scored": 0
+      },
+      "bl2": {
+        "coverage": 1,
+        "issued": 9,
+        "retained": 3,
+        "scored": 0
+      }
+    }
+  },
+  "verification": {
+    "fixture": "bl1/2026/83269",
+    "names": [
+      "Hamburger SV",
+      "FC Schalke 04"
+    ],
+    "latest_ids_read_back": [
+      "mcp-87202294a19ff1b59e41bfb43d8ec8d339734c5d1a9da6ad7dcee91b28a88521",
+      "mcp-87202294a19ff1b59e41bfb43d8ec8d339734c5d1a9da6ad7dcee91b28a88521"
+    ],
+    "comparisons": 9,
+    "label_differences": 27,
+    "max_absolute_difference": 3.3306690738754696e-16,
+    "tolerance": 1e-10,
+    "committed_receipt": {
+      "audit": {
+        "checked": "2026-12-06T21:59:29.549499Z",
+        "fixture": "bl1/2026/83269",
+        "ledger_head": "15028640d0a99ccf85d06c11c2710c7ccbab54407a2e83db8e62ac856c983ca5",
+        "models": {
+          "dynamic_dc": {
+            "Octave": {
+              "diff": {
+                "Away": -1.1102230246251565e-16,
+                "Draw": 2.7755575615628914e-17,
+                "Home": 2.220446049250313e-16
+              },
+              "status": "pass"
+            },
+            "R": {
+              "diff": {
+                "Away": -1.942890293094024e-16,
+                "Draw": 2.7755575615628914e-17,
+                "Home": 3.3306690738754696e-16
+              },
+              "status": "pass"
+            },
+            "SciPy": {
+              "diff": {
+                "Away": -1.942890293094024e-16,
+                "Draw": -2.7755575615628914e-17,
+                "Home": 2.220446049250313e-16
+              },
+              "status": "pass"
+            }
+          },
+          "dynamic_poisson": {
+            "Octave": {
+              "diff": {
+                "Away": -8.326672684688674e-17,
+                "Draw": 0,
+                "Home": 2.220446049250313e-16
+              },
+              "status": "pass"
+            },
+            "R": {
+              "diff": {
+                "Away": -1.6653345369377348e-16,
+                "Draw": 0,
+                "Home": 2.220446049250313e-16
+              },
+              "status": "pass"
+            },
+            "SciPy": {
+              "diff": {
+                "Away": -1.942890293094024e-16,
+                "Draw": -2.7755575615628914e-17,
+                "Home": 2.220446049250313e-16
+              },
+              "status": "pass"
+            }
+          },
+          "static_poisson": {
+            "Octave": {
+              "diff": {
+                "Away": 8.326672684688674e-17,
+                "Draw": 0,
+                "Home": 1.1102230246251565e-16
+              },
+              "status": "pass"
+            },
+            "R": {
+              "diff": {
+                "Away": 8.326672684688674e-17,
+                "Draw": 0,
+                "Home": 1.1102230246251565e-16
+              },
+              "status": "pass"
+            },
+            "SciPy": {
+              "diff": {
+                "Away": 1.1102230246251565e-16,
+                "Draw": -1.1102230246251565e-16,
+                "Home": 0
+              },
+              "status": "pass"
+            }
+          }
+        },
+        "protocol": "2025-11-25",
+        "receipt": "570794302a7a81109de42e9c8f92560aee660d2f8c988c0c7f3f5b1e08106ced",
+        "tolerance": 1e-10
+      },
+      "fixture": "bl1/2026/83269",
+      "id": "mcp-87202294a19ff1b59e41bfb43d8ec8d339734c5d1a9da6ad7dcee91b28a88521",
+      "receipt": "570794302a7a81109de42e9c8f92560aee660d2f8c988c0c7f3f5b1e08106ced",
+      "results": {
+        "ms": {
+          "rows": {
+            "contradiction_log": 0,
+            "verification_receipts": 1
+          },
+          "status": "verified"
+        },
+        "pg": {
+          "rows": {
+            "contradiction_log": 0,
+            "verification_receipts": 1
+          },
+          "status": "verified"
+        }
+      }
+    }
+  },
+  "original_ledger": {
+    "seq": 20,
+    "head": "15028640d0a99ccf85d06c11c2710c7ccbab54407a2e83db8e62ac856c983ca5",
+    "forecasts": 18,
+    "model_records": 180,
+    "captures": 2,
+    "reconciliations": 0,
+    "pending_reconciliations": 0
+  },
+  "prior_integrity": {
+    "commander_files": 85,
+    "prior_git_blobs": 252,
+    "prior_commit": "b4c8609612986cd2e05c1ead86ea32b33b0a642a"
+  },
+  "evidence_sha256": {
+    "C:\\xampp\\DRAGONHYDRA-REGENESIS\\optional\\odds-observatory\\SEALED.json": "ea223fa7a004a94924886e309f7ceb3fba700bfa379203e92e30b03c300dce72",
+    "C:\\xampp\\DRAGONHYDRA-REGENESIS\\optional\\odds-observatory\\state\\active-publication.json": "2b409a6b9b395b75d99fab0e64eef9faa1f418ddb13fa0bf09a3a8ea09c50fbc",
+    "C:\\xampp\\DRAGONHYDRA-REGENESIS\\optional\\odds-observatory\\state\\observatory.png": "d3bb989f0b604fbeadad60f21f70bc43ed50f8894c9e748e82f53fd063e55786",
+    "C:\\xampp\\DRAGONHYDRA-REGENESIS\\optional\\odds-observatory\\state\\ui-smoke.json": "0ddab0b16b7c8e7b3c3eb0949895da0de9115e09550d61e4dbd88733032cf1cb",
+    "C:\\xampp\\DRAGONHYDRA-REGENESIS\\optional\\odds-observatory\\state\\committed-audits\\mcp-87202294a19ff1b59e41bfb43d8ec8d339734c5d1a9da6ad7dcee91b28a88521.json": "90d935b96bd00af4d6661d5fe0de127cf02f1cea1d07b5f841390b9f1f668954",
+    "C:\\xampp\\DRAGONHYDRA-REGENESIS\\optional\\odds-observatory\\web\\index.php": "0f66c2259d413144856853d8c307c3d208159f0b7401bf6e4120353ad7ee8f1a",
+    "C:\\xampp\\htdocs\\dragonhydra-odds\\index.php": "0f66c2259d413144856853d8c307c3d208159f0b7401bf6e4120353ad7ee8f1a",
+    "C:\\xampp\\DRAGONHYDRA-REGENESIS\\optional\\odds-observatory\\bin\\Release\\net10.0-windows\\DragonHydra.OddsObservatory.exe": "38fa204746a6a30ab0d6800a179b0ba7bb11e8f3af6955272dfbe65968515813",
+    "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\pfo\\live\\observatory.sqlite3": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3"
+  },
+  "ui": {
+    "abstain": "Abstain – insufficient agreement or high entropy.",
+    "cards": 14,
+    "fixtures": 18,
+    "heatCells": 36,
+    "leading": "1 – 1   10.23%",
+    "models": 11,
+    "reliability": true,
+    "retained": 5,
+    "retainedText": "Outcome gate retained. No preregistered exact-score policy has retained a scoreline.",
+    "seed": "Config afbd9fa8d29a37cce6b96483150c7b3ba78762edb9256b39df415a7f7e19be4b  ·  MC draws 10000  ·  seed 1619737631567228208",
+    "sparkline": true,
+    "sql": "● Ledger seal verified",
+    "viewport": [
+      1684,
+      1031
+    ],
+    "auditStatus": "● MCP receipt 21:59:29 UTC",
+    "sqlStatus": "Verified SQL publication 13b4fc6d1854 · SQL Server · integrated / contained reader · Direct SQL"
+  },
+  "launcher": {
+    "window": "DragonHydra Odds Observatory",
+    "launcher_exit": 0,
+    "pid": 25464,
+    "listener": "127.0.0.1:80",
+    "listener_pid": 31988,
+    "unauthenticated_http": 403,
+    "port_released": true,
+    "mariadb_before": [],
+    "mariadb_after": []
+  },
+  "example_export": {
+    "csv": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\optional\\odds-observatory\\state\\exports\\ed7d1800af58d68f9b92237fbf53c01b664b93164827c10f0b2e1e9895fbf29f\\comparison.csv",
+    "receipt": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\optional\\odds-observatory\\state\\exports\\ed7d1800af58d68f9b92237fbf53c01b664b93164827c10f0b2e1e9895fbf29f\\receipt.json",
+    "sha256": "ed7d1800af58d68f9b92237fbf53c01b664b93164827c10f0b2e1e9895fbf29f"
+  },
+  "development_failures_resolved": [
+    "ODBC error 15590 during direct impersonation: final queries use bounded procedures with a contained reader; role identity verified.",
+    "PHP ODBC query retained an active cursor; explicit cursor closure and the fixture audit URL passed the live HTTP test.",
+    "Apache directory authorization blocked application startup in an interim configuration. A single anchored AliasMatch now maps the exact URL to its PHP handler.",
+    "Legacy Windows PowerShell rejected the local script. The final launcher uses the installed per-user PowerShell 7 application. Normal startup and shutdown were re-tested."
+  ],
+  "excluded_or_unverified": [
+    "Fixture truth and prospective performance pending. No licensed market odds or next-goal timing observations in this edition.",
+    "No registered exact-score retention policy, model promotion, live acquisition control or wagering operation.",
+    "Fixture-level independent numerical witnesses for SQL, CUDA and SymPy are unsealed. SQL storage/readback and probability-oracle checks are separate.",
+    "No active MariaDB, cross-engine distributed transaction, failover acceptance or power-loss fault injection.",
+    "Tests exercised 18 receipts in the current protocol. New league definitions, future truth capture, and future live editions require authorized evidence.",
+    "No systemwide trace of unrelated processes or drive activity; site and controlled process paths checked on C:."
+  ],
+  "commands_artifact": "ACCEPTANCE-LOG.json"
+}
