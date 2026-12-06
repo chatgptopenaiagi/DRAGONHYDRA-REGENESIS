@@ -1,0 +1,70 @@
+{
+  "id": "DHR-PFO-001",
+  "edition": 1,
+  "source": "https://api.openligadb.de/getmatchdata/{league}/2026",
+  "rights": "OpenLigaDB, ODbL-1.0; https://www.openligadb.de/en/license",
+  "competitions": [
+    "bl1",
+    "bl2"
+  ],
+  "season": 2026,
+  "from_utc": "2026-12-07T00:00:00Z",
+  "until_exclusive_utc": "2027-06-01T00:00:00Z",
+  "outcome_lock_utc": "2027-06-15T00:00:00Z",
+  "labels": [
+    "Home",
+    "Draw",
+    "Away"
+  ],
+  "issue": "First valid observation of each fixture within 1 hour to 8 days of its scheduled UTC kickoff at issuance. Use latest keyless live season snapshot strictly acquired before evidence cutoff. Source must be no more than 6 hours old. Generation strictly after cutoff. Preflight same sides, positive fixture and team IDs, distinct teams, round included, pristine unplayed record; no goals or partial results. A match receives exactly one primary bundle. Manual captures are shadow evidence only.",
+  "denominator": "Union of all live-source fixture identities observed scheduled in the study window by outcome lock, including late discoveries and dates missed by operator. Never-seen fixtures are unobservable. Enumerate missed and conflicted IDs. Compare all models on the same fixtures, with a smaller explicitly paired gate-accepted subset. Mask all performance before an outcome exists.",
+  "history": "Same competition and season only. Latest source snapshot as actually acquired, with explicit finished flag, a unique regular-time full result type 2 and scheduled kickoff at least 90 minutes before capture. Require 30 eligible prior matches. Batch Elo by UTC kickoff time. No active-cohort tuning. Later captures may update inputs for future issues only. No fabricated publication or availability lag.",
+  "model": {
+    "version": "pfo-1",
+    "league_prior_games": 8,
+    "team_prior_games": 6,
+    "home_prior": 1.55,
+    "away_prior": 1.2,
+    "rate_min": 0.15,
+    "rate_max": 4,
+    "max_goals": 26,
+    "tail_tolerance": 1e-10,
+    "half_life_days": 90,
+    "rho": -0.06,
+    "elo_initial": 1500,
+    "elo_k": 20,
+    "elo_scale": 400,
+    "elo_home_adv": 55,
+    "draw": 0.25,
+    "dirichlet": [
+      1,
+      1,
+      1
+    ],
+    "mc_draws": 10000,
+    "mc_algorithm": "SHA-256 derived seed from dataset and fixture; Python MT19937 Knuth Poisson paired sampling; Jeffreys half count per outcome",
+    "mixture": [
+      "davidson",
+      "dynamic_dc"
+    ],
+    "gate": "Abstain on mixture if normalized entropy exceeds 0.965 or TV between components exceeds 0.12. All probabilities retained and scored even on abstentions."
+  },
+  "models": [
+    "uniform",
+    "frequency",
+    "elo",
+    "davidson",
+    "static_poisson",
+    "dynamic_poisson",
+    "dynamic_dc",
+    "bayes_team",
+    "monte_carlo",
+    "ensemble"
+  ],
+  "bayes_team": "Dirichlet posterior predictive, outcome counts from home team at home plus away team away; one contribution per historical fixture, prior weight 6 times smoothed league frequency.",
+  "corrections": "Any observed change after issuance to scheduled time, home/away sides, competition, or disappearance from a valid full season snapshot permanently voids that primary comparison. Keep original. Ambiguous, abandoned, unconfirmed or retracted outcomes pending/excluded. Latest valid finished result observed by outcome lock controls scoring; append linked changes; later observations retained for audit only. Report voids, missing, unresolved and paired score denominators.",
+  "primary": "Per competition, ensemble minus smoothed league frequency in natural logarithmic loss. Lower is better. Two predeclared tests, one per league; circular calendar-week paired block bootstrap length 4 weeks, 2000 deterministic draws, seed 20261206, Bonferroni two-sided 97.5% interval each. At final lock both competitions must individually have 100 scored pairs, at least 12 distinct scored weeks, observed schedule issuance coverage at least 80%, score ascertainment >=90% of issued, point difference <= -0.01 and upper bound <0. No automatic promotion; independent as-issued replication required. Negative/inconclusive otherwise. Before lock all results descriptive.",
+  "secondary": "Multiclass summed Brier, argmax accuracy (ties Home/Draw/Away), 10 fixed width bins per outcome, draw calibration and ECE, temporal monthly losses, TV/JS and normalized entropy, risk by gate and cumulative entropy-ranked coverage. No extra confirmatory claims; gate remains experimental. Descriptive mean paired loss changes from previous UTC month; avoid interpreting drift as causation.",
+  "clocks": "All local acquisition, generation, reconciliation and cutoff clocks UTC on this host. Provider update field retained verbatim; public field has no verified publication semantics. A Git commit and local hash anchors provide no independent timestamp witness.",
+  "hypothesis": "Repeated schedule revisions may identify strata of weaker forecast calibration. Track revision/void counts descriptively; evaluating their predictive value requires a separately preregistered cohort."
+}
