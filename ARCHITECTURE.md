@@ -18,3 +18,11 @@ The data path begins with identified source bytes. Acquisition records their Git
 A 2D view could place Home, Draw and Away on fixed lanes and draw source and claim probabilities from each audited receipt. Selecting the Draw lane would expose the originating document, percentage difference and receipt hash. An evidence timeline could apply the same as-of cutoff and withhold later observations. A separately labeled synthetic display could turn seeded Monte Carlo scorelines into a heatmap and a pitch replay. A richer 3D view would need a measured rendering and interaction budget.
 
 Python owns the scientific results. The existing interchange is versioned offline JSON. A future JSONL stream could carry one verified receipt per record. Read-only local REST updates and an independent MCP adapter are later options. Rust or C++ GDExtension work depends on a measured need. Executable identity, coordinator CLI observations, template discovery and outstanding integration checks are in CAPABILITY-REGISTRY.json.
+
+## Storage and concurrent access
+
+Frozen JSON remains the replay contract. SQLite is the default design choice for a local receipt database when indexed lookup or transactions are required. The CPU reference verified a SQLite in-memory query. Parquet snapshots with DuckDB are proposed for frozen analytical scans, with source hashes, schema versions and explicit temporal cutoffs retained.
+
+PostgreSQL is optional for concurrent temporal evidence and scientific catalogs. An append-only writer role would insert immutable revisions and receipts. Read-only views would expose bounded as-of results. Python/Anaconda, Rust, C++ via libpq and .NET via Npgsql are candidate adapters. A Godot viewer would consume versioned JSON or a read-only local REST endpoint. MCP would expose typed read-only tools with fixed limits. Direct database credentials are unnecessary for either interface.
+
+An isolated synthetic fixture restore would test backup integrity, row counts, content hashes and historical replay before adopting the backend. The capability registry records the installed binaries, conflicting time-scoped directory observations and the unresolved least-privilege access prerequisite. No server or database integration was exercised.

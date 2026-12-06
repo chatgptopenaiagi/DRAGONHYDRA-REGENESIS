@@ -121,5 +121,114 @@
       "application integration",
       "performance advantage"
     ]
+  },
+  "postgresql": {
+    "role": "optional scientific catalog",
+    "install": "C:\\Program Files\\PostgreSQL\\18",
+    "scope": "read-only metadata; no database session",
+    "coordinator_observations": {
+      "attribution": "coordinator report received in this chat; original probe time unspecified",
+      "version_probes": {
+        "postgres": "18.6",
+        "psql": "18.6",
+        "pg_isready": "18.6",
+        "pg_dump": "18.6",
+        "pg_restore": "18.6",
+        "pg_basebackup": "18.6",
+        "pg_verifybackup": "18.6",
+        "pg_dumpall": "18.6"
+      },
+      "client_library": "C:\\Program Files\\PostgreSQL\\18\\bin\\libpq.dll",
+      "header": "C:\\Program Files\\PostgreSQL\\18\\include\\libpq-fe.h",
+      "extension_control_count": 62,
+      "extension_control_examples": [
+        "btree_gist",
+        "hstore",
+        "pg_stat_statements",
+        "pgcrypto",
+        "plpgsql",
+        "plpython3u",
+        "postgres_fdw"
+      ],
+      "extension_activation": "unknown",
+      "endpoint": {
+        "command": "pg_isready -h 127.0.0.1 -p 5432",
+        "exit": 2,
+        "result": "no response at coordinator probe"
+      },
+      "postgres_processes_visible": 0,
+      "named_service": {
+        "name": "postgresql-x64-18",
+        "sc_query_exit": 1060
+      },
+      "readable_service_registry": "no postgres/pgsql names observed",
+      "broader_scm_enumeration": "access denied",
+      "default_data_directory_observed": "absent at coordinator check",
+      "anaconda_base": {
+        "python": "3.14.6",
+        "resolvable": [
+          "pyarrow",
+          "sqlite3"
+        ],
+        "unresolvable": [
+          "psycopg",
+          "psycopg2",
+          "asyncpg",
+          "duckdb"
+        ],
+        "basis": "import discovery; integration untested"
+      }
+    },
+    "local_observations": {
+      "source": "physical local host metadata in restricted task context",
+      "postgres_exe_product_version": "18.6",
+      "psql_executable_exists": true,
+      "libpq_dll_exists": true,
+      "libpq_header_exists": true,
+      "extension_control_count": 62,
+      "data_directory": {
+        "path": "C:\\Program Files\\PostgreSQL\\18\\data",
+        "exists": true,
+        "attributes": "Directory",
+        "link_type": null,
+        "creation_time_utc": "2026-12-06T15:58:23.4321771Z",
+        "last_write_time_utc": "2026-12-06T15:58:38.1527706Z",
+        "observed_at": "2026-12-06T15:58:40.8808723Z",
+        "contents": "uninspected"
+      },
+      "process_service_probe": {
+        "observed_at": "2026-12-06T15:58:49.9644662Z",
+        "postgres_processes_visible": 0,
+        "command": "sc.exe query postgresql-x64-18",
+        "exit": 5,
+        "result": "access denied in this context"
+      }
+    },
+    "interpretation": "The two directory observations describe different observation contexts/times. Directory existence does not establish a running or usable database.",
+    "integration_status": "blocked: no independently established least-privilege access",
+    "unverified": [
+      "custom services and clusters",
+      "current accepting endpoint",
+      "database names and settings",
+      "active extensions",
+      "SQL privileges",
+      "driver integration",
+      "restore behavior"
+    ],
+    "proposed": {
+      "default_local_receipt_database": "SQLite",
+      "frozen_analytics": "Parquet plus DuckDB",
+      "concurrent_catalog": "optional PostgreSQL with append-only writers and read-only views",
+      "candidate_clients": [
+        "Python/Anaconda adapter",
+        "Rust adapter",
+        "C++ libpq",
+        "C#/.NET Npgsql"
+      ],
+      "viewer": "read-only REST/JSON adapter",
+      "mcp": "typed, bounded, read-only tools",
+      "restore_validation": "later isolated synthetic fixture restore"
+    },
+    "recorded_at": "2026-12-06T16:07:45.349291+00:00"
   }
 }

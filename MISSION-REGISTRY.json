@@ -27,7 +27,8 @@
   },
   "additional_scope": [
     "Read-only comparison of J:\\DRAGONHYDRA-FOOTBALL-LIVE to public Git refs with private hash verification",
-    "Optional metadata-only Godot discovery; viewer design deferred"
+    "Optional metadata-only Godot discovery; viewer design deferred",
+    "Read-only PostgreSQL instrument metadata and optional storage design; no database access or service changes"
   ],
   "p0_p3": "Acceptance tracked in ENGINEERING-RECEIPT.json",
   "p4": "Prioritized hypotheses in RESEARCH-BACKLOG.md",

@@ -109,3 +109,11 @@ Set-Location -LiteralPath 'C:\xampp\DRAGONHYDRA-REGENESIS'
 ~~~
 
 The exact executable paths, arguments, elapsed times, exit codes and stream hashes for each PowerShell process are in results/powershell-runs.json. Individual test names are in results/test-run.txt. ENGINEERING-RECEIPT.json records artifact hashes and local lineage.
+
+## Optional PostgreSQL instrument
+
+The coordinator reported version 18.6 from eight executables, including psql and the backup/restore utilities. Local metadata confirmed the postgres.exe product version, psql.exe, libpq.dll, libpq-fe.h and 62 extension control files. Extension activation remains unknown.
+
+The coordinator's loopback readiness check exited 2 with no response. Its named service query exited 1060. Broader service enumeration was denied. The coordinator observed the default data directory absent. A later local metadata check found it present at 15:58:40 UTC on December 6, 2026, with a creation timestamp of 15:58:23 UTC. The restricted task context saw zero postgres processes and received access denied from its named service query. The directory contents were left uninspected.
+
+No independently known least-privilege database access was available. Server settings, catalogs, active drivers and recovery behavior remain unverified. The registry records Anaconda import discovery separately. Storage and adapter proposals are in ARCHITECTURE.md.
