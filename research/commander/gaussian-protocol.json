@@ -1,0 +1,42 @@
+{
+  "id": "DHR-GSQ-001",
+  "objective": "Verify Y=X² given X Gaussian with mean zero and standard deviation sigma.",
+  "scope": "Synthetic numerical and software verification.",
+  "scales": [
+    1,
+    2
+  ],
+  "law": "Y/sigma² has the chi-square distribution with one degree of freedom for sigma > 0.",
+  "exact": {
+    "mean": "sigma^2",
+    "variance": "2*sigma^4",
+    "population_sd": "sqrt(2)*sigma^2",
+    "covariance_X_Y": "0"
+  },
+  "oracle": "Symbolic integration of x² and x⁴ against Gaussian density; independent SciPy quadrature; fixed SQL Server quadrature on three symmetric nodes.",
+  "absolute_tolerance": 1e-10,
+  "simulation": {
+    "n": 65536,
+    "seed": 20261206,
+    "algorithm": "NumPy PCG64 standard_normal; common standardized draws for scale equivariance; same draws are dependent across sigma.",
+    "mean_rule": "Exact central 99.9% chi-square sampling interval for sample mean of Y.",
+    "sample_variance_rule": "Four exact finite-sample standard errors of unbiased sample variance of Y. Diagnostic band, not a simultaneous significance test.",
+    "mu4_Y": "60*sigma^8",
+    "selection": "One seed and sample size. No retuning or reroll."
+  },
+  "tool_policy": {
+    "max_tool_calls": 1,
+    "allowed_tool": "verify_gaussian_square",
+    "allowed_arguments": {
+      "experiment": "DHR-GSQ-001"
+    },
+    "model_can_send_sql": false,
+    "model_can_send_code": false,
+    "model_can_choose_seed": false
+  },
+  "promotion": "No forecasting or reviewer promotion. Distinguish tool invocation, independent verification, final model interpretation.",
+  "runtime_docs": "https://github.com/ggml-org/llama.cpp/blob/b10665/tools/server/README.md",
+  "references": [
+    "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3666.htm"
+  ]
+}
