@@ -1,4 +1,3 @@
-import copy
 import itertools
 import math
 import sys
@@ -169,6 +168,10 @@ class MathTests(unittest.TestCase):
         lo,hi=M.wilson(5,10)
         self.assertAlmostEqual(lo,.236593,places=6)
         self.assertAlmostEqual(hi,.763407,places=6)
+    def test_scheduler_reference(self):
+        from scheduler import select_backend
+        self.assertEqual(select_backend(),'python-cpu')
+        with self.assertRaises(ValueError): select_backend('cuda')
     def test_probability_scale(self):
         for p in ([.3,.3],[float('nan'),0],[False,1]):
             with self.assertRaises(ValueError): M.vector(p)
@@ -232,6 +235,29 @@ class FrozenRecoveryTests(unittest.TestCase):
             self.assertEqual(K.sha(z.read(retained['member'])),retained['sha256'])
     def test_replay_and_expectations(self):
         self.assertEqual(O.check(O.replay()),K.sha((O.ROOT/'results/observed.json').read_bytes()))
+    def test_cohort_hash_and_counts(self):
+        c=O.read('evidence/cohort-audit.json')
+        self.assertEqual(len(set(c['instrument_ids'])),25)
+        self.assertEqual(len(c['league_sources']),50)
+        self.assertEqual(sum(r['unique_scored'] for r in c['league_sources']),17991)
+        self.assertEqual(c['tournament']['distinct_match_ids'],52)
+        self.assertEqual(c['total_across_distinct_competitions'],18043)
+        self.assertEqual(c['retained_season']['sha256'],K.sha((O.ROOT/'evidence/openfootball-2018-19-de.1.json').read_bytes()))
+    def test_survivor_scope_accounting(self):
+        s=O.read('evidence/survivor-summary.json')
+        self.assertEqual(sum(s['dispositions'].values()),s['files'])
+        self.assertEqual(sum(s['working_vs_index'].values()),s['tracked'])
+        self.assertEqual(s['reachable_shared']+len(s['local_only']),s['reachable_local'])
+        self.assertEqual(s['quarantine_files'],s['dispositions']['unique'])
+    def test_historical_dates_distinct(self):
+        d=O.read('evidence/historical.json')
+        self.assertLess(K.instant(d['source_published_at']),K.instant(d['observed_at']))
+        self.assertEqual(d['expected_pct'],R)
+    def test_visible_fixture_after_kickoff(self):
+        screen=O.read('evidence/screenshot.json')
+        self.assertGreater(K.instant(screen['source_displayed_fixture_observed_at']),K.instant(screen['listed_kickoff']))
+        r=next(r for r in O.replay()['receipts'] if r['id']=='at-listed-kickoff')
+        self.assertEqual((r['status'],r['reference_pct'],r['candidate_pct']),('ABSTAINED',None,None))
     def test_receipt_identity(self):
         report=O.replay()
         for row in report['receipts']:

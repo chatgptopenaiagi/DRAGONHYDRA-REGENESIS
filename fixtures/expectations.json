@@ -8,6 +8,7 @@
     "incomplete-claim": "CONTRADICTED",
     "impossible-value": "CONTRADICTED",
     "observed-at-publication": "ABSTAINED",
-    "reconstructed-at-publication": "REPRODUCED"
+    "reconstructed-at-publication": "REPRODUCED",
+    "at-listed-kickoff": "ABSTAINED"
   }
 }
