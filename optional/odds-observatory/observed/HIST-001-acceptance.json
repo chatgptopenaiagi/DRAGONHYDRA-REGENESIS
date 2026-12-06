@@ -1,0 +1,90 @@
+{
+  "build": {
+    "command": "pwsh -NoProfile -File .\\OddsObservatory.ps1 build",
+    "exit": 0,
+    "output": "  Determining projects to restore...\r\n  All projects are up-to-date for restore.\r\n  Observatory -> C:\\xampp\\DRAGONHYDRA-REGENESIS\\optional\\odds-observatory\\bin\\Release\\net10.0-windows\\DragonHydra.OddsObservatory.dll\r\n\r\nBuild succeeded.\r\n    0 Warning(s)\r\n    0 Error(s)\r\n\r\nTime Elapsed 00:00:04.24\r\nC:\\xampp\\DRAGONHYDRA-REGENESIS\\optional\\odds-observatory\\bin\\Release\\net10.0-windows\\DragonHydra.OddsObservatory.exe\r\n"
+  },
+  "test": {
+    "command": "pwsh -NoProfile -File .\\OddsObservatory.ps1 test",
+    "exit": 0,
+    "output": "test_both_engine_markers (test_historical.LiveHistorical.test_both_engine_markers) ... ok\r\ntest_database_destinations (test_historical.LiveHistorical.test_database_destinations) ... ok\r\ntest_file_custody_and_inbox (test_historical.LiveHistorical.test_file_custody_and_inbox) ... ok\r\ntest_half_time_and_rejections (test_historical.LiveHistorical.test_half_time_and_rejections) ... ok\r\ntest_match_partition (test_historical.LiveHistorical.test_match_partition) ... ok\r\ntest_originals_source_links (test_historical.LiveHistorical.test_originals_source_links) ... ok\r\ntest_research_uses_heldout_match_identity (test_historical.LiveHistorical.test_research_uses_heldout_match_identity) ... ok\r\ntest_archive_member_traversal_and_duplicates (test_historical.Retrospective.test_archive_member_traversal_and_duplicates) ... ok\r\ntest_incomplete_market_is_excluded (test_historical.Retrospective.test_incomplete_market_is_excluded) ... ok\r\ntest_same_day_and_future_cannot_change_issued_vector (test_historical.Retrospective.test_same_day_and_future_cannot_change_issued_vector) ... ok\r\ntest_spreadsheet_active_values_refused (test_historical.Retrospective.test_spreadsheet_active_values_refused) ... ok\r\ntest_unrelated_name_cannot_supply_division (test_historical.Retrospective.test_unrelated_name_cannot_supply_division) ... ok\r\ntest_capture_and_observation_both_precede_cutoff (test_odds.MathTests.test_capture_and_observation_both_precede_cutoff) ... ok\r\ntest_gate_boundaries (test_odds.MathTests.test_gate_boundaries) ... ok\r\ntest_global_ranking_outside_viewport (test_odds.MathTests.test_global_ranking_outside_viewport) ... ok\r\ntest_invalid_grids (test_odds.MathTests.test_invalid_grids) ... ok\r\ntest_labels_keep_semantics (test_odds.MathTests.test_labels_keep_semantics) ... ok\r\ntest_low_cells (test_odds.MathTests.test_low_cells) ... ok\r\ntest_missing_labels_and_nan (test_odds.MathTests.test_missing_labels_and_nan) ... ok\r\ntest_outcome_orientations (test_odds.MathTests.test_outcome_orientations) ... ok\r\ntest_result_cutoff (test_odds.MathTests.test_result_cutoff) ... ok\r\ntest_zero_rate_limits (test_odds.MathTests.test_zero_rate_limits) ... ok\r\ntest_authorized_receipt_both_stores (test_odds.SealedStoreTests.test_authorized_receipt_both_stores) ... ok\r\ntest_commander_queue_scoped_and_idempotent (test_odds.SealedStoreTests.test_commander_queue_scoped_and_idempotent) ... ok\r\ntest_deviant_csv_rejected_before_write (test_odds.SealedStoreTests.test_deviant_csv_rejected_before_write) ... ok\r\ntest_edition_in_both_stores (test_odds.SealedStoreTests.test_edition_in_both_stores) ... ok\r\ntest_export_sql_bytes (test_odds.SealedStoreTests.test_export_sql_bytes) ... ok\r\ntest_import_model_labels_are_verified (test_odds.SealedStoreTests.test_import_model_labels_are_verified) ... ok\r\ntest_independent_score_replay (test_odds.SealedStoreTests.test_independent_score_replay) ... ok\r\ntest_lossless_csv (test_odds.SealedStoreTests.test_lossless_csv) ... ok\r\ntest_missing_truth_has_no_scores (test_odds.SealedStoreTests.test_missing_truth_has_no_scores) ... ok\r\ntest_reconstructed_publication (test_odds.SealedStoreTests.test_reconstructed_publication) ... ok\r\ntest_seals_seeds_and_clocks (test_odds.SealedStoreTests.test_seals_seeds_and_clocks) ... ok\r\ntest_stale_publication_rejected (test_odds.SealedStoreTests.test_stale_publication_rejected) ... ok\r\ntest_temporal_replay_rejects_late_acquisition (test_odds.SealedStoreTests.test_temporal_replay_rejects_late_acquisition) ... ok\r\ntest_absent_is_not_healthy (test_web.WebAPI.test_absent_is_not_healthy) ... ok\r\ntest_both_normalized_stores (test_web.WebAPI.test_both_normalized_stores) ... ok\r\ntest_csv_api (test_web.WebAPI.test_csv_api) ... ok\r\ntest_edition_change_rejected (test_web.WebAPI.test_edition_change_rejected) ... ok\r\ntest_health (test_web.WebAPI.test_health) ... ok\r\ntest_historical_catalogue (test_web.WebAPI.test_historical_catalogue) ... ok\r\ntest_historical_price_math (test_web.WebAPI.test_historical_price_math) ... ok\r\ntest_history_requires_private_window (test_web.WebAPI.test_history_requires_private_window) ... ok\r\ntest_host (test_web.WebAPI.test_host) ... ok\r\ntest_import_preview (test_web.WebAPI.test_import_preview) ... ok\r\ntest_invalid_historical_key (test_web.WebAPI.test_invalid_historical_key) ... ok\r\ntest_method (test_web.WebAPI.test_method) ... ok\r\ntest_modified_csv (test_web.WebAPI.test_modified_csv) ... ok\r\ntest_origin (test_web.WebAPI.test_origin) ... ok\r\ntest_private (test_web.WebAPI.test_private) ... ok\r\ntest_publication_sha (test_web.WebAPI.test_publication_sha) ... ok\r\ntest_real_verified_audit (test_web.WebAPI.test_real_verified_audit) ... ok\r\ntest_unknown (test_web.WebAPI.test_unknown) ... ok\r\ntest_unknown_fixture (test_web.WebAPI.test_unknown_fixture) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 54 tests in 13.561s\r\n\r\nOK\r\n"
+  },
+  "replay": {
+    "command": "pwsh -NoProfile -File .\\OddsObservatory.ps1 replay",
+    "exit": 0,
+    "output": "{\"seq\":20,\"head\":\"15028640d0a99ccf85d06c11c2710c7ccbab54407a2e83db8e62ac856c983ca5\",\"forecasts\":18,\"model_records\":180,\"captures\":2,\"reconciliations\":0,\"pending_reconciliations\":0}\r\n"
+  },
+  "inbox": {
+    "command": "pwsh -NoProfile -File .\\OddsObservatory.ps1 history-import",
+    "exit": 0,
+    "output": "{\"edition\":\"d11f8cecf765f556ec6ed8e226b572a13327335d4aeea2aa7fdc15bff9feebdb\",\"matches\":250817,\"status\":\"Already imported\"}\r\n"
+  },
+  "smoke": {
+    "command": "pwsh -NoProfile -File .\\OddsObservatory.ps1 smoke",
+    "exit": 0,
+    "output": ""
+  },
+  "legacy": {
+    "command": "pwsh -NoProfile -File .\\Commander.ps1 prior-tests",
+    "exit": 0,
+    "output": "InstrumentCenter test 0 36\r\nResearch test 0 99\r\nDynamicLab test 0 41\r\nProspective test 0 34\r\nProviderCenter test 0 56\r\nProviderCenter smoke 0 11\r\nProviderCenter vault-test 0 4\r\nProspective verify 0 0\r\nInstrumentCenter reference 0 0\r\nInstrumentCenter mcp-smoke 0 0\r\n43-card native GUI 0 0\r\nGodot native interaction 0 0\r\nC:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\prior-67a31f98c4b74805a93d90d069a7939d\r\n"
+  },
+  "commander": {
+    "command": "pwsh -NoProfile -File .\\Commander.ps1 test",
+    "exit": 0,
+    "result": "Ran 72 tests; OK"
+  },
+  "deep": {
+    "command": "& 'C:\\Users\\Administrator\\anaconda3\\python.exe' -I -B -X utf8 optional/odds-observatory/historical/entry.py --deep",
+    "exit": 0,
+    "output": "pg views 32720\r\nms files 655\r\nms datasets 565\r\nms obs 251252\r\nms matches 250817\r\nms views 32720\r\n{\"edition\":\"d11f8cecf765f556ec6ed8e226b572a13327335d4aeea2aa7fdc15bff9feebdb\",\"matches\":250817,\"status\":\"Verified in PostgreSQL and SQL Server\"}\r\n"
+  },
+  "integrity": {
+    "command": "pwsh -NoProfile -File .\\Commander.ps1 verify",
+    "exit": 0,
+    "result": {
+      "prior_commit": "b4c8609612986cd2e05c1ead86ea32b33b0a642a",
+      "prior_git_blobs": 252,
+      "live_localai_source_hashes": 36,
+      "later_snapshot_hashes": 10,
+      "prior": {
+        "frozen_fusion_files": 92,
+        "protected": {
+          "pre_fusion_commit": "8e6f1d10f3f1d1cac9f5d6c8bbbbda919c58d96b",
+          "matched_git_blobs": 156,
+          "first_seal_sha256": "639490042e21e183b05f667868a119e5c32a80eff766a04df0451d174c6df9fc",
+          "sealed_database_expected": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+          "observed_database_sha256": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+          "forecasts": 180,
+          "fixtures": 18,
+          "prior": {
+            "pre_pfo_commit": "6e1820411db154bbaf85642e40a504ee9aa40e02",
+            "original_tracked_files_matched": 127,
+            "j_private_files": 45,
+            "j_private_bytes": 434107,
+            "g_private_check": "17 isolated copies, 114572 bytes, matched the anchored capture manifest.",
+            "original_observatory": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+            "bundesliga_observatory": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4",
+            "bundesliga_sqlite": "173512feb6bec2f4dfbda011461f8427770109292f5d6a31d45813fe56558a0c",
+            "dynamic_lab_result": "e489b748e8f3f6a75fc7f2d6137aed316375c5a5c3480d9b303b20f099a5ab3f",
+            "provider_center_receipt": "dcf67a4b6e47a980eb2c2c922b71bca2fd9e9543ea0bde803e4b230d25ed0ac9"
+          }
+        }
+      },
+      "commander_files": 85
+    }
+  },
+  "risk": {
+    "result": "Frozen risk-coverage graph: 582 observed fixtures, 7 curves, no promotion; HTTP 200",
+    "exit": 0
+  },
+  "launch": {
+    "window": 11136,
+    "listener": 2260,
+    "route": "http://127.0.0.1/dragonhydra-odds/?api=history-home",
+    "argument": true,
+    "visible": true,
+    "exit_code": 0,
+    "mariadb_processes": []
+  }
+}

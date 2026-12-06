@@ -1,0 +1,499 @@
+{
+  "id": "DHR-ODO-001 / HIST-001",
+  "chat": "01a24bf8-b9a9-7893-aa7e-3906d1211488",
+  "observed_utc": "2026-12-06T23:14:41.950830+00:00",
+  "host": "DESKTOP-5KFJFVE",
+  "tested_commit": "2a6d9e914f52cf637185a2ce32724354146a4911",
+  "protocol_commit": "a8e16a9311f2f144ac1d669880324c098c9e4379",
+  "edition": "d11f8cecf765f556ec6ed8e226b572a13327335d4aeea2aa7fdc15bff9feebdb",
+  "first_import": "Both transactions inserted, read back and accepted the normalized content. Subsequent deep verification checked the already committed edition.",
+  "imported": {
+    "checked": "2026-12-06T23:09:57.651389+00:00",
+    "edition": "d11f8cecf765f556ec6ed8e226b572a13327335d4aeea2aa7fdc15bff9feebdb",
+    "inventory": {
+      "competitions": 38,
+      "conflicting_clean_observations": 0,
+      "conflicting_match_keys": 0,
+      "countries": 27,
+      "distinct_datasets": 565,
+      "duplicate_clean_observations": 57,
+      "edition": "31fb92332f4df87654db4a1d633f8704a809c2332a8a8deaa7a8c6a5b6f177d4",
+      "missing_cells": 1145809,
+      "missing_half_time": 64386,
+      "observed_utc": "2026-12-06T22:55:33.371289+00:00",
+      "physical_bytes": 77713113,
+      "physical_files": 655,
+      "rejected_files": [],
+      "rejected_observations": 378,
+      "seasons": 40,
+      "source_observations": 251252,
+      "unique_matches": 250817,
+      "unique_physical_hashes": 565,
+      "zip_members": 0
+    },
+    "research": {
+      "competition": "England E0",
+      "evaluation": "2024/2025",
+      "forecast_hash": "c9585476dc838113c1560e6fc892ca5777fed54b8960e0c4d5ba7c4a817bd686",
+      "metrics": {
+        "Bayesian frequency": {
+          "brier": 0.6563440697456391,
+          "entropy_bits": 1.534927555077084,
+          "log_loss": 1.082313595394208,
+          "n": 380
+        },
+        "Davidson": {
+          "brier": 0.6061458816787342,
+          "entropy_bits": 1.4863537574762635,
+          "log_loss": 1.0120240515387708,
+          "n": 380
+        },
+        "Dixon–Coles": {
+          "brier": 0.5914322420426896,
+          "entropy_bits": 1.431025354459749,
+          "log_loss": 0.9891472237522152,
+          "n": 380
+        },
+        "Elo": {
+          "brier": 0.6072535322927803,
+          "entropy_bits": 1.4971826261730727,
+          "log_loss": 1.0127758708638224,
+          "n": 380
+        },
+        "Monte Carlo": {
+          "brier": 0.5922925520393849,
+          "entropy_bits": 1.4240661283553748,
+          "log_loss": 0.9910008209489828,
+          "n": 380
+        },
+        "Poisson": {
+          "brier": 0.5921305073958041,
+          "entropy_bits": 1.4248487190164179,
+          "log_loss": 0.9906052519507548,
+          "n": 380
+        },
+        "Uniform": {
+          "brier": 0.6666666666666629,
+          "entropy_bits": 1.5849625007211527,
+          "log_loss": 1.0986122886681076,
+          "n": 380
+        }
+      },
+      "protocol": "HIST-001",
+      "training": "2023/2024",
+      "witness_input": [
+        1.6521947486354378,
+        1.2689372835011286,
+        [
+          0.45826275105360764,
+          0.25306947462181767,
+          0.2886677743245747
+        ]
+      ],
+      "witnesses": {
+        "Octave": {
+          "exit_code": 0,
+          "max_difference": 3.885780586188048e-16
+        },
+        "R": {
+          "exit_code": 0,
+          "max_difference": 2.220446049250313e-16
+        },
+        "SciPy": {
+          "max_difference": 2.220446049250313e-16
+        },
+        "SymPy": {
+          "dc_mass_correction": "0",
+          "status": "verified"
+        }
+      }
+    },
+    "stage": "31fb92332f4df87654db4a1d633f8704a809c2332a8a8deaa7a8c6a5b6f177d4",
+    "stores": {
+      "ms": {
+        "counts": {
+          "datasets": 565,
+          "files": 655,
+          "matches": 250817,
+          "obs": 251252,
+          "views": 32720
+        },
+        "match_home_away_goals": [
+          250817,
+          373079,
+          290262
+        ],
+        "previously_verified": true,
+        "sha256": "c0200fe25ea5332e21b2ac40f24a5513d832cf6b870365f9def7c03ab81859d0"
+      },
+      "pg": {
+        "counts": {
+          "datasets": 565,
+          "files": 655,
+          "matches": 250817,
+          "obs": 251252,
+          "views": 32720
+        },
+        "match_home_away_goals": [
+          250817,
+          373079,
+          290262
+        ],
+        "previously_verified": true,
+        "sha256": "c0200fe25ea5332e21b2ac40f24a5513d832cf6b870365f9def7c03ab81859d0"
+      }
+    }
+  },
+  "source_basis": {
+    "browser origin": 87,
+    "content-inferred": 508,
+    "exact bytes": 60
+  },
+  "physical_row_occurrences": 281366,
+  "date_range": [
+    "2002-08-02",
+    "2026-12-04"
+  ],
+  "cohort_count": 785,
+  "flags": {
+    "[\"duplicate_header\"]": 306,
+    "[\"half-time label inconsistent\"]": 1,
+    "[\"half-time score inconsistent\"]": 1,
+    "[\"invalid_date\",\"invalid_decimal_odds\",\"invalid_teams\",\"missing_or_invalid_final_score\"]": 1,
+    "[\"invalid_decimal_odds\"]": 58,
+    "[\"irregular_width\",\"unlabelled_overflow\"]": 5,
+    "[\"missing_or_invalid_final_score\"]": 4,
+    "[\"unnamed_data\"]": 2
+  },
+  "publisher_policy": "https://football-data.co.uk/contact.php",
+  "archive_modules": {
+    "catalog": "a076d46078271f4ac46459795a703b05de3a9eed3820fba81cf257dd4b8fa2a0",
+    "preservation": "5f6ecbeaa20e54d5f8bb259ac178a9446375499792793bb73e5dbd11c535d68f",
+    "quality": "8cb5e6d0093c7f065a79dfc7f30931339b2904eb93f1a5d8a25347ebc31699a6"
+  },
+  "sql_storage": {
+    "pg": [
+      "C:/Program Files/PostgreSQL/18/data"
+    ],
+    "ms": [
+      "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\DATA\\tempdb.mdf",
+      "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\DATA\\templog.ldf",
+      "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\DATA\\tempdb_mssql_2.ndf",
+      "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\DATA\\tempdb_mssql_3.ndf",
+      "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\DATA\\tempdb_mssql_4.ndf",
+      "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\DATA\\tempdb_mssql_5.ndf",
+      "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\DATA\\tempdb_mssql_6.ndf",
+      "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\DATA\\tempdb_mssql_7.ndf",
+      "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\DATA\\tempdb_mssql_8.ndf",
+      "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\DATA\\DragonHydraOdds.mdf",
+      "C:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\DATA\\DragonHydraOdds_log.ldf"
+    ]
+  },
+  "ui": {
+    "cohort": [
+      "England",
+      "E0",
+      "2024/2025",
+      "250,817 unique matches across 27 countries and 38 competitions"
+    ],
+    "match_rows": 30,
+    "quote_sources": 18,
+    "heat_cells": 36,
+    "team_matches": 38,
+    "selectable_sources": 565,
+    "import": "Already imported · 250817 unique matches"
+  },
+  "launch": {
+    "window": 11136,
+    "listener": 2260,
+    "route": "http://127.0.0.1/dragonhydra-odds/?api=history-home",
+    "argument": true,
+    "visible": true,
+    "exit_code": 0,
+    "mariadb_processes": []
+  },
+  "screenshot_pixels": [
+    1684,
+    1031
+  ],
+  "legacy_checks": 353,
+  "observatory_tests": 54,
+  "failed_final": 0,
+  "skipped_final": 0,
+  "prior_commands": [
+    {
+      "name": "InstrumentCenter test",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\InstrumentCenter.ps1",
+        "test"
+      ],
+      "started_utc": "2026-12-06T23:13:17.842151+00:00",
+      "exit": 0,
+      "elapsed_s": 2.695,
+      "checks": 36,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "3c08d1f982ad381fb0f1c4efb5e163e99b93ca78693a32b1c1a4edda5a2ee3c6"
+    },
+    {
+      "name": "Research test",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Research.ps1",
+        "test"
+      ],
+      "started_utc": "2026-12-06T23:13:20.536821+00:00",
+      "exit": 0,
+      "elapsed_s": 0.967,
+      "checks": 99,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "04f7a7cd8b86f499b737bbdad3725caa9507deb56be65caef691c2fe525e3774"
+    },
+    {
+      "name": "DynamicLab test",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\DynamicLab.ps1",
+        "test"
+      ],
+      "started_utc": "2026-12-06T23:13:21.504237+00:00",
+      "exit": 0,
+      "elapsed_s": 1.069,
+      "checks": 41,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "fa8198918b5c732045d64c2eafce5e9a7a6b63a28f55dbc1cc8b836174afbb09"
+    },
+    {
+      "name": "Prospective test",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Prospective.ps1",
+        "test"
+      ],
+      "started_utc": "2026-12-06T23:13:22.573765+00:00",
+      "exit": 0,
+      "elapsed_s": 1.933,
+      "checks": 34,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "6a5d96fc68c0c1e212a7a9db99151e1a23a006a15bb38b5625cb31ac8e99f771"
+    },
+    {
+      "name": "ProviderCenter test",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\ProviderCenter.ps1",
+        "test"
+      ],
+      "started_utc": "2026-12-06T23:13:24.506985+00:00",
+      "exit": 0,
+      "elapsed_s": 1.908,
+      "checks": 56,
+      "stdout_sha256": "e2d483eb9409426d05f1f3654bc883bd3a0ed766a07bd85195cb7cf53f56be36",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ProviderCenter smoke",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\ProviderCenter.ps1",
+        "smoke"
+      ],
+      "started_utc": "2026-12-06T23:13:26.415427+00:00",
+      "exit": 0,
+      "elapsed_s": 2.835,
+      "checks": 11,
+      "stdout_sha256": "4b4248e9605735b4be59ee661d4cebc0023455f1922ab8abf46090f183c6ec94",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ProviderCenter vault-test",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\ProviderCenter.ps1",
+        "vault-test"
+      ],
+      "started_utc": "2026-12-06T23:13:29.250317+00:00",
+      "exit": 0,
+      "elapsed_s": 2.021,
+      "checks": 4,
+      "stdout_sha256": "fa903c411acaaada3812b21872144df892eb9b258e072daa4cf000c40792331b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "Prospective verify",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\Prospective.ps1",
+        "verify"
+      ],
+      "started_utc": "2026-12-06T23:13:31.270935+00:00",
+      "exit": 0,
+      "elapsed_s": 0.888,
+      "checks": 0,
+      "stdout_sha256": "ed46526f01758e20288b1d01dd3cf3950054accc3ab236b349cf76825fdf43db",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "observation": {
+        "seq": 20,
+        "head": "15028640d0a99ccf85d06c11c2710c7ccbab54407a2e83db8e62ac856c983ca5",
+        "forecasts": 18,
+        "model_records": 180,
+        "captures": 2,
+        "reconciliations": 0,
+        "pending_reconciliations": 0
+      }
+    },
+    {
+      "name": "InstrumentCenter reference",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\InstrumentCenter.ps1",
+        "reference"
+      ],
+      "started_utc": "2026-12-06T23:13:32.158749+00:00",
+      "exit": 0,
+      "elapsed_s": 0.561,
+      "checks": 0,
+      "stdout_sha256": "c6e3447385a2dc1c451561e302cd7ee732e5936f5bb3f1e49c99e67732a31b33",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "observation": {
+        "mean": 3,
+        "variance_sample": 2.5,
+        "variance_population": 2,
+        "sd_sample": 1.5811388300841898,
+        "sd_population": 1.4142135623730951
+      }
+    },
+    {
+      "name": "InstrumentCenter mcp-smoke",
+      "argv": [
+        "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+        "-NoProfile",
+        "-File",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\InstrumentCenter.ps1",
+        "mcp-smoke"
+      ],
+      "started_utc": "2026-12-06T23:13:32.719806+00:00",
+      "exit": 0,
+      "elapsed_s": 3.851,
+      "checks": 0,
+      "stdout_sha256": "a12ee8ae02d2c5bde3c7f9ae225aabb854dce8b524d8742043a1010bd8cb22c0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "observation": {
+        "protocol": "2025-11-25",
+        "tools": {
+          "statistics": "verified",
+          "artifact": "verified",
+          "instruments": "verified",
+          "verify_experiment": "verified"
+        },
+        "invalid_artifact_rejected": true
+      }
+    },
+    {
+      "name": "43-card native GUI",
+      "argv": [
+        "C:\\Users\\Administrator\\anaconda3\\python.exe",
+        "-I",
+        "-B",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\fusion\\center.py",
+        "--smoke",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\commander\\scratch\\prior-67a31f98c4b74805a93d90d069a7939d\\center.png"
+      ],
+      "started_utc": "2026-12-06T23:13:36.570705+00:00",
+      "exit": 0,
+      "elapsed_s": 0.912,
+      "checks": 0,
+      "stdout_sha256": "9ee8fe6e79b44d20506fe2c00688cfdd480ff51e08fbee0d04b2352cf3772180",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "Godot native interaction",
+      "argv": [
+        "C:\\Users\\Administrator\\anaconda3\\python.exe",
+        "-I",
+        "-B",
+        "C:\\xampp\\DRAGONHYDRA-REGENESIS\\research\\fusion\\viewer.py",
+        "--smoke"
+      ],
+      "started_utc": "2026-12-06T23:13:37.482413+00:00",
+      "exit": 0,
+      "elapsed_s": 2.048,
+      "checks": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "protected": {
+    "prior_commit": "b4c8609612986cd2e05c1ead86ea32b33b0a642a",
+    "prior_git_blobs": 252,
+    "live_localai_source_hashes": 36,
+    "later_snapshot_hashes": 10,
+    "prior": {
+      "frozen_fusion_files": 92,
+      "protected": {
+        "pre_fusion_commit": "8e6f1d10f3f1d1cac9f5d6c8bbbbda919c58d96b",
+        "matched_git_blobs": 156,
+        "first_seal_sha256": "639490042e21e183b05f667868a119e5c32a80eff766a04df0451d174c6df9fc",
+        "sealed_database_expected": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+        "observed_database_sha256": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+        "forecasts": 180,
+        "fixtures": 18,
+        "prior": {
+          "pre_pfo_commit": "6e1820411db154bbaf85642e40a504ee9aa40e02",
+          "original_tracked_files_matched": 127,
+          "j_private_files": 45,
+          "j_private_bytes": 434107,
+          "g_private_check": "17 isolated copies, 114572 bytes, matched the anchored capture manifest.",
+          "original_observatory": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+          "bundesliga_observatory": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4",
+          "bundesliga_sqlite": "173512feb6bec2f4dfbda011461f8427770109292f5d6a31d45813fe56558a0c",
+          "dynamic_lab_result": "e489b748e8f3f6a75fc7f2d6137aed316375c5a5c3480d9b303b20f099a5ab3f",
+          "provider_center_receipt": "dcf67a4b6e47a980eb2c2c922b71bca2fd9e9543ea0bde803e4b230d25ed0ac9"
+        }
+      }
+    },
+    "commander_files": 85
+  },
+  "inventory_sha256": "e6c9f6ead326c9bff1e0f9b59d02dbeb7230bc40f1aa944c7c84115b8f9140f1",
+  "screenshot_sha256": "e37a0fa345ca5490098e716bdc349d2f7443d1299da26f792228b22a35542d35",
+  "ledger_before": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+  "ledger_after": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+  "historical_ui_sha256": "402b7960acc19bd0bb3417ba1b960683d2d3f99c61aca4a157e47b271a610fc1",
+  "original_forecast_count": 180,
+  "libraries": {
+    "database": "PostgreSQL 18 via libpq and SQL Server 2022 via integrated ODBC 18",
+    "mathematics": "SciPy, SymPy, R, Octave, NumPy; deterministic seed per match"
+  },
+  "limits": [
+    "508 extracted files have content-based country/division/season attribution. No external publisher checksum was available. Observed dates and local bytes do not prove historical publication availability.",
+    "Historical preclosing and closing data have no reliable per-quote timestamp. Unconfirmed finals, ambiguous headers and inconsistent rows remain available at source grain.",
+    "Seven models, one chronological E0 evaluation season; no promotion, model training for AI, distribution of raw data, or wagering.",
+    "Cross-engine probability tolerance 1e-10 for one score-model input. Both SQL stores independently checked every typed row and full-cohort goal aggregates.",
+    "No ZIP arrived in the actual inbox. Synthetic tests exercised ZIP traversal/repeated-member rejection and valid extraction. Crash and failover injection untested.",
+    "Optional Qwen receives only two prospective policy booleans; initial classification withheld, corrected prompt yielded independently confirmed neither. No historical source records entered an AI request.",
+    "Existing privileged operator identities used for import. Source acquisition, application writes and protected artifacts were verified within project scope; unrelated processes were not volume-traced."
+  ],
+  "resolved": [
+    "NUL padding in browser download URL metadata stripped before exact origin matching.",
+    "Archived Greek HT/AT team aliases accepted with original bytes retained.",
+    "A storage-destination test assumed backslash formatting. It now checks the resolved Windows drive."
+  ]
+}
