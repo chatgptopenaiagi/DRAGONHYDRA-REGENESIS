@@ -2,7 +2,7 @@ from pathlib import Path
 import sys,json,asyncio,base64,sqlite3
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from common import *
-from backend import audit,main
+from backend import audit,main,checked_csv
 from store import dbcall,ascii_json,capture_view,rows_for
 def published(expected=None):
     ptr=json.loads(check(STATE/"active-publication.json",ROOT).read_bytes())
@@ -25,7 +25,7 @@ def export_published(h,expected=None):
     pub,v=published(expected);row=selected(v,h)
     with ledger() as (db,_):
         event=next(e for e in events(db,"forecast") if e["hash"]==h)
-    csv=row["comparison_csv"].encode("utf8")
+    csv=checked_csv(row["comparison_csv"]).encode("utf8")
     audit_record=dbcall("ms","latest_audit",receipt=h)
     supplement=load_supp(h) if row["supplement"] else None
     if supplement and supplement["sha256"]!=row["supplement"]["sha256"]:raise ValueError("Supplement differs from publication")

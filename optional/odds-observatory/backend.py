@@ -82,12 +82,19 @@ async def audit(h):
     d["protocol"]=init.protocol_version;v=dict(data=d,sha256=digest(canonical(d)))
     return v
 
+def checked_csv(text):
+    for row in csv.reader(io.StringIO(text,newline=""),strict=True):
+        for cell in row:
+            if cell.startswith(("\t","\r","\n")) or cell.lstrip().startswith(("=","+","-","@")):
+                raise ValueError("Unsafe spreadsheet cell in scientific export")
+    return text
+
 def csv_for(f,row,s,h):
     data=io.StringIO(newline="");w=csv.DictWriter(data,fieldnames=CSV_FIELDS,lineterminator="\n");w.writeheader()
     for k in protocol()["models"]:
         x=row["models"][k];w.writerow(dict(fixture=f["fixture"],league=f["league"],scheduled_utc=f["scheduled_utc"],forecast_id=x["forecast_id"],model=k,
             **x["p"],entropy_bits=x["entropy_bits"],decision=x["decision"],brier=x["brier"],log_loss=x["log_loss"],receipt=h,configuration_sha256=f["configuration_sha256"],cutoff_utc=f["cutoff_utc"],supplement_sha256=s["sha256"] if s else ""))
-    return data.getvalue()
+    return checked_csv(data.getvalue())
 def main(args):
     a=args[0]
     if a=="view":return view()

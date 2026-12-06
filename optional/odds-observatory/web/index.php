@@ -12,6 +12,11 @@ $route=$_GET['api']??'home';$method=$_SERVER['REQUEST_METHOD'];
 if(($route==='import'&&$method!=='POST')||($route!=='import'&&$method!=='GET'))fail(405,'Method not allowed');
 if(in_array($route,['home','style','app'],true)){[$type,$file]=['home'=>['text/html','index.html'],'style'=>['text/css','style.css'],'app'=>['application/javascript','app.js']][$route];header("Content-Type: $type; charset=utf-8");readfile("$base/web/$file");exit;}
 if(in_array($route,['history-home','history-style','history-app'],true)){[$type,$file]=['history-home'=>['text/html','history.html'],'history-style'=>['text/css','history.css'],'history-app'=>['application/javascript','history.js']][$route];header("Content-Type: $type; charset=utf-8");readfile("$base/web/$file");exit;}
+if($route==='risk-history'){
+    $dir='C:/xampp/DRAGONHYDRA-REGENESIS/research/dpal/results';
+    $pack=[];foreach(['risk-coverage'=>'cc7021f14309f88bf274c53e440a834568987254b601a4ed8efe7896fdc6859e','summary'=>'e489b748e8f3f6a75fc7f2d6137aed316375c5a5c3480d9b303b20f099a5ab3f'] as $n=>$h){
+    $b=file_get_contents("$dir/$n.json");if(!hash_equals($h,hash('sha256',$b)))fail(503,'Retrospective receipt differs');$pack[$n]=json_decode($b,true,512,JSON_THROW_ON_ERROR);}
+    header('Content-Type: application/json');echo json_encode(['curves'=>$pack['risk-coverage'],'uncertainty'=>$pack['summary']['uncertainty'],'scored'=>$pack['summary']['scored'],'promoted'=>$pack['summary']['promoted']],JSON_THROW_ON_ERROR);exit;}
 function sql(PDO $db,string $query,array $args=[]):PDOStatement{$q=$db->prepare($query);$q->execute($args);return $q;}
 try {
     $ptr=json_decode(file_get_contents("$base/state/active-publication.json"),true,512,JSON_THROW_ON_ERROR);$pub=$ptr['publication'];

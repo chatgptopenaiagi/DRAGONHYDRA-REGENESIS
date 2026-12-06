@@ -27,6 +27,12 @@ class Retrospective(unittest.TestCase):
         self.assertEqual(inferred(data,"D1.csv")["season"],"2024/2025")
         self.assertEqual(season("2024/25"),"2024/2025")
 
+    def test_spreadsheet_active_values_refused(self):
+        from backend import checked_csv
+        for v in ("=1+2"," +3","-2", "@sum(2)","\t1","\r=2"):
+            with self.assertRaises(ValueError):checked_csv('"'+v+'"\n')
+        self.assertEqual(checked_csv('Home,Draw,Away\n0.5,0.3,0.2\n'),'Home,Draw,Away\n0.5,0.3,0.2\n')
+
     def test_archive_member_traversal_and_duplicates(self):
         tpl=ASSETS["season-2024-2025"]
         def archive(names):
