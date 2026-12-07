@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>disable</Nullable>
+    <NuGetAudit>false</NuGetAudit>
+    <NoWarn>$(NoWarn);SYSLIB0014</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../provider-center/Catalog.cs;../provider-center/Center.cs;../provider-center/Vault.cs" />
+    <InternalsVisibleTo Include="DragonHydra.OddsObservatory" />
+  </ItemGroup>
+</Project>

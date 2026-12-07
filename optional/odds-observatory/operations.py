@@ -70,6 +70,9 @@ if __name__=="__main__":
     args=sys.argv[1:]
     if args[0]=="verify" and len(args)==4 and args[3]=="--confirmed":r=verify_append(args[1],args[2])
     elif args[0]=="import" and len(args)==4 and args[3]=="--confirmed":r=csv_import(args[1],sys.stdin.buffer.read(131073).decode(),args[2])
+    elif args[0]=="gate-context" and len(args)==3:
+        from cognitive import gate_context
+        r=gate_context(args[1],args[2])
     elif args[0]=="interpret" and len(args)==3:
         from cognitive import explain
         r=explain(args[1],args[2])

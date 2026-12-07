@@ -78,6 +78,17 @@ function operation(array $r):array {
             }
             $db->commit();return ['id'=>$id?:null,'audit'=>$data];
         }
+        if ($op==='scientific_seals'){
+            $result=[];
+            foreach(['fixtures','model_runs','sealed_forecasts'] as $name){
+                $digest=hash_init('sha256');$count=0;
+                $q=statement($db,"SELECT * FROM $name ORDER BY id");
+                while($row=$q->fetch(PDO::FETCH_NUM)){foreach($row as $value){hash_update($digest,$value===null?"N":("V".strlen((string)$value).":".(string)$value));}hash_update($digest,";");$count++;}
+                $q->closeCursor();$result[$name]=['count'=>$count,'sha256'=>hash_final($digest)];
+            }
+            $db->commit();return $result;
+        }
+        if ($op==='finding_append' ||$op==='finding_read'){require_once __DIR__.'/scientific_findings.php';$result=findings($db,$e,$r);$db->commit();return $result;}
         if ($op==='inspect'){
             $counts=[];foreach(schema_def() as $name=>$cols)$counts[$name]=(int)statement($db,"SELECT COUNT(*) FROM $name")->fetchColumn();
             $db->commit();return ['counts'=>$counts];
