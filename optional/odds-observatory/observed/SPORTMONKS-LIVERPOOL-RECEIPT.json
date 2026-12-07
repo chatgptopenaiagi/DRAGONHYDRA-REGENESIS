@@ -1,0 +1,158 @@
+{
+  "scope": "DHR-001 Sportmonks MCP audit and Liverpool category-specific odds and predictions",
+  "chat": "01a24bf8-b9a9-7893-aa7e-3906d1211488",
+  "host": "DESKTOP-5KFJFVE",
+  "date_local": "2026-12-07",
+  "tested_source_commit": "779f9910d59b52e47bf44009e415f09767f1676d",
+  "audit": {
+    "upstream_commit": "3de90ecdb99fac4cde9ad5d3c5da239f7394b738",
+    "registry_package": "@sportmonks/football-mcp-server@1.5.0",
+    "hashes": {
+      "src/index.ts": "379a5032ba631e38d94afd4ff9b41e091cc09d7f921ca43a0440c8d18b68851e",
+      "src/index.test.ts": "20323aa8503f196af3d3f6dbd7478df7ccb1ebb3150466838bfb9c1a0fe9c92c",
+      "package.json": "ab3656d0d6e92a5fe53ea416c60363ba50e1fd644b3a2bdb6d42373c5cc77ba2",
+      "package-lock.json": "3482b08d91b32afc60ff76a045bb1e5fcfdb9a90e63436943c54535ececeaebb",
+      "OBSERVABILITY.md": "58444f71975d973c4359a87f267400f6619fbbac45cdbbc0c60bf97260be2a70",
+      "LICENSE": "6827b7cdd51bb1b69172838591ab9ca4c0cbfa1bd457d0ac5177e7f5bcd24145",
+      "README.md": "93c2d78d5af9132ecc54809937ae629eddae9b07617e5208a0dbfb989442338e",
+      "package.tgz": "ae4079f10efbadb677ac6e237250bbf0405a553696287ffb5a93725ab2e38058",
+      "package/LICENSE": "6827b7cdd51bb1b69172838591ab9ca4c0cbfa1bd457d0ac5177e7f5bcd24145",
+      "package/dist/index.js": "c568b199e1b9fedb718ff1b479028223462ca326c03fbb7cd6feb7bc2ab8e99a",
+      "package/package.json": "ab3656d0d6e92a5fe53ea416c60363ba50e1fd644b3a2bdb6d42373c5cc77ba2",
+      "package/README.md": "93c2d78d5af9132ecc54809937ae629eddae9b07617e5208a0dbfb989442338e"
+    },
+    "upstream_launches": 0
+  },
+  "commands": [
+    {
+      "command": ".\\OddsObservatory.ps1 build",
+      "exit": 0
+    },
+    {
+      "command": ".\\OddsObservatory.ps1 test",
+      "exit": 0
+    },
+    {
+      "command": ".\\OddsObservatory.ps1 liverpool-smoke",
+      "exit": 0
+    },
+    {
+      "command": ".\\OddsObservatory.ps1 replay",
+      "exit": 0
+    }
+  ],
+  "tests": {
+    "suite": 106,
+    "liverpool_in_suite": 17,
+    "include_combinations": 32,
+    "native_ui": {
+      "tests": [
+        "Main window opens the Liverpool panel without a provider request",
+        "Real MCP stdio renders two offline fixture cards",
+        "Synthetic label, capture hash and Fixture quota rendered",
+        "403 offers removal of the named category without automatic retry",
+        "Explicit retry omits predictions; declined request preserves previous display",
+        "Reduced request retains exactly the other selection and requires fresh native consent",
+        "Sealed viewer remains reachable after an access denial"
+      ],
+      "provider_network_calls": 0
+    },
+    "simulated_example": {
+      "fixture_count": 2,
+      "receipt_sha256": "4c8672be9d52d5d137d6492b1543e694792f468f38c5718de4dda197c2a9e1e0",
+      "payload_sha256": "6866e06189093d9a5d86bb3ec3128f7a2abe858870eed7a0b00d3d492fac5893"
+    }
+  },
+  "validated": {
+    "offline_replay": {
+      "seq": 20,
+      "head": "15028640d0a99ccf85d06c11c2710c7ccbab54407a2e83db8e62ac856c983ca5",
+      "forecasts": 18,
+      "model_records": 180,
+      "captures": 2,
+      "reconciliations": 0,
+      "pending_reconciliations": 0
+    },
+    "retained_files_before_and_after_sha256": {
+      "optional\\odds-observatory\\SEALED.json": "ea223fa7a004a94924886e309f7ceb3fba700bfa379203e92e30b03c300dce72",
+      "research\\pfo\\live\\observatory.sqlite3": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+      "optional\\odds-observatory\\state\\historical\\active.json": "044847969ad00c51638869f7d4c25536f51b7369d38273fbe037514a84b8cfbf",
+      "optional\\odds-observatory\\state\\sportmonks-ui-acceptance.json": "7a6124f0fee149cb91951a5664848616f7172fcc2b0dda5b6b88ab54be5b7fe5",
+      "optional\\odds-observatory\\state\\sportsdb-ui-acceptance.json": "a3ea2e3496ce838528ccf10675a510d0e5b37e233e8f3e8f5966af7bc4522a72",
+      "optional\\odds-observatory\\state\\sportsdb-authorized-write.json": "8fa4147c2fecdd99f9c45a206f61f0177c858e825bc41989795f9904a5c81534"
+    },
+    "sql_seal_fingerprints": {
+      "same": true,
+      "stores": {
+        "pg": {
+          "fixtures": {
+            "count": 18,
+            "sha256": "76327edaca00185f09165260cd3f599e922c1f72b31c335ff937bf6d788e0f8f"
+          },
+          "model_runs": {
+            "count": 180,
+            "sha256": "359459a6da8e9225a79ba559bde82dcc9703780fa7c313a2e42bef8919aac1cf"
+          },
+          "sealed_forecasts": {
+            "count": 180,
+            "sha256": "53417dd9f3f2e2431297445efb85219390695747b48a0510fd423ae037d6b074"
+          }
+        },
+        "ms": {
+          "fixtures": {
+            "count": 18,
+            "sha256": "44f81ad6b65e95711314bc538060d738a172b958e5bc1c1bfc24070b60bc21aa"
+          },
+          "model_runs": {
+            "count": 180,
+            "sha256": "7340e61889fc79417059dccfd04e6390263d469de35f06848085bd5386253fa2"
+          },
+          "sealed_forecasts": {
+            "count": 180,
+            "sha256": "90d5723656639b7867bdba44acbb8b5746978190aee3dedac17eaeb14d78f781"
+          }
+        }
+      }
+    },
+    "external_table_read_only": {
+      "pg": [
+        {
+          "source": "TheSportsDB",
+          "receipt": "b0190e4ef4296a09a0d7cc96ad58bc2f65bbfbf718f3f13b2a0e1b07fdc7872f",
+          "raw_sha256": "0876565a5777c6026afb2bd136f01853f73a79934c8e8d6c7f9eba4662f29653"
+        },
+        {
+          "source": "TheSportsDB",
+          "receipt": "c0940621948ed252314e6051d18ea711546f0e4a3b9a5369772d420cd77c989f",
+          "raw_sha256": "2956707bafb860bf95528c7a6728338a04a5f54593c3f977a56df9dec7739292"
+        }
+      ],
+      "ms": [
+        {
+          "source": "TheSportsDB",
+          "receipt": "b0190e4ef4296a09a0d7cc96ad58bc2f65bbfbf718f3f13b2a0e1b07fdc7872f",
+          "raw_sha256": "0876565a5777c6026afb2bd136f01853f73a79934c8e8d6c7f9eba4662f29653"
+        },
+        {
+          "source": "TheSportsDB",
+          "receipt": "c0940621948ed252314e6051d18ea711546f0e4a3b9a5369772d420cd77c989f",
+          "raw_sha256": "2956707bafb860bf95528c7a6728338a04a5f54593c3f977a56df9dec7739292"
+        }
+      ]
+    }
+  },
+  "guardrails": {
+    "sportmonks_live_calls_by_acceptance": 0,
+    "production_capture_appends_by_this_increment": 0,
+    "account_token_rotation": "Unverified",
+    "liverpool_entitlements": "Unverified",
+    "human_authorized_simulation_sql_append": "Deferred from earlier action; no Sportmonks row in either store at read-back."
+  },
+  "log_hashes": {
+    "liverpool-build.txt": "7c41bfa59e457d7469763fd416748369d07a222fa4804726d904ac63a78b8826",
+    "liverpool-suite.txt": "6a7fc61d2bc842a3afcb1ae87945f9f1c27bcb19b43f788fa7550d579b1a340e",
+    "liverpool-ui-acceptance.json": "f82e054276a327034b8bee1d40f52adda262c67ad6affbdacc1914345e275f4e",
+    "liverpool-replay.txt": "35a62a1aeaae8f5982d63bc707e09a610954f2ddb0af692995853870adba8ae2",
+    "liverpool-offline-window.png": "0c05540b5fc58fdbfb96ef6a2310c5f1bdffd8fc180166ffc9caa463ae603d6f"
+  }
+}
