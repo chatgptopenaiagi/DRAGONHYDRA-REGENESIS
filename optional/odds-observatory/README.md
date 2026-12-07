@@ -1,5 +1,8 @@
 # DragonHydra Odds Observatory
 
+Open **Settings → External data sources** for TheSportsDB and Sportmonks V3 captures. **Odds & Predictions** opens the Liverpool fixture window, including a local example. The five checkboxes control the precise includes in one operator-approved GET. A denied page shows possible restricted categories and offers an explicitly confirmed reduced request. Run `OddsObservatory.ps1 liverpool` to open this panel directly. [Sportmonks audit and instrument guide](SPORTMONKS-MCP-AUDIT.md)
+
+
 Open **OddsObservatory.cmd** in the Regenesis project. The Windows window launches its own XAMPP Apache process on 127.0.0.1:80 and loads the authenticated PHP application in WebView2. Close the window to release the listener. If another application owns port 80, the Observatory reports that conflict. MariaDB stays stopped.
 
 ## Using a fixture

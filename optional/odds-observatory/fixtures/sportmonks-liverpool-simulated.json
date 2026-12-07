@@ -1,0 +1,129 @@
+{
+  "data": [
+    {
+      "id": 99120101,
+      "name": "Deliberately unordered fixture label",
+      "sport_id": 1,
+      "league_id": 8,
+      "starting_at": "2040-01-03 15:00:00",
+      "state_id": 1,
+      "participants": [
+        {
+          "id": 99160,
+          "name": "Sample Athletic",
+          "meta": {
+            "location": "away"
+          }
+        },
+        {
+          "id": 8,
+          "name": "Liverpool",
+          "meta": {
+            "location": "home"
+          }
+        }
+      ],
+      "scores": [],
+      "odds": [
+        {
+          "fixture_id": 99120101,
+          "bookmaker_id": 11,
+          "market_id": 1,
+          "market_description": "Fulltime Result",
+          "label": "1",
+          "value": "2.10",
+          "suspended": false,
+          "stopped": false,
+          "latest_bookmaker_update": "2040-01-02 11:55:00"
+        },
+        {
+          "fixture_id": 99120101,
+          "bookmaker_id": 12,
+          "market_id": 1,
+          "market_description": "Fulltime Result",
+          "label": "Home",
+          "value": "2.15",
+          "suspended": false,
+          "stopped": false,
+          "latest_bookmaker_update": "2040-01-02 11:55:00"
+        },
+        {
+          "fixture_id": 99120101,
+          "bookmaker_id": 11,
+          "market_id": 1,
+          "market_description": "Fulltime Result",
+          "label": "X",
+          "value": "3.40",
+          "suspended": false,
+          "stopped": false,
+          "latest_bookmaker_update": "2040-01-02 11:55:00"
+        },
+        {
+          "fixture_id": 99120101,
+          "bookmaker_id": 12,
+          "market_id": 1,
+          "market_description": "Fulltime Result",
+          "label": "2",
+          "value": "3.80",
+          "suspended": false,
+          "stopped": false,
+          "latest_bookmaker_update": "2040-01-02 11:55:00"
+        }
+      ],
+      "predictions": [
+        {
+          "fixture_id": 99120101,
+          "type": {
+            "code": "fulltime-result-probability"
+          },
+          "predictions": {
+            "away": 21.5,
+            "home": 51.5,
+            "draw": 27
+          },
+          "updated_at": "2040-01-02 11:50:00"
+        }
+      ]
+    },
+    {
+      "id": 99120102,
+      "name": "Deliberately unordered fixture label",
+      "sport_id": 1,
+      "league_id": 8,
+      "starting_at": "2040-01-10 18:00:00",
+      "state_id": 1,
+      "participants": [
+        {
+          "id": 8,
+          "name": "Liverpool",
+          "meta": {
+            "location": "away"
+          }
+        },
+        {
+          "id": 99170,
+          "name": "Example United",
+          "meta": {
+            "location": "home"
+          }
+        }
+      ],
+      "scores": []
+    }
+  ],
+  "rate_limit": {
+    "requested_entity": "Fixture",
+    "remaining": 179,
+    "resets_in_seconds": 3600
+  },
+  "subscription": [
+    {
+      "plans": [
+        {
+          "plan": "Football Simulation Plan"
+        }
+      ]
+    }
+  ],
+  "timezone": "UTC"
+}

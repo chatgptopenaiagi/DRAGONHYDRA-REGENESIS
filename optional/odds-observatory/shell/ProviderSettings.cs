@@ -9,7 +9,7 @@ using Regenesis.Center;
 
 namespace DragonHydra.Odds;
 internal static class AuthorityDialog {
-    internal static Window Create(Window owner,string title,string text) {
+    internal static Window Create(Window? owner,string title,string text) {
         var dialog=new Window {Owner=owner,Title=title,SizeToContent=SizeToContent.Height,Width=510,ResizeMode=ResizeMode.NoResize,WindowStartupLocation=WindowStartupLocation.CenterOwner,ShowInTaskbar=false};
         var panel=new StackPanel{Margin=new Thickness(24)};
         panel.Children.Add(new TextBlock{Text=text,TextWrapping=TextWrapping.Wrap,FontSize=15});

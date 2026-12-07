@@ -7,7 +7,7 @@ using Microsoft.Web.WebView2.Core;
 namespace DragonHydra.Odds;
 internal sealed partial class Shell {
     static async Task<JsonNode> Operation(string[] args,string? input,CancellationToken token){
-        using var p=Process.Start(args.SequenceEqual(new[]{"history-import"})?PythonCall(@"historical\entry.py"):args.SequenceEqual(new[]{"workspace"})?PythonCall("science_workspace.py"):PythonCall("operations.py",args))??throw new IOException("Laboratory bridge unavailable");
+        using var p=Process.Start(args.SequenceEqual(new[]{"liverpool"})?PythonCall("sportmonks_window_client.py"):args.SequenceEqual(new[]{"history-import"})?PythonCall(@"historical\entry.py"):args.SequenceEqual(new[]{"monks"})?PythonCall("sportmonks_action.py"):args.SequenceEqual(new[]{"monks-fixture"})?PythonCall("sportmonks_smoke_worker.py"):args.SequenceEqual(new[]{"sports"})?PythonCall("sportsdb_action.py"):args.SequenceEqual(new[]{"sports-fixture"})?PythonCall("sportsdb_smoke_worker.py"):args.SequenceEqual(new[]{"workspace"})?PythonCall("science_workspace.py"):PythonCall("operations.py",args))??throw new IOException("Laboratory bridge unavailable");
         using var timeout=CancellationTokenSource.CreateLinkedTokenSource(token);timeout.CancelAfter(TimeSpan.FromMinutes(args[0]=="history-import"?45:4));
         using var cancel=timeout.Token.Register(()=>{try{if(!p.HasExited)p.Kill(true);}catch(InvalidOperationException){}});
         var output=p.StandardOutput.ReadToEndAsync(timeout.Token);var error=p.StandardError.ReadToEndAsync(timeout.Token);

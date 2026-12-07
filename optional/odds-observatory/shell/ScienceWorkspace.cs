@@ -87,6 +87,24 @@ internal sealed class ScienceWorkspace : DockPanel {
         catch(Exception){status.Text="Operation unavailable. Local receipts and the sealed ledger can still be opened.";}
         finally{running=false;Pages.IsEnabled=true;}
     }
+    internal void AttachExternalRows(Func<JsonObject,Task<JsonNode>> sportsReader,Func<JsonObject,Task<JsonNode>> monksReader){
+        var page=(TabItem)Pages.Items[2];var panel=(StackPanel)((ScrollViewer)page.Content).Content;
+        var list=new ListBox{MaxHeight=150};AccessibleName(list,"TheSportsDB observations outside the sealed ledger");
+        var inlet=Combo("TheSportsDB","Sportmonks V3");AccessibleName(inlet,"External observation source");panel.Children.Add(Row(Label("External observations",16),inlet));
+        int offset=0;
+        async Task ReadExternal(int start){
+            var reader=inlet.SelectedIndex==1?monksReader:sportsReader;var v=await reader(new(){["action"]="view",["offset"]=start});
+            if(v["rows"] is not JsonArray observations){status.Text="External evidence unavailable.";return;}
+            offset=start;list.Items.Clear();
+            foreach(var r in observations){if(r!=null)list.Items.Add(new ListBoxItem{Content=SportsEvidence.DescribeRow(r),ToolTip=r["source_url"]?.ToString()});}
+            status.Text="External observations   "+observations.Count+" shown / "+v["total_rows"]+" total";
+        }
+        inlet.SelectionChanged+=(_,_)=>{offset=0;list.Items.Clear();};
+        panel.Children.Add(Row(Action("read-external","Read external observations",()=>ReadExternal(0)),
+            Action("previous-external","Previous observations",()=>ReadExternal(Math.Max(0,offset-25))),
+            Action("next-external","Next observations",async()=>{if(list.Items.Count==25)await ReadExternal(offset+25);})));
+        panel.Children.Add(list);
+    }
     internal void OfflineLedger(){
         Pages.SelectedIndex=2;
         if(!running)Pending=Execute(LoadFixtures,"Reading local sealed ledger");

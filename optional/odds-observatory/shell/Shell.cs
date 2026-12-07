@@ -19,13 +19,13 @@ internal sealed partial class Shell : Window {
         foreach(var s in new[]{"-I","-B","-X","utf8",Path.Combine(Here,file)}.Concat(args))p.ArgumentList.Add(s);return p;
     }
     public Shell(bool smoke){
-        this.smoke=smoke || ApiTest || ScienceTest;Title="DragonHydra Odds Observatory";Background=new SolidColorBrush(Color.FromRgb(11,18,25));
+        this.smoke=smoke || ApiTest || ScienceTest || WindowTest;Title="DragonHydra Odds Observatory";Background=new SolidColorBrush(Color.FromRgb(11,18,25));
         Width=smoke?1920:Math.Min(1920,SystemParameters.WorkArea.Width*.98);Height=smoke?1080:Math.Min(1080,SystemParameters.WorkArea.Height*.96);MinWidth=880;MinHeight=650;
         WindowStartupLocation=WindowStartupLocation.CenterScreen;BuildMainFrame();body.Content=new TextBlock{Text="Opening local scientific workspace…",Foreground=Brushes.White,Margin=new Thickness(24)};
-        Loaded+=async(_,_)=>{try{await Start();}catch(Exception e){Fail(e);}};
+        Loaded+=async(_,_)=>{try{if(WindowTest)await LiverpoolSmoke();else await Start();}catch(Exception e){Fail(e);}};
         Closing+=(_,_)=>{closing=true;lifetime.Cancel();web.Dispose();if(server!=null){server.StandardInput.Close();server.WaitForExit(4000);server.Dispose();}};
     }
-    void Fail(Exception e){if(closing)return;if(smoke){File.WriteAllText(Path.Combine(Here,@"state\smoke-error.txt"),e.ToString());Application.Current.Shutdown(1);}else {body.Content=new TextBox{IsReadOnly=true,Text="The local Observatory could not start.\n"+e.Message,Margin=new Thickness(24),TextWrapping=TextWrapping.Wrap};body.Visibility=Visibility.Collapsed;workspace.Visibility=Visibility.Visible;workspace.OfflineLedger();}}
+    void Fail(Exception e){if(closing)return;if(smoke){File.WriteAllText(Path.Combine(Here,@"state\smoke-error.txt"),e.ToString());Application.Current.Shutdown(1);}else {body.Content=new TextBox{IsReadOnly=true,Text="The local Observatory could not start.\n"+e.Message,Margin=new Thickness(24),TextWrapping=TextWrapping.Wrap};body.Visibility=Visibility.Collapsed;workspace.Visibility=Visibility.Visible;workspace.OfflineLedger();if(Environment.GetCommandLineArgs().Contains("--liverpool"))OpenLiverpool();}}
     static bool Allowed(string? u)=>Uri.TryCreate(u,UriKind.Absolute,out var x)&&x.Scheme=="http"&&x.Host=="127.0.0.1"&&x.Port==80&&x.AbsolutePath=="/dragonhydra-odds/"&&x.UserInfo.Length==0;
     async Task Start(){
         server=Process.Start(PythonCall("serve.py"))??throw new IOException("Apache supervisor unavailable");await server.StandardInput.WriteLineAsync(session);await server.StandardInput.FlushAsync();
@@ -44,6 +44,6 @@ internal sealed partial class Shell : Window {
         core.PermissionRequested+=(_,e)=>e.State=CoreWebView2PermissionState.Deny;
         core.DownloadStarting+=(_,e)=>e.Cancel=true;
         core.WebMessageReceived+=async(_,e)=>{if(!Allowed(e.Source)||closing)return;await Message(e.WebMessageAsJson);};
-        core.Navigate(Environment.GetCommandLineArgs().Contains("--history")?Address+"?api=history-home":Address);if(Environment.GetCommandLineArgs().Contains("--findings"))openScience.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));if(ScienceTest)await ScientificSmoke();else if(ApiTest)await SettingsSmoke();else if(smoke)await Smoke();
+        core.Navigate(Environment.GetCommandLineArgs().Contains("--history")?Address+"?api=history-home":Address);if(Environment.GetCommandLineArgs().Contains("--findings"))openScience.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));if(Environment.GetCommandLineArgs().Contains("--liverpool"))OpenLiverpool();if(MonksTest)await MonksSmoke();else if(SportsTest)await SportsSmoke();else if(ScienceTest)await ScientificSmoke();else if(ApiTest)await SettingsSmoke();else if(smoke)await Smoke();
     }
 }
