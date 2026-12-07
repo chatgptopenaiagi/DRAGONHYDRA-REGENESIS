@@ -1,13 +1,16 @@
 # DragonHydra Odds Observatory (REGENESIS)
 
-DragonHydra is a local-first scientific forecasting platform for comparing football models, checking probabilities against independent instruments, and tracing results to sealed evidence. The Observatory supports offline replay and inspection of forecasts.
+A local-first scientific forecasting and verification environment, with independent mathematical instruments, a sealed prospective ledger, mirrored PostgreSQL/SQL Server evidence and optional human-authorized external providers.
 
-The prospective ledger seals each forecast before kickoff. PostgreSQL and SQL Server hold matching scientific records, while a local SQLite ledger supports offline verification. Later evaluations are appended separately.
+- [Complete project overview and eight intelligence layers](../README.md)
+- [Architecture](../docs/ARCHITECTURE.md)
+- [Instrument registry](../docs/INSTRUMENTS.md)
+- [Reproducibility](../docs/REPRODUCIBILITY.md)
+- [Evidence and screenshots](../docs/evidence/README.md)
+- [Observatory guide](../optional/odds-observatory/README.md)
+- [Liverpool verification report](../optional/odds-observatory/observed/SPORTMONKS-LIVERPOOL-VERIFICATION.md)
+- [Scientific method](../SCIENTIFIC-METHOD.md)
 
-TheSportsDB and Sportmonks Football V3 are optional, operator-triggered evidence sources. Personal API credentials are stored in Windows Credential Manager. Each source observes rate limits. External provider requests and privileged writes require human authorization.
+The 7 December 2026 checkpoint recorded 106 regression tests, seven native-window checks, all 32 Sportmonks category combinations and 180 preserved sealed model forecasts. No live Sportmonks requests or production database writes were made during that acceptance increment. Live entitlements and token rotation remain unverified.
 
-At the verified Windows checkpoint, the working tree was clean. All 106 regression tests and seven native-window checks passed, including validation of all 32 Sportmonks category combinations. Replay verified 180 sealed model forecasts across 18 fixtures.
-
-From the configured Windows workspace, run `.\OddsObservatory.ps1 findings` to open the Observatory or `.\OddsObservatory.ps1 replay` to verify the ledger offline.
-
-[Observatory guide](../optional/odds-observatory/README.md) · [Verification report](../optional/odds-observatory/observed/SPORTMONKS-LIVERPOOL-VERIFICATION.md) · [Scientific method](../SCIENTIFIC-METHOD.md)
+From the configured Windows project root: `.\OddsObservatory.ps1 findings` opens the scientific workspace; `.\OddsObservatory.ps1 replay` verifies the ledger offline.
