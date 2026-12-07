@@ -1,13 +1,30 @@
 # DragonHydra Odds Observatory (REGENESIS)
 
-DragonHydra is a local-first scientific forecasting platform for comparing football models, checking probabilities against independent instruments, and tracing results to sealed evidence. The Observatory supports offline replay and inspection of forecasts.
+DragonHydra is a local-first scientific forecasting platform. Select a football fixture to see what each model predicted before kickoff, which evidence it could use, and why the ensemble retained or abstained. The Windows Observatory shows the outcome labels, forecast cutoff and receipt alongside each result.
 
-The prospective ledger seals each forecast before kickoff. PostgreSQL and SQL Server hold matching scientific records, while a local SQLite ledger supports offline verification. Later evaluations are appended separately.
+**Verified checkpoint · 7 December 2026.** On the configured workstation, 106 regression tests and seven native-window checks passed. All 32 combinations of Sportmonks data categories were checked. Replay recovered 180 sealed model records across 18 fixtures, with zero reconciled outcomes at the checkpoint. Forecast accuracy awaits those outcomes. [Verification report](../optional/odds-observatory/observed/SPORTMONKS-LIVERPOOL-VERIFICATION.md)
 
-TheSportsDB and Sportmonks Football V3 are optional, operator-triggered evidence sources. Personal API credentials are stored in Windows Credential Manager. Each source observes rate limits. External provider requests and privileged writes require human authorization.
+## Eight intelligence layers
 
-At the verified Windows checkpoint, the working tree was clean. All 106 regression tests and seven native-window checks passed, including validation of all 32 Sportmonks category combinations. Replay verified 180 sealed model forecasts across 18 fixtures.
+| Layer | What it does in the current implementation |
+|---|---|
+| Probability Observatory | Compares named Home, Draw and Away probabilities across models for the same fixture. [Observatory guide](../optional/odds-observatory/README.md) |
+| Contradiction Engine | Detects a swapped Draw/Away pair even when the probability total passes. [Comparison kernel](../kernel.py) |
+| Temporal Intelligence | Records capture and issuance clocks and enforces the evidence cutoff when replaying a forecast. [Prospective ledger](../research/pfo/README.md) |
+| Uncertainty Laboratory | Measures disagreement, entropy, calibration and loss, including coverage when the policy abstains. [Dynamic Probability Lab](../research/dpal/REPORT.md) |
+| Evolution Engine | Compares model generations on frozen chronological holdouts under preregistered criteria. [Bundesliga protocol and results](../research/bundesliga/REPORT.md) |
+| Scientific Memory | Preserves source hashes, findings and contradictions. An operator can retrieve the same SciPy finding from both scientific databases. [Evidence index](../docs/evidence/README.md) |
+| Computational Scheduler | Checks the CPU reference before selecting a backend. The optional CUDA calibration witness also has a tested CPU fallback. [Scheduler](../scheduler.py) · [Native checks](../optional/odds-observatory/observed/DHR-NATIVE-001-verification.md) |
+| Universal Domain Adapter | Accepts explicit outcome labels. The kernel supports binary comparisons as well as football's three outcomes. Each new domain needs its own evidence and validation. [Kernel interface](../kernel.py) |
 
-From the configured Windows workspace, run `.\OddsObservatory.ps1 findings` to open the Observatory or `.\OddsObservatory.ps1 replay` to verify the ledger offline.
+## Start on the configured Windows workstation
 
-[Observatory guide](../optional/odds-observatory/README.md) · [Verification report](../optional/odds-observatory/observed/SPORTMONKS-LIVERPOOL-VERIFICATION.md) · [Scientific method](../SCIENTIFIC-METHOD.md)
+~~~powershell
+Set-Location -LiteralPath 'C:\xampp\DRAGONHYDRA-REGENESIS'
+.\OddsObservatory.ps1 replay
+.\OddsObservatory.ps1 findings
+~~~
+
+Replay reads the local SQLite issuance ledger offline. The full Observatory also reads matching PostgreSQL and SQL Server publications. TheSportsDB and Sportmonks are optional, operator-triggered sources with rate-limit handling. Windows Credential Manager holds personal keys. External requests and privileged writes have separate operator controls.
+
+[Architecture and data flow](../docs/ARCHITECTURE.md) · [Instrument registry](../docs/INSTRUMENTS.md) · [Reproduce the checkpoint](../docs/REPRODUCIBILITY.md) · [Screenshots and receipts](../docs/evidence/README.md)
