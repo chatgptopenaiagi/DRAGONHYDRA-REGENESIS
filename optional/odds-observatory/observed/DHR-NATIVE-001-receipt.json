@@ -1,0 +1,529 @@
+{
+  "chat": "01a24bf8-b9a9-7893-aa7e-3906d1211488",
+  "tested_code_commit": "4f5dd01931859223e954ae4cead6ad3f24c0dd76",
+  "base_commit": "0c5d2969b275337dab51d8f3225a3926135c0b49",
+  "host": "DESKTOP-5KFJFVE",
+  "latest_observation_utc": "2026-12-07T06:36:02.9665620Z",
+  "approved_finding": {
+    "finding": {
+      "classification": "verified",
+      "engine": "scipy",
+      "experiment": "calibration-eight",
+      "failed_endpoints": {},
+      "input_sha256": "4d59a1804c06656f74060736385177beacc77e307f136ae0c8e4b77a3c5fd3df",
+      "mcp_protocol": "2025-11-25",
+      "observed_utc": "2026-12-07T06:21:37.974552+00:00",
+      "protocol_sha256": "9d07aff3a4f46d14d850883b929b1383b141db9220d72d3e9b755e2f0761d85d",
+      "reference_receipt_sha256": "888aec0c38240d4bac7047cc71979604241862c52602d2729e48202b24ac03f9",
+      "schema": "dhr.finding.v1",
+      "translation_probe": {
+        "centered": 2.0,
+        "expected": 2,
+        "raw": 0.0,
+        "status": "contradicted"
+      },
+      "values": {
+        "amplitude": 2.0,
+        "beta_mean": 0.46153846153846156,
+        "beta_var": 0.01775147928994083,
+        "binom_p2": 0.21093750000000006,
+        "brier": 0.2,
+        "centered_var": 2.0,
+        "correlation": 0.8,
+        "cov_sample": 2.0,
+        "entropy_nats": 0.6931471805599453,
+        "logloss": 0.5782001863575766,
+        "mc_hits": 1504,
+        "mean": 3.0,
+        "n": 5,
+        "ols_slope": 0.833333333333333,
+        "optimal_p": 0.3750000000000001,
+        "rate": 0.24999999999999997,
+        "raw_var": 0.0,
+        "sd_pop": 1.4142135623730951,
+        "sd_sample": 1.5811388300841898,
+        "slope": 0.8,
+        "var_pop": 2.0,
+        "var_sample": 2.5
+      }
+    },
+    "id": "46bf7556e109b91b7268177775b4917d7bcd54c94b2abb37b17cc32564bd61f7"
+  },
+  "authorized_database_action": {
+    "approved_receipt": "46bf7556e109b91b7268177775b4917d7bcd54c94b2abb37b17cc32564bd61f7",
+    "content_matches": {
+      "ms": true,
+      "pg": true
+    },
+    "counts_after": {
+      "ms": 1,
+      "pg": 1
+    },
+    "counts_before": {
+      "ms": 0,
+      "pg": 0
+    },
+    "seals_after": {
+      "ms": {
+        "fixtures": {
+          "count": 18,
+          "sha256": "44f81ad6b65e95711314bc538060d738a172b958e5bc1c1bfc24070b60bc21aa"
+        },
+        "model_runs": {
+          "count": 180,
+          "sha256": "7340e61889fc79417059dccfd04e6390263d469de35f06848085bd5386253fa2"
+        },
+        "sealed_forecasts": {
+          "count": 180,
+          "sha256": "90d5723656639b7867bdba44acbb8b5746978190aee3dedac17eaeb14d78f781"
+        }
+      },
+      "pg": {
+        "fixtures": {
+          "count": 18,
+          "sha256": "76327edaca00185f09165260cd3f599e922c1f72b31c335ff937bf6d788e0f8f"
+        },
+        "model_runs": {
+          "count": 180,
+          "sha256": "359459a6da8e9225a79ba559bde82dcc9703780fa7c313a2e42bef8919aac1cf"
+        },
+        "sealed_forecasts": {
+          "count": 180,
+          "sha256": "53417dd9f3f2e2431297445efb85219390695747b48a0510fd423ae037d6b074"
+        }
+      }
+    },
+    "seals_before": {
+      "ms": {
+        "fixtures": {
+          "count": 18,
+          "sha256": "44f81ad6b65e95711314bc538060d738a172b958e5bc1c1bfc24070b60bc21aa"
+        },
+        "model_runs": {
+          "count": 180,
+          "sha256": "7340e61889fc79417059dccfd04e6390263d469de35f06848085bd5386253fa2"
+        },
+        "sealed_forecasts": {
+          "count": 180,
+          "sha256": "90d5723656639b7867bdba44acbb8b5746978190aee3dedac17eaeb14d78f781"
+        }
+      },
+      "pg": {
+        "fixtures": {
+          "count": 18,
+          "sha256": "76327edaca00185f09165260cd3f599e922c1f72b31c335ff937bf6d788e0f8f"
+        },
+        "model_runs": {
+          "count": 180,
+          "sha256": "359459a6da8e9225a79ba559bde82dcc9703780fa7c313a2e42bef8919aac1cf"
+        },
+        "sealed_forecasts": {
+          "count": 180,
+          "sha256": "53417dd9f3f2e2431297445efb85219390695747b48a0510fd423ae037d6b074"
+        }
+      }
+    },
+    "write": {
+      "ms": {
+        "count": 1,
+        "id": "46bf7556e109b91b7268177775b4917d7bcd54c94b2abb37b17cc32564bd61f7",
+        "inserted": true
+      },
+      "pg": {
+        "count": 1,
+        "id": "46bf7556e109b91b7268177775b4917d7bcd54c94b2abb37b17cc32564bd61f7",
+        "inserted": true
+      }
+    }
+  },
+  "final_read": {
+    "counts": {
+      "ms": 1,
+      "pg": 1
+    },
+    "receipt_read_matches": true,
+    "sealed_rows_identical": true,
+    "utc": "2026-12-07T06:36:09.959362+00:00"
+  },
+  "scientific_ui": {
+    "utc": "2026-12-07T06:34:38.1105603Z",
+    "passed": 22,
+    "tests": [
+      "Primary navigation exposes Settings and Cognitive & findings",
+      "Findings page reads approved receipt from both stores and local archive",
+      "Authenticated database controls return both sealed-row fingerprints",
+      "Local ledger viewer lists all 18 fixtures",
+      "Kernel replays sealed models and computes calibration, Brier and log loss",
+      "Local AI panel restricts discovery to existing port 18080",
+      "Served Qwen model returns a local calibration proposal",
+      "Local proposal and independent MCP witness are reachable together",
+      "Bounded MCP instrument \u00b7 scipy \u00b7 verified",
+      "Bounded MCP instrument \u00b7 sympy \u00b7 verified",
+      "Bounded MCP instrument \u00b7 r \u00b7 verified",
+      "Bounded MCP instrument \u00b7 octave \u00b7 verified",
+      "Bounded MCP instrument \u00b7 maxima \u00b7 verified",
+      "Bounded MCP instrument \u00b7 gretl \u00b7 verified",
+      "Bounded MCP instrument \u00b7 cpp \u00b7 verified",
+      "Bounded MCP instrument \u00b7 sqlite \u00b7 verified",
+      "Bounded MCP instrument \u00b7 rust \u00b7 skipped",
+      "GPU control returns live telemetry",
+      "CUDA returns verified eight-row numerical witness",
+      "Cancel an append from native UI without changing either store",
+      "Proceed authorizes only the displayed receipt hash through the native append control (isolated writer)",
+      "Return to primary WebView with sealed forecasts"
+    ],
+    "observed": {
+      "approved_receipt": "46bf7556e109b91b7268177775b4917d7bcd54c94b2abb37b17cc32564bd61f7",
+      "sealed_stores": {
+        "pg": {
+          "fixtures": {
+            "count": 18,
+            "sha256": "76327edaca00185f09165260cd3f599e922c1f72b31c335ff937bf6d788e0f8f"
+          },
+          "model_runs": {
+            "count": 180,
+            "sha256": "359459a6da8e9225a79ba559bde82dcc9703780fa7c313a2e42bef8919aac1cf"
+          },
+          "sealed_forecasts": {
+            "count": 180,
+            "sha256": "53417dd9f3f2e2431297445efb85219390695747b48a0510fd423ae037d6b074"
+          }
+        },
+        "ms": {
+          "fixtures": {
+            "count": 18,
+            "sha256": "44f81ad6b65e95711314bc538060d738a172b958e5bc1c1bfc24070b60bc21aa"
+          },
+          "model_runs": {
+            "count": 180,
+            "sha256": "7340e61889fc79417059dccfd04e6390263d469de35f06848085bd5386253fa2"
+          },
+          "sealed_forecasts": {
+            "count": 180,
+            "sha256": "90d5723656639b7867bdba44acbb8b5746978190aee3dedac17eaeb14d78f781"
+          }
+        }
+      },
+      "kernel_receipt": "570794302a7a81109de42e9c8f92560aee660d2f8c988c0c7f3f5b1e08106ced",
+      "local_listener": {
+        "endpoint": "http://127.0.0.1:18080/v1",
+        "30B": "Ready",
+        "4B": "Not served",
+        "identity": {
+          "model": "30B",
+          "alias": "qwen3-coder-local",
+          "sha256": "fadc3e5f8d42bf7e894a785b05082e47daee4df26680389817e2093056f088ad",
+          "context": 8192,
+          "busy": false,
+          "pid": 38264
+        }
+      },
+      "small_model_status": "Not served",
+      "qwen_status": "Proposal",
+      "qwen_claim": {
+        "brier": 0.3875,
+        "ols_slope": 0.83333333333
+      },
+      "proposal_verdict": "rejected_hypothesis",
+      "instruments": {
+        "scipy": "verified",
+        "sympy": "verified",
+        "r": "verified",
+        "octave": "verified",
+        "maxima": "verified",
+        "gretl": "verified",
+        "cpp": "verified",
+        "sqlite": "verified",
+        "rust": "skipped"
+      },
+      "gpu_sample": {
+        "device": "NVIDIA GeForce RTX 3050",
+        "temperature_C": 36.31,
+        "used_MiB": 3860,
+        "total_MiB": 6144,
+        "power_W": 8.24
+      },
+      "cuda": {
+        "observed_utc": "2026-12-07T06:34:36.621374+00:00",
+        "instrument": "cuda",
+        "input_sha256": "4d59a1804c06656f74060736385177beacc77e307f136ae0c8e4b77a3c5fd3df",
+        "resources": {
+          "exit": 0,
+          "timed_out": false,
+          "elapsed_s": 0.26258,
+          "sampled_peak_working_set_bytes": 119185408,
+          "sampled_cpu_s": 0.23438,
+          "samples": 4
+        },
+        "status": "verified",
+        "values": {
+          "brier": 0.2,
+          "ols_slope": 0.8333333333333333,
+          "device_buffers_bytes": 320,
+          "threads": 8
+        },
+        "failures": {},
+        "endpoints": 2,
+        "max_abs_error": 1.1102230246251565e-16
+      }
+    }
+  },
+  "provider_ui": {
+    "utc": "2026-12-07T06:33:32.3619993Z",
+    "checks": [
+      "Start in local mode with zero provider calls",
+      "Settings opens an owned native modal",
+      "All twelve historical card labels match",
+      "Registration, docs and test eligibility \u00b7 apisports",
+      "Registration, docs and test eligibility \u00b7 apifootball",
+      "Registration, docs and test eligibility \u00b7 sportsdb",
+      "Registration, docs and test eligibility \u00b7 highlightly",
+      "Registration, docs and test eligibility \u00b7 footballdata",
+      "Registration, docs and test eligibility \u00b7 sportmonks",
+      "Registration, docs and test eligibility \u00b7 allsports",
+      "Registration, docs and test eligibility \u00b7 theodds",
+      "Registration, docs and test eligibility \u00b7 sportradar",
+      "Registration, docs and test eligibility \u00b7 sportsdataio",
+      "Registration, docs and test eligibility \u00b7 openai",
+      "Registration, docs and test eligibility \u00b7 anthropic",
+      "Browsing all cards sends zero requests",
+      "Masked entry empty on selection",
+      "Native save writes scoped vault target and clears entry",
+      "Main UI quota-exempt account check validates fixture and UTC receipt",
+      "Replacement clears prior verification",
+      "Cancel model discovery without network \u00b7 openai",
+      "Discover first page through approved model endpoint \u00b7 openai",
+      "Select returned model \u00b7 openai",
+      "Declined interpretation takes local path \u00b7 openai",
+      "Per-request cost, destination, operation and validated output \u00b7 openai",
+      "Closing native consent dialog denies permission \u00b7 openai",
+      "Fallback with no retry \u00b7 openai \u00b7 wrong",
+      "Fallback with no retry \u00b7 openai \u00b7 tls",
+      "Fallback with no retry \u00b7 openai \u00b7 redirect",
+      "Fallback with no retry \u00b7 openai \u00b7 offline",
+      "Fallback with no retry \u00b7 openai \u00b7 denied",
+      "Reject malformed discovery \u00b7 openai",
+      "Remove clears only selected key, model and route \u00b7 openai",
+      "Cancel model discovery without network \u00b7 anthropic",
+      "Discover first page through approved model endpoint \u00b7 anthropic",
+      "Select returned model \u00b7 anthropic",
+      "Declined interpretation takes local path \u00b7 anthropic",
+      "Per-request cost, destination, operation and validated output \u00b7 anthropic",
+      "Closing native consent dialog denies permission \u00b7 anthropic",
+      "Fallback with no retry \u00b7 anthropic \u00b7 wrong",
+      "Fallback with no retry \u00b7 anthropic \u00b7 tls",
+      "Fallback with no retry \u00b7 anthropic \u00b7 redirect",
+      "Fallback with no retry \u00b7 anthropic \u00b7 offline",
+      "Fallback with no retry \u00b7 anthropic \u00b7 denied",
+      "Reject malformed discovery \u00b7 anthropic",
+      "Remove clears only selected key, model and route \u00b7 anthropic",
+      "Remove clears credential and account receipt",
+      "Consent journal records decisions without keys or scientific content",
+      "Main UI displays 18 sealed fixtures with all test keys removed",
+      "Main window explains real sealed gate locally after all keys removed",
+      "Isolated Credential Manager namespace empty after cleanup"
+    ],
+    "passed": 51,
+    "network": "fake provider transport",
+    "fakeAccountChecks": 1,
+    "fakeProviderRequests": 16
+  },
+  "app_tests": 66,
+  "commands": [
+    {
+      "utc": "2026-12-07T06:32:56.7401099Z",
+      "action": "build",
+      "log": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\optional\\odds-observatory\\state\\final-build.log",
+      "exit": 0
+    },
+    {
+      "utc": "2026-12-07T06:33:12.4705539Z",
+      "action": "test",
+      "log": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\optional\\odds-observatory\\state\\final-test.log",
+      "exit": 0
+    },
+    {
+      "utc": "2026-12-07T06:33:32.9558863Z",
+      "action": "api-smoke",
+      "log": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\optional\\odds-observatory\\state\\final-api-smoke.log",
+      "exit": 0
+    },
+    {
+      "utc": "2026-12-07T06:34:38.7222745Z",
+      "action": "science-smoke",
+      "log": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\optional\\odds-observatory\\state\\final-science-smoke.log",
+      "exit": 0
+    },
+    {
+      "utc": "2026-12-07T06:34:44.8426162Z",
+      "action": "smoke",
+      "log": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\optional\\odds-observatory\\state\\final-smoke.log",
+      "exit": 0
+    },
+    {
+      "utc": "2026-12-07T06:34:45.8441930Z",
+      "action": "replay",
+      "log": "C:\\xampp\\DRAGONHYDRA-REGENESIS\\optional\\odds-observatory\\state\\final-replay.log",
+      "exit": 0
+    }
+  ],
+  "prior_regressions": [
+    {
+      "suite": "Observatory",
+      "summary": "Ran 72 tests in 0.063s",
+      "exit": 0,
+      "action": "test"
+    },
+    {
+      "suite": "Research",
+      "summary": "Ran 27 tests in 0.055s",
+      "exit": 0,
+      "action": "test"
+    },
+    {
+      "suite": "DynamicLab",
+      "summary": "Ran 16 tests in 0.206s",
+      "exit": 0,
+      "action": "test"
+    },
+    {
+      "suite": "Prospective",
+      "summary": "Ran 34 tests in 1.543s",
+      "exit": 0,
+      "action": "test"
+    },
+    {
+      "suite": "InstrumentCenter",
+      "summary": "Ran 36 tests in 1.771s",
+      "exit": 0,
+      "action": "test"
+    },
+    {
+      "suite": "Commander",
+      "summary": "Ran 72 tests in 2.695s",
+      "exit": 0,
+      "action": "test"
+    },
+    {
+      "suite": "ProviderCenter",
+      "summary": "Checks 56; failures 0",
+      "exit": 0,
+      "action": "test"
+    }
+  ],
+  "legacy_vault_checks": 4,
+  "forecast_replay": {
+    "seq": 20,
+    "head": "15028640d0a99ccf85d06c11c2710c7ccbab54407a2e83db8e62ac856c983ca5",
+    "forecasts": 18,
+    "model_records": 180,
+    "captures": 2,
+    "reconciliations": 0,
+    "pending_reconciliations": 0
+  },
+  "protected_validation": {
+    "prior_commit": "b4c8609612986cd2e05c1ead86ea32b33b0a642a",
+    "prior_git_blobs": 252,
+    "live_localai_source_hashes": 36,
+    "later_snapshot_hashes": 10,
+    "prior": {
+      "frozen_fusion_files": 92,
+      "protected": {
+        "pre_fusion_commit": "8e6f1d10f3f1d1cac9f5d6c8bbbbda919c58d96b",
+        "matched_git_blobs": 156,
+        "first_seal_sha256": "639490042e21e183b05f667868a119e5c32a80eff766a04df0451d174c6df9fc",
+        "sealed_database_expected": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+        "observed_database_sha256": "5d1203aa2ed3963e71e0260235bd851e27aca3784e6338523754f23e2bbc47e3",
+        "forecasts": 180,
+        "fixtures": 18,
+        "prior": {
+          "pre_pfo_commit": "6e1820411db154bbaf85642e40a504ee9aa40e02",
+          "original_tracked_files_matched": 127,
+          "j_private_files": 45,
+          "j_private_bytes": 434107,
+          "g_private_check": "17 isolated copies, 114572 bytes, matched the anchored capture manifest.",
+          "original_observatory": "e6ca9148c7e465990a36b3470ac28d9fd87ba9d7e9cb573ab5f8cd1e0395d790",
+          "bundesliga_observatory": "7abe37769efd2e32c311af84bbf93ac5eb3e280e16590456653b7fd471a652d4",
+          "bundesliga_sqlite": "173512feb6bec2f4dfbda011461f8427770109292f5d6a31d45813fe56558a0c",
+          "dynamic_lab_result": "e489b748e8f3f6a75fc7f2d6137aed316375c5a5c3480d9b303b20f099a5ab3f",
+          "provider_center_receipt": "dcf67a4b6e47a980eb2c2c922b71bca2fd9e9543ea0bde803e4b230d25ed0ac9"
+        }
+      }
+    },
+    "commander_files": 85
+  },
+  "legacy_ui": {
+    "abstain": "Abstain \u2013 insufficient agreement or high entropy.",
+    "cards": 14,
+    "fixtures": 18,
+    "heatCells": 36,
+    "leading": "1 \u2013 1   10.23%",
+    "models": 11,
+    "reliability": true,
+    "retained": 5,
+    "retainedText": "Outcome gate retained. No preregistered exact-score policy has retained a scoreline.",
+    "seed": "Receipt 570794302a7a81109de42e9c8f92560aee660d2f8c988c0c7f3f5b1e08106ced  \u00b7  Config afbd9fa8d29a37cce6b96483150c7b3ba78762edb9256b39df415a7f7e19be4b  \u00b7  MC draws 10000  \u00b7  seed 1619737631567228208",
+    "sparkline": true,
+    "sql": "\u25cf Ledger seal verified",
+    "viewport": [
+      1684,
+      1003
+    ],
+    "auditStatus": "\u25cf MCP receipt 22:40:00 UTC",
+    "sqlStatus": "Verified SQL publication 13b4fc6d1854 \u00b7 SQL Server \u00b7 integrated / contained reader \u00b7 Direct SQL"
+  },
+  "historical_ui": {
+    "cohort": [
+      "England",
+      "E0",
+      "2024/2025",
+      "250,817 unique matches across 27 countries and 38 competitions"
+    ],
+    "match_rows": 30,
+    "quote_sources": 18,
+    "heat_cells": 36,
+    "team_matches": 38,
+    "selectable_sources": 565,
+    "import": "Already imported \u00b7 250817 unique matches"
+  },
+  "production_launcher": {
+    "utc": "2026-12-07T06:36:02.9665620Z",
+    "pid": 8808,
+    "existing_window_reused": true,
+    "hwnd": 43128180,
+    "one_window": true,
+    "controls": [
+      "Settings",
+      "Scientific findings",
+      "Approved SHA-256"
+    ]
+  },
+  "sha256": {
+    "optional\\provider-center\\Catalog.cs": "b8ecc24adfe367e485a05b234a96681a221899c5a8d90d87dda8a8a709a05010",
+    "optional\\provider-center\\PROVENANCE.json": "2344d43e62ced993e49543c3920d01d9c86521fe80bb47748304504f68614bb1",
+    "optional\\provider-center\\FINAL-PUBLIC-LINKS.json": "c7577475aeb1a565511487dcd4347c78ea8e0fc465655a14a314583bccf866ff",
+    "optional\\odds-observatory\\SEALED.json": "ea223fa7a004a94924886e309f7ceb3fba700bfa379203e92e30b03c300dce72",
+    "optional\\odds-observatory\\state\\historical\\active.json": "044847969ad00c51638869f7d4c25536f51b7369d38273fbe037514a84b8cfbf",
+    "optional\\odds-observatory\\bin\\Release\\net10.0-windows\\DragonHydra.OddsObservatory.exe": "c4a2f6d09b04a772ec298e8068b8ab8021d1d1c7d821e8e91a980529f5777dc1",
+    "optional\\odds-observatory\\bin\\Release\\net10.0-windows\\DragonHydra.OddsObservatory.dll": "d125c06fe63d5864a695a6fda6a5edc689afdeb7a87c3ca2f1d1bcd24237a0f5",
+    "optional\\odds-observatory\\bin\\Release\\net10.0-windows\\ProviderBridge.dll": "f0761445e6827d877fa63dadb0fbb7d3884af5526bbd92a1fe3ae19c29506227",
+    "optional\\odds-observatory\\state\\integrated-workspace.png": "9c3299ba10cda081d8279d08bc100214fab6c952c8c79ce434f006eddccd8ebd",
+    "optional\\odds-observatory\\state\\api-settings.png": "f2999d4ff324a12ecdd7226bb479c49f9f5d632de595126fb50dca82ad3cee64",
+    "optional\\odds-observatory\\state\\production-workspace.png": "a3a9415b0a35505850d6f5736c41178e4cd809801bf9c6da7c251b647e02a06e",
+    "Launch-DragonHydra-Scientific-Workspace.cmd": "1c4c64b06e3c5c75c6a61a49f6c0a16db99b60b7dffbe8e9f3bdeb7de823fc27"
+  },
+  "limitations": [
+    "Only the model actually served on 127.0.0.1:18080 was exercised. The 4B model was not being served.",
+    "The Rust batch adapter reported skipped.",
+    "All authenticated external provider behavior was exercised with isolated vault entries and fake transports.",
+    "The database append was performed once with operator authorization. Its native Proceed branch was subsequently tested with an isolated writer; Cancel and production SQL read-back were tested live.",
+    "No promotion operation is available.",
+    "The native provider selector keeps discovered models and routing in memory for the session.",
+    "Exact-row mutation prohibitions were verified from database metadata and constrained application SQL. No attempted destructive test was made on either production table."
+  ],
+  "recovered_failures": [
+    "An early concurrent web-suite invocation found the UI smoke test's port 80 listener. All final port-owning tests ran serially.",
+    "The SQL Server driver returned non-UTF-8 values while fingerprinting sealed rows. The final before/after hashes use ordered, length-delimited native driver bytes.",
+    "Initial finding deserialization changed an empty JSON object into a list. The reader now preserves its type. Both original stored hashes and all fields were verified by read-back without another insert."
+  ]
+}
