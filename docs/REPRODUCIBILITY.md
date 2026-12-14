@@ -1,5 +1,7 @@
 # Reproduce the Observatory checkpoint
 
+For beta `v0.2.0-beta.1`, the release receipt identifies the exact tagged commit, test run, build artifacts and downloaded hashes. [Beta engineering receipt](verification/MARKET-002-RELEASE.md)
+
 For the portable CPU acceptance, run `.\MarketObservatory.ps1 verify` from the repository root. Add `--report-dir .tmp/verification` to retain the run as Markdown. The suite covers the original frozen experiments, prospective ledger, market edition and exploratory instruments using standard-library Python. The SQL-backed Windows checkpoint below has additional prerequisites. [Portable research guide](MARKET-RESEARCH.md) · [Observed portable run](verification/MARKET-001.md)
 
 The tested implementation is `779f9910d59b52e47bf44009e415f09767f1676d`. The engineering receipt was committed at `d3da376e5e59c0fd5c0bdc20ba1b4a4060c33224`. The repository landing-page commit was `93a5cf22e184dba459375c5dfb15b529612dd098`. Use a checkout containing this guide for the copied evidence. The following commands assume PowerShell on the configured Windows workstation.

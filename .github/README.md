@@ -17,7 +17,7 @@ $edition = .\MarketObservatory.ps1 demo --library .tmp/market-editions | Convert
 .\MarketObservatory.ps1 verify
 ```
 
-Import a personal CSV, JSON or SQLite export to repeat the workflow on your own data. The portable suite passed 193 tests and replayed all 180 sealed forecasts. [Import and calculation guide](../docs/MARKET-RESEARCH.md) · [Verification run](../docs/verification/MARKET-001.md)
+Import a personal CSV, JSON or SQLite export to repeat the workflow on your own data. The beta suite passed 200 tests and replayed all 180 sealed forecasts. [Import and calculation guide](../docs/MARKET-RESEARCH.md) · [Verification run](../docs/verification/MARKET-002.md) · [Release receipt and checksums](../docs/verification/MARKET-002-RELEASE.md)
 
 ## Eight intelligence layers
 
