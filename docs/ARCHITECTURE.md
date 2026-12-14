@@ -1,5 +1,13 @@
 # How a forecast reaches the Observatory
 
+## Portable market editions
+
+The Market Observatory is a Python standard-library reader and a PowerShell launcher. Its local import runs through source decoding, record validation, normalization, content hashing and atomic SQLite publication. Each immutable edition holds its exact source bytes and an indexed observation table. A reader opens the edition read-only and replays its source before querying. Earlier editions remain usable after corrections. The operator can keep the receipt independently.
+
+Market calculations select one coherent bookmaker snapshot per match, market and clock. A self-contained HTML report renders the Python results and their evidence. An optional exact fixture join reads the prospective ledger in one verified read transaction. Odds, scenarios and exploratory comparisons have no write path to issuance, outcomes or the SQL publication pointer. [Baseline assessment](MARKET-BASELINE.md) · [File contracts, clocks and entry points](MARKET-RESEARCH.md)
+
+## Sealed publication
+
 A forecast has three durable representations. The local SQLite ledger records what the laboratory issued and when. PostgreSQL 18 (`dragonhydra_odds`) and SQL Server 2022 (`DragonHydraOdds`) each hold the normalized edition served to the Observatory. All three preserve the original fixture receipt. [Issuance ledger](../research/pfo/ledger.py) · [SQL publication](../optional/odds-observatory/store.py)
 
 | Stage | Data and integrity check |

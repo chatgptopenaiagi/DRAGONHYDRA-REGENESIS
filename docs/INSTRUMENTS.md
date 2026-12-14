@@ -22,3 +22,18 @@ Status describes the recorded checkpoint on 7 December 2026. **Verified** identi
 | ComfyUI | **Planned.** A candidate for visualizing already-verified artifacts. No Observatory adapter, accepted workflow or verification receipt is recorded for this checkpoint. | |
 
 The laboratory also maintains a machine-readable [Instrument Center capability registry](../research/fusion/CAPABILITY-REGISTRY.json). Installation, successful invocation and agreement with an independent reference are distinct observations.
+
+## Market comparison instruments
+
+The baseline is `517e432`. The new `market-comparison/1` module calls the original `odds_market` and `score_model` CPU functions. Regression data is the pinned synthetic market day. The new instruments produce exploratory outputs. Original schema-1 receipts, prospective model configurations and issuance hashes retain their original definitions. [Market-day fixture](../research/markets/fixtures/market-day.csv) · [Calculation source](../research/markets/calculations.py)
+
+| Instrument | Inputs and convention |
+|---|---|
+| Implied probability | For an open decimal price d, implied mass is 1/d. |
+| Overround, proportional no-vig and fair price | For one complete open bookmaker snapshot, S = Σ(1/d). Overround is S − 1. The no-vig probability is (1/d)/S and its fair price is the reciprocal. |
+| Observed closing-line proxy | Same bookmaker, market and selection in distinct eligible snapshots. Earlier price divided by later price minus one. Both observation clocks and IDs accompany the result. |
+| Score-model scenarios | Supplied home and away scoring rates produce independent Poisson probabilities. A supplied ρ adds a Dixon–Coles comparison. Negative corrected cells and grid mass errors over 10⁻⁸ fail validation. |
+| Model edge and unit return | A probability difference is p(model) − p(no-vig). Net expected return at a decimal price is p(model) × d − 1. These depend on model assumptions. |
+| Sealed model comparison | Reads any of the ten originally issued H/D/A vectors under its evidence clock, exact identity and receipt. The source vector retains its sealed status. The comparison receives an exploratory label. |
+
+The original CPU catalogue also covers conditional and Bayesian probability, linear fitting, Wilson intervals, Elo, calibration, seeded Monte Carlo, entropy, sensitivity and proper scores. The broader catalogues document frozen model selection, risk–coverage, Gaussian experiments, exact algebra, optimization, descriptive statistics and independent engine probes with their respective baselines. [CPU reference instruments](../MATHEMATICAL-INSTRUMENTS.md) · [Dynamic Probability Lab](../research/dpal/REPORT.md) · [Fusion experiments](../research/fusion/MATHEMATICAL-INSTRUMENTS.md) · [Commander](../research/commander/README.md)

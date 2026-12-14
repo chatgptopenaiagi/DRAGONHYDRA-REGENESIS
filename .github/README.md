@@ -4,6 +4,19 @@ DragonHydra is a local-first scientific forecasting platform. Select a football 
 
 **Verified checkpoint · 7 December 2026.** On the configured workstation, 106 regression tests and seven native-window checks passed. All 32 combinations of Sportmonks data categories were checked. Replay recovered 180 sealed model records across 18 fixtures, with zero reconciled outcomes at the checkpoint. Forecast accuracy awaits those outcomes. [Verification report](../optional/odds-observatory/observed/SPORTMONKS-LIVERPOOL-VERIFICATION.md)
 
+## Explore bookmaker odds offline
+
+Run these commands from the repository root. The sample contains 27 synthetic observations across two fixtures and three bookmakers, including a suspension and a price first observed after kickoff. The HTML viewer displays bookmaker and model probabilities side by side. Expand a calculation to inspect its inputs and source hashes.
+
+```powershell
+$edition = .\MarketObservatory.ps1 demo --library .tmp/market-editions | ConvertFrom-Json
+.\MarketObservatory.ps1 explore $edition.path --output .tmp/market-overview.html
+.\MarketObservatory.ps1 compare $edition.path --match harbour-vale --rates 1.4 1.1 --rho -0.05
+.\MarketObservatory.ps1 verify
+```
+
+Import a personal CSV, JSON or SQLite export to repeat the workflow on your own data. The portable suite passed 193 tests and replayed all 180 sealed forecasts. [Import and calculation guide](../docs/MARKET-RESEARCH.md) · [Verification run](../docs/verification/MARKET-001.md)
+
 ## Eight intelligence layers
 
 | Layer | What it does in the current implementation |

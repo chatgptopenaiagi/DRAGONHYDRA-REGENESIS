@@ -1,0 +1,28 @@
+match_id,competition,home,away,kickoff_utc,bookmaker,market,selection,quoted_utc,observed_utc,availability,decimal_odds
+harbour-vale,Example League,Harbour,Vale,2026-03-14T16:00:00Z,North Book,ft_1x2,Home,2026-03-14T09:55:00Z,2026-03-14T10:00:00Z,open,2.40
+harbour-vale,Example League,Harbour,Vale,2026-03-14T16:00:00Z,North Book,ft_1x2,Draw,2026-03-14T09:55:00Z,2026-03-14T10:00:00Z,open,3.20
+harbour-vale,Example League,Harbour,Vale,2026-03-14T16:00:00Z,North Book,ft_1x2,Away,2026-03-14T09:55:00Z,2026-03-14T10:00:00Z,open,3.00
+harbour-vale,Example League,Harbour,Vale,2026-03-14T16:00:00Z,South Book,ft_1x2,Home,2026-03-14T09:57:00Z,2026-03-14T10:00:00Z,open,2.25
+harbour-vale,Example League,Harbour,Vale,2026-03-14T16:00:00Z,South Book,ft_1x2,Draw,2026-03-14T09:57:00Z,2026-03-14T10:00:00Z,open,3.40
+harbour-vale,Example League,Harbour,Vale,2026-03-14T16:00:00Z,South Book,ft_1x2,Away,2026-03-14T09:57:00Z,2026-03-14T10:00:00Z,open,3.10
+harbour-vale,Example League,Harbour,Vale,2026-03-14T16:00:00Z,North Book,ft_1x2,Home,2026-03-14T14:58:00Z,2026-03-14T15:00:00Z,open,2.00
+harbour-vale,Example League,Harbour,Vale,2026-03-14T16:00:00Z,North Book,ft_1x2,Draw,2026-03-14T14:58:00Z,2026-03-14T15:00:00Z,open,3.50
+harbour-vale,Example League,Harbour,Vale,2026-03-14T16:00:00Z,North Book,ft_1x2,Away,2026-03-14T14:58:00Z,2026-03-14T15:00:00Z,open,4.00
+harbour-vale,Example League,Harbour,Vale,2026-03-14T16:00:00Z,South Book,ft_1x2,Home,2026-03-14T14:59:00Z,2026-03-14T15:05:00Z,open,2.10
+harbour-vale,Example League,Harbour,Vale,2026-03-14T16:00:00Z,South Book,ft_1x2,Draw,2026-03-14T14:59:00Z,2026-03-14T15:05:00Z,suspended,3.30
+harbour-vale,Example League,Harbour,Vale,2026-03-14T16:00:00Z,South Book,ft_1x2,Away,2026-03-14T14:59:00Z,2026-03-14T15:05:00Z,unavailable,
+harbour-vale,Example League,Harbour,Vale,2026-03-14T16:00:00Z,East Book,ft_1x2,Home,,2026-03-14T15:10:00Z,open,2.05
+harbour-vale,Example League,Harbour,Vale,2026-03-14T16:00:00Z,East Book,ft_1x2,Away,,2026-03-14T15:10:00Z,open,3.90
+harbour-vale,Example League,Harbour,Vale,2026-03-14T16:00:00Z,North Book,ft_ou_2.5,Over,2026-03-14T14:58:00Z,2026-03-14T15:00:00Z,open,1.91
+harbour-vale,Example League,Harbour,Vale,2026-03-14T16:00:00Z,North Book,ft_ou_2.5,Under,2026-03-14T14:58:00Z,2026-03-14T15:00:00Z,open,1.95
+harbour-vale,Example League,Harbour,Vale,2026-03-14T16:00:00Z,North Book,ft_btts,Yes,2026-03-14T14:58:00Z,2026-03-14T15:00:00Z,open,1.83
+harbour-vale,Example League,Harbour,Vale,2026-03-14T16:00:00Z,North Book,ft_btts,No,2026-03-14T14:58:00Z,2026-03-14T15:00:00Z,open,2.05
+harbour-vale,Example League,Harbour,Vale,2026-03-14T16:00:00Z,North Book,ft_1x2,Home,2026-03-14T15:57:00Z,2026-03-14T16:01:00Z,open,1.90
+harbour-vale,Example League,Harbour,Vale,2026-03-14T16:00:00Z,North Book,ft_1x2,Draw,2026-03-14T15:57:00Z,2026-03-14T16:01:00Z,open,3.60
+harbour-vale,Example League,Harbour,Vale,2026-03-14T16:00:00Z,North Book,ft_1x2,Away,2026-03-14T15:57:00Z,2026-03-14T16:01:00Z,open,4.30
+east-west,Example Cup,East Borough,West Park,2026-03-14T18:00:00Z,North Book,ft_1x2,Home,2026-03-14T15:00:00Z,2026-03-14T15:10:00Z,open,2.60
+east-west,Example Cup,East Borough,West Park,2026-03-14T18:00:00Z,North Book,ft_1x2,Draw,2026-03-14T15:00:00Z,2026-03-14T15:10:00Z,open,3.10
+east-west,Example Cup,East Borough,West Park,2026-03-14T18:00:00Z,North Book,ft_1x2,Away,2026-03-14T15:00:00Z,2026-03-14T15:10:00Z,open,2.80
+east-west,Example Cup,East Borough,West Park,2026-03-14T18:00:00Z,South Book,ft_1x2,Home,2026-03-14T15:01:00Z,2026-03-14T15:10:00Z,open,2.55
+east-west,Example Cup,East Borough,West Park,2026-03-14T18:00:00Z,South Book,ft_1x2,Draw,2026-03-14T15:01:00Z,2026-03-14T15:10:00Z,open,3.25
+east-west,Example Cup,East Borough,West Park,2026-03-14T18:00:00Z,South Book,ft_1x2,Away,2026-03-14T15:01:00Z,2026-03-14T15:10:00Z,open,2.85
