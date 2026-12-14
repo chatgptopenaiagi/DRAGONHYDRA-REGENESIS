@@ -54,6 +54,19 @@ Each snapshot belongs to one match, bookmaker, market and observation instant. I
 
 ## Interpret a comparison
 
+The default instrument is `market-comparison/2`. Select `--instrument-version 1` to reproduce the first edition of the calculation and viewer. Both read the same immutable `market-observations/1` editions. The full prospective experiment keeps its original protocol and receipt hashes.
+
+```powershell
+.\MarketObservatory.ps1 compare --match harbour-vale --before 2026-03-14T15:00:00Z
+.\MarketObservatory.ps1 compare --match harbour-vale --as-of 2026-03-14T15:05:00Z --entry-at 2026-03-14T10:00:00Z
+```
+
+`--before` excludes observations recorded at the specified instant. `--as-of` includes them. At each bookmaker, version 2 compares its selected pre-kickoff snapshot to the immediately preceding recorded snapshot, or to the last snapshot at or before `--entry-at` when supplied. Each endpoint must contain an open price for the named selection. A suspension breaks that comparison. Open the movement table for both recorded times and the price, percentage and implied-probability changes.
+
+For North Book's Home price, 2.40 → 2.00 gives a signed change of −0.40, a magnitude of 0.40, a −16.67% price change and a +8.33 percentage-point change in implied mass. The earlier/later price ratio minus one is +20%. It describes two observations. The bookmaker's official closing price is unknown. Books can have different snapshot ages.
+
+The matrix marks every tied best open price. The receipt includes the highest-minus-lowest decimal price spread for selections with at least two open bookmaker observations. A complete book's overround gap is measured in percentage points from the lowest complete overround, whenever at least two books qualify. Suspended and missing selections can leave a book with individually comparable open prices. Its market-wide margin remains undefined.
+
 The default pre-kickoff clock selects the latest snapshot observed by the requested cutoff and strictly before kickoff. The raw `quotes` query includes later records when its own observation cutoff allows them. The explicit retrospective clock includes later archive observations. A closing-line proxy requires the pre-kickoff clock and two distinct observations.
 
 For Harbour–Vale, North Book's late prices are 2.00, 3.50 and 4.00. Their implied masses sum to 29/28. The overround is 1/28 and proportional margin removal gives Home 14/29, Draw 8/29 and Away 7/29. Home's no-vig fair decimal is 29/14. An earlier Home quote of 2.40 produces an observed-price proxy of 2.40/2.00 − 1 = +20%. The final pre-kickoff feed update and actual execution are unknown. East Book omits Draw and South Book suspends Draw. Both retain visible evidence and withhold the full-market calculation.

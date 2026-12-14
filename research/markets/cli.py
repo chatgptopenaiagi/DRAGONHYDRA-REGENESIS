@@ -9,9 +9,12 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-sys.path[:0] = [str(HERE), str(ROOT)]
+BUILD_FILE = HERE / "DISTRIBUTION.json"
+BUILD = json.loads(BUILD_FILE.read_bytes()) if BUILD_FILE.is_file() else None
+sys.path[:0] = [str(HERE)] if BUILD else [str(HERE), str(ROOT)]
 from evidence import KINDS, MARKETS, edition, import_file, replay, utc
 from calculations import compare, scenario, sealed_models
+import movement
 
 SAMPLE = HERE / "fixtures" / "market-day.csv"
 SAMPLE_SOURCE = "DragonHydra synthetic market day"
@@ -62,14 +65,19 @@ def comparisons(args, meta, rows, receipt):
     for fixture in matches:
         models, seal_status = list(scenarios), None
         if args.sealed_model:
-            cutoff = min(args.as_of or fixture["kickoff_utc"], fixture["kickoff_utc"])
-            sealed, reason = sealed_models(fixture, cutoff, events, args.sealed_model)
+            cutoff = min(args.before or args.as_of or fixture["kickoff_utc"], fixture["kickoff_utc"])
+            visible = [e for e in events if utc(e["at"]) < args.before] if args.before else events
+            sealed, reason = sealed_models(fixture, cutoff, visible, args.sealed_model)
             models.extend(sealed)
             seal_status = reason or "Matched issued forecast"
         match_rows = by_match[fixture["match_id"]]
         markets = [args.market] if args.market else sorted({r["market"] for r in match_rows})
-        boards = [compare(fixture, match_rows, market, args.as_of, args.entry_at,
-                          models if market == "ft_1x2" else (), args.clock) for market in markets]
+        if args.instrument_version == "1" and args.before:
+            raise ValueError("--before requires comparison version 2")
+        instrument = compare if args.instrument_version == "1" else movement.compare
+        opts = {"before": args.before} if args.instrument_version == "2" else {}
+        boards = [instrument(fixture, match_rows, market, args.as_of, args.entry_at,
+                             models if market == "ft_1x2" else (), args.clock, **opts) for market in markets]
         panels.append((fixture, boards, seal_status))
     if args.action == "explore":
         from viewer import render, save_report
@@ -83,9 +91,13 @@ def comparisons(args, meta, rows, receipt):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
+    if BUILD:
+        parser.add_argument("--version", action="version", version=f'{BUILD["tag"]} ({BUILD["commit"]})')
     sub = parser.add_subparsers(dest="action", required=True)
-    verify = sub.add_parser("verify", help="run the full portable offline suite")
-    verify.add_argument("--report-dir", type=Path, help="also save a dated Markdown report")
+    if not BUILD:
+        verify = sub.add_parser("verify", help="run the full portable offline suite")
+        verify.add_argument("--report-dir", type=Path, help="also save a dated Markdown report")
+    sub.add_parser("self-check", help="verify the bundled market fixture and comparison reference values")
     ingest = sub.add_parser("import", help="publish a verified immutable local edition")
     ingest.add_argument("input", type=Path)
     ingest.add_argument("--source", required=True)
@@ -110,17 +122,32 @@ def main(argv=None):
         comparison = queries[action]
         comparison.add_argument("--match", dest="match_id", required=action == "compare")
         comparison.add_argument("--market", choices=MARKETS, default="ft_1x2" if action == "compare" else None)
-        comparison.add_argument("--as-of", type=utc)
+        cutoffs = comparison.add_mutually_exclusive_group()
+        cutoffs.add_argument("--as-of", type=utc, help="include snapshots at this observation time")
+        cutoffs.add_argument("--before", type=utc, help="use only snapshots strictly before this observation time")
+        comparison.add_argument("--instrument-version", choices=("1", "2"), default="2")
         comparison.add_argument("--clock", choices=("pre-kickoff", "retrospective"), default="pre-kickoff")
         comparison.add_argument("--entry-at", type=utc)
         comparison.add_argument("--rates", nargs=2, type=float, metavar=("HOME", "AWAY"))
         comparison.add_argument("--rho", type=float)
-        comparison.add_argument("--sealed-model", choices=("static_poisson", "dynamic_poisson", "dynamic_dc",
-                                "elo", "davidson", "uniform", "ensemble", "frequency", "bayes_team", "monte_carlo"))
+        comparison.set_defaults(sealed_model=None)
+        if not BUILD:
+            comparison.add_argument("--sealed-model", choices=("static_poisson", "dynamic_poisson", "dynamic_dc",
+                                    "elo", "davidson", "uniform", "ensemble", "frequency", "bayes_team", "monte_carlo"))
     queries["explore"].add_argument("--output", type=Path, required=True)
     queries["explore"].add_argument("--team")
     queries["explore"].add_argument("--competition")
     args = parser.parse_args(argv)
+    if args.action == "self-check":
+        from math import isclose
+        data = main(["compare", "--match", "harbour-vale"])
+        board = data["comparison"]
+        north = next(b for b in board["bookmakers"] if b["bookmaker"] == "North Book")
+        home = north["selections"][0]
+        if (data["receipt"] != SAMPLE_RECEIPT or not isclose(home["movement"]["implied_change_pp"], 100/12)
+                or not isclose(home["no_vig"], 14/29) or board["cross_book"]["Home"]["best_decimal"] != "2.1"):
+            raise ValueError("synthetic market reference differs")
+        return dict(status="pass", instrument=movement.VERSION, receipt=data["receipt"], build=BUILD)
     if args.action == "verify":
         from verification import run
         return run(args.report_dir)
@@ -142,11 +169,23 @@ def main(argv=None):
     return output
 
 
-if __name__ == "__main__":
+def entrypoint():
     try:
+        if getattr(sys, "frozen", False) and len(sys.argv) == 1:
+            import tempfile
+            import webbrowser
+            path = Path(tempfile.mkdtemp(prefix="DragonHydra-Market-")) / "market-day.html"
+            main(["explore", "--output", str(path)])
+            print(f"Offline report: {path}")
+            webbrowser.open(path.as_uri())
+            return
         result = main()
         if isinstance(result, int):
             raise SystemExit(result)
         print(json.dumps(result, ensure_ascii=False, allow_nan=False, indent=2))
     except (ValueError, KeyError, OSError, OverflowError, csv.Error, sqlite3.Error) as exc:
         sys.exit(f"Market Observatory: {exc}")
+
+
+if __name__ == "__main__":
+    entrypoint()

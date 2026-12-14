@@ -105,7 +105,7 @@ def run(report_dir=None):
     from kernel import canonical, sha
     now = datetime.now(timezone.utc)
     sources = [ROOT / "MarketObservatory.ps1", *(HERE / name for name in (
-        "cli.py", "calculations.py", "evidence.py", "prospective.py", "test_markets.py",
+        "cli.py", "calculations.py", "movement.py", "evidence.py", "prospective.py", "test_markets.py",
         "verification.py", "viewer.py", "viewer.css", "viewer.js"))]
     implementation = sha(canonical({p.relative_to(ROOT).as_posix(): sha(p.read_bytes()) for p in sources}))
     lines = ["# DragonHydra offline verification", "",

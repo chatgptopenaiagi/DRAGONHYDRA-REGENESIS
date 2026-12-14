@@ -46,7 +46,7 @@ def meter(p):
     return f'<meter min="0" max="1" value="{p}">{pct(p)}</meter>'
 
 
-def book_cell(selection):
+def book_cell(selection, best=False):
     obs = selection["observation"]
     if obs is None:
         return "<td>Missing</td>"
@@ -54,17 +54,30 @@ def book_cell(selection):
         return f'<td>{h(obs["availability"].capitalize())}<small>Recorded price {h(obs["decimal_odds"] or "—")}</small></td>'
     prob = selection["no_vig"]
     sub = "Partial market" if prob is None else pct(prob) + " no-vig" + meter(prob)
-    return f'<td><b>{h(obs["decimal_odds"])}</b><small>{sub}</small></td>'
+    change = selection.get("movement")
+    trend = ""
+    if change:
+        trend = (f'<small>From {h(selection["earlier_observation"]["decimal_odds"])} · '
+                 f'{change["percent_change"]:+.2f}%</small>')
+    badge = '<small><strong>Best observed</strong></small>' if best else ""
+    return f'<td><b>{h(obs["decimal_odds"])}</b>{badge}<small>{sub}</small>{trend}</td>'
 
 
 def market_card(c):
     books, models = c["bookmakers"], c["models"]
     heading = f'<h3>{NAMES[c["market"]]}</h3>'
+    enhanced = "cross_book" in c
+    if enhanced:
+        heading += (f'<p><code>{h(c["instrument"])}</code> · Latest eligible snapshot per bookmaker. '
+                    'The bookmaker closing line is unverified.</p>')
     if not books and not models:
         return heading + "<p>No bookmaker snapshot was observable by this cutoff.</p>"
     header = ["<th>Selection</th>"]
     for book in books:
         info = "Incomplete" if book["overround"] is None else pct(book["overround"]) + " overround"
+        gap = book.get("overround_gap_pp")
+        if gap is not None:
+            info += f" · {gap:+.2f} pp vs lowest"
         observed = book["observed_utc"].replace(".000000Z", "Z")
         header.append(f'<th>{h(book["bookmaker"])}<small>{info}</small><small>{h(observed)}</small></th>')
     for model in models:
@@ -74,7 +87,8 @@ def market_card(c):
     rows = []
     for i, side in enumerate(MARKETS[c["market"]]):
         cells = [f'<th scope="row">{side}</th>']
-        cells.extend(book_cell(book["selections"][i]) for book in books)
+        winners = c["cross_book"][side]["bookmakers"] if enhanced else []
+        cells.extend(book_cell(book["selections"][i], book["bookmaker"] in winners) for book in books)
         for model in models:
             p = model["probabilities"][side]
             cells.append(f'<td class="model"><b>{pct(p)}</b>{meter(p)}</td>')
@@ -82,6 +96,30 @@ def market_card(c):
     table = ('<div class="scroll"><table><thead><tr>' + "".join(header) + "</tr></thead><tbody>" +
              "".join(rows) + "</tbody></table></div>")
     details = []
+    if enhanced:
+        movements = []
+        for book in books:
+            for item in book["selections"]:
+                change = item["movement"]
+                if change is None:
+                    continue
+                old, new = item["earlier_observation"], item["observation"]
+                cells = (h(book["bookmaker"]), item["selection"],
+                         h(old["decimal_odds"]) + "<small>" + h(old["observed_utc"]) + "</small>",
+                         h(new["decimal_odds"]) + "<small>" + h(new["observed_utc"]) + "</small>",
+                         f'{change["decimal_change"]:+.8f}'.rstrip("0").rstrip("."),
+                         f'{change["percent_change"]:+.2f}%', f'{change["implied_change_pp"]:+.2f} pp',
+                         pct(change["observed_price_ratio"]))
+                movements.append("<tr>" + "".join(f"<td>{v}</td>" for v in cells) + "</tr>")
+        table += ('<details><summary>Movement between recorded observations</summary>'
+                  f'<p>Earlier reference · {h(c["reference"])}. Both endpoints require an open quote.</p>')
+        if movements:
+            table += ('<div class="scroll"><table><tr><th>Bookmaker</th><th>Selection</th><th>Earlier</th>'
+                      '<th>Later</th><th>Price change</th><th>Change %</th><th>Implied change</th>'
+                      '<th>Earlier / later − 1</th></tr>' + "".join(movements) + "</table></div>")
+        else:
+            table += "<p>No eligible pair of open observations.</p>"
+        table += "</details>"
     for book in books:
         detail_rows = []
         for s in book["selections"]:
@@ -92,8 +130,9 @@ def market_card(c):
                 (s["selection"], pct(s["implied"]), "—" if fair is None else f"{fair:.4f}",
                  pct(s["clv_proxy"]), model_details or "—")) + "</tr>")
         details.append(f'<h4>{h(book["bookmaker"])}</h4><p>Observed {h(book["observed_utc"])}</p>'
-                       '<div class="scroll"><table><tr><th>Selection</th><th>Implied</th><th>Fair decimal</th>'
-                       '<th>Closing proxy</th><th>Model edge / unit return</th></tr>' +
+                       '<div class="scroll"><table><tr><th>Selection</th><th>Implied</th><th>Fair decimal</th>' +
+                       ('<th>Observed price ratio</th>' if enhanced else '<th>Closing proxy</th>') +
+                       '<th>Model edge / unit return</th></tr>' +
                        "".join(detail_rows) + "</table></div>")
     inputs = h(json.dumps(c, ensure_ascii=False, indent=2))
     return (heading + table + '<details><summary>Calculations and source records</summary>' + "".join(details) +

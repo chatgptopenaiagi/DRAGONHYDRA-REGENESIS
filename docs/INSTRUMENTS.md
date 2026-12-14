@@ -25,6 +25,8 @@ The laboratory also maintains a machine-readable [Instrument Center capability r
 
 ## Market comparison instruments
 
+Beta `v0.2.0-beta.1` adds `market-comparison/2` against baseline `7d859a8`. The output's `methods` registry records the version, formula and input fields for snapshot calculations, movement, cross-book comparisons and score-model scenarios. The edition receipt and observation hashes identify the source values. All ties, eligibility boundaries and missing-value conventions are exercised against the same pinned fixture. Version 1 remains selectable. [Movement and cross-book definitions](../research/markets/movement.py) · [Research guide](MARKET-RESEARCH.md)
+
 The baseline is `517e432`. The new `market-comparison/1` module calls the original `odds_market` and `score_model` CPU functions. Regression data is the pinned synthetic market day. The new instruments produce exploratory outputs. Original schema-1 receipts, prospective model configurations and issuance hashes retain their original definitions. [Market-day fixture](../research/markets/fixtures/market-day.csv) · [Calculation source](../research/markets/calculations.py)
 
 | Instrument | Inputs and convention |

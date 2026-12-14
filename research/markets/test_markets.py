@@ -249,3 +249,69 @@ class Explorer(unittest.TestCase):
         self.assertIn("&lt;script&gt;injected()&lt;/script&gt;", html)
         self.assertNotIn("<script>injected()", html)
         self.assertIn("&lt;b&gt;source&lt;/b&gt;", html)
+
+
+class MovementTests(unittest.TestCase):
+    def test_signed_changes_and_inverse_price_ratio(self):
+        north = by_book(fixture_board("--entry-at", EARLY))["North Book"]
+        home, draw, _ = north["selections"]
+        m = home["movement"]
+        self.assertAlmostEqual(m["decimal_change"], -.4)
+        self.assertAlmostEqual(m["absolute_change"], .4)
+        self.assertAlmostEqual(m["percent_change"], -100/6)
+        self.assertAlmostEqual(m["implied_change_pp"], 100/12)
+        self.assertAlmostEqual(m["observed_price_ratio"], .2)
+        self.assertGreater(draw["movement"]["decimal_change"], 0)
+        self.assertLess(draw["movement"]["implied_change_pp"], 0)
+        self.assertIsNone(fixture_board()["closing_line"]["decimal_odds"])
+
+    def test_previous_snapshot_and_unavailable_endpoints(self):
+        books = by_book(fixture_board())
+        self.assertEqual(books["North Book"]["selections"][0]["earlier_observation"]["source_row"], 1)
+        self.assertIsNone(books["East Book"]["selections"][0]["movement"])
+        self.assertIsNone(books["South Book"]["selections"][1]["movement"])
+        self.assertIsNone(by_book(fixture_board("--clock", "retrospective"))["North Book"]["selections"][0]["movement"])
+
+    def test_exclusive_cutoff_keeps_clocks_and_missing_books(self):
+        strict = fixture_board("--before", "2026-03-14T16:00:00+01:00")
+        inc = fixture_board("--as-of", "2026-03-14T15:00:00Z")
+        self.assertEqual(strict["cutoff_boundary"], "exclusive")
+        self.assertEqual(by_book(strict)["North Book"]["selections"][0]["observation"]["source_row"], 1)
+        self.assertEqual(by_book(inc)["North Book"]["selections"][0]["observation"]["source_row"], 7)
+        self.assertEqual(fixture_board("--before", EARLY)["bookmakers"], [])
+
+    def test_best_prices_across_partial_markets_and_spread(self):
+        cross = fixture_board()["cross_book"]
+        self.assertEqual(cross["Home"], dict(open_books=3, best_decimal="2.1",
+                         bookmakers=["South Book"], spread_decimal=.1))
+        self.assertEqual(cross["Draw"]["bookmakers"], ["North Book"])
+        self.assertIsNone(cross["Draw"]["spread_decimal"])
+        self.assertEqual(fixture_board("--before", EARLY)["cross_book"]["Away"]["bookmakers"], [])
+
+    def test_tied_best_and_no_fictitious_margin(self):
+        from movement import compare
+        meta, rows, receipt = json_edition([dict(SOURCE_ROWS[0], bookmaker=b) for b in ("Z", "A")])
+        board = compare(fixture_board()["fixture"], rows, "ft_1x2")
+        self.assertEqual(board["cross_book"]["Home"]["bookmakers"], ["A", "Z"])
+        self.assertEqual(board["cross_book"]["Home"]["spread_decimal"], 0)
+        self.assertIsNone(board["cross_book"]["Draw"]["best_decimal"])
+        self.assertTrue(all(b["overround_gap_pp"] is None for b in board["bookmakers"]))
+
+    def test_margin_comparison_denominators(self):
+        books = by_book(fixture_board("--as-of", EARLY))
+        gap = 100 * (1/16 - (1/2.25 + 1/3.4 + 1/3.1 - 1))
+        self.assertAlmostEqual(books["North Book"]["overround_gap_pp"], gap)
+        self.assertEqual(books["South Book"]["overround_gap_pp"], 0)
+        self.assertTrue(all(b["overround_gap_pp"] is None for b in fixture_board()["bookmakers"]))
+
+    def test_versioned_methods_and_v1_control(self):
+        board = fixture_board("--rates", "1.4", "1.1", "--rho", "-0.05")
+        for key in ("Poisson", "Dixon–Coles", "unit_return", "percent_change", "spread_decimal", "best_decimal"):
+            method = board["methods"][key]
+            self.assertEqual(method["version"], "market-comparison/2")
+            self.assertTrue(method["inputs"] and method["formula"])
+        with tempfile.TemporaryDirectory() as name:
+            path = Path(name) / "control.html"
+            main(["explore", "--output", str(path), *MATCH, "--instrument-version", "1", "--rates",
+                  "1.4", "1.1", "--rho", "-0.05", "--entry-at", EARLY])
+            self.assertEqual(sha(path.read_bytes()), "3069ff32fd2bcb9311729cd140ae781e8431af087ea2c9e8b6fd916eb2aee972")

@@ -6,6 +6,8 @@ DragonHydra is a local-first scientific forecasting platform. Select a football 
 
 ## Explore bookmaker odds offline
 
+The market beta adds recorded price movement, strict time cutoffs, tied best prices and comparisons of bookmaker margins. Distributions include a Windows x64 executable, a Python wheel and an offline Android report viewer. [Beta usage and build instructions](../docs/MARKET-BETA.md)
+
 Run these commands from the repository root. The sample contains 27 synthetic observations across two fixtures and three bookmakers, including a suspension and a price first observed after kickoff. The HTML viewer displays bookmaker and model probabilities side by side. Expand a calculation to inspect its inputs and source hashes.
 
 ```powershell
