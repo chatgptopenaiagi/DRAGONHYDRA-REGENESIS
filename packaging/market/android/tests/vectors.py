@@ -29,6 +29,11 @@ def build():
                 dict(changed[3], observed_utc="2026-03-14T15:00:00.000001Z", decimal_odds="1.00000001")]
     # Exact kickoff is always ineligible, including when requested cutoff is later.
     changed += [dict(changed[0], observed_utc=row["kickoff_utc"], decimal_odds="9.99")]
+    # Non-BMP versus full-width labels, near-equal prices, and a complete tied market.
+    for book in ("\U0001f4d6 Desk", "\uff21 Desk"):
+        changed.extend(dict(r, bookmaker=book, decimal_odds=price)
+                       for r, price in zip(source[:3], ("99999.99999998", "3.17", "1.03")))
+        changed.append(dict(changed[-3], observed_utc="2026-03-14T15:00:00Z", decimal_odds="99999.99999999"))
     numeric = json.loads(json.dumps(source))
     for r in numeric:
         r["decimal_odds"] = float(r["decimal_odds"]) if r["decimal_odds"] else None
