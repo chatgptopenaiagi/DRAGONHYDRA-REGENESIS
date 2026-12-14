@@ -1,0 +1,31 @@
+<resources>
+    <string name="app">Marktwerkstatt</string>
+    <string name="imp">Importieren</string>
+    <string name="exp">Exportieren</string>
+    <string name="compare">Vergleichen</string>
+    <string name="observations">Beobachtungen</string>
+    <string name="edition">Datensatz</string>
+    <string name="match">Spiel</string>
+    <string name="market">Markt</string>
+    <string name="selection">Auswahl</string>
+    <string name="cutoff">Beobachtungsgrenze</string>
+    <string name="latest">Letzte vor Anpfiff</string>
+    <string name="strict">Strikt vor der Grenze</string>
+    <string name="reports">Archivierte Berichte</string>
+    <string name="scenario">Exploratives Szenario bearbeiten</string>
+    <string name="save">Berechnung speichern</string>
+    <string name="history">Gespeicherte Berechnungen suchen</string>
+    <string name="larger">Größerer Berichtstext</string>
+    <string name="contrast">Hoher Kontrast</string>
+    <string name="next">Weiter</string>
+    <string name="back">Zurück</string>
+    <string name="apply">Anwenden</string>
+    <string name="fixture">Spieldaten</string>
+    <string name="attest">Ich bestätige, dass Quoten ohne Status offen waren</string>
+    <string name="exporttitle">Explorativen Vergleich exportieren</string>
+    <string name="loading">Lokaler Datensatz wird gelesen…</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="saved">Lokal gespeichert</string>
+    <string name="none">Keine gespeicherten Berechnungen</string>
+    <string name="search">Suchen</string>
+</resources>

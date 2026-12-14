@@ -1,0 +1,31 @@
+<resources>
+    <string name="app">Spațiu de cercetare</string>
+    <string name="imp">Importă</string>
+    <string name="exp">Exportă</string>
+    <string name="compare">Compară</string>
+    <string name="observations">Observații</string>
+    <string name="edition">Set de date</string>
+    <string name="match">Meci</string>
+    <string name="market">Piață</string>
+    <string name="selection">Selecție</string>
+    <string name="cutoff">Moment-limită al observației</string>
+    <string name="latest">Ultima înainte de start</string>
+    <string name="strict">Strict înainte de momentul-limită</string>
+    <string name="reports">Rapoarte arhivate</string>
+    <string name="scenario">Editează scenariul exploratoriu</string>
+    <string name="save">Salvează calculul</string>
+    <string name="history">Caută în calculele salvate</string>
+    <string name="larger">Text mărit în raport</string>
+    <string name="contrast">Contrast ridicat</string>
+    <string name="next">Înainte</string>
+    <string name="back">Înapoi</string>
+    <string name="apply">Aplică</string>
+    <string name="fixture">Datele meciului</string>
+    <string name="attest">Confirm că selecțiile cu cotă și fără stare erau deschise</string>
+    <string name="exporttitle">Exportă comparația exploratorie</string>
+    <string name="loading">Se citește setul de date local…</string>
+    <string name="cancel">Anulează</string>
+    <string name="saved">Salvat local</string>
+    <string name="none">Nu există calcule salvate</string>
+    <string name="search">Caută</string>
+</resources>

@@ -1,0 +1,31 @@
+<resources>
+    <string name="app">Market workspace</string>
+    <string name="imp">Import</string>
+    <string name="exp">Export</string>
+    <string name="compare">Compare</string>
+    <string name="observations">Observations</string>
+    <string name="edition">Dataset</string>
+    <string name="match">Match</string>
+    <string name="market">Market</string>
+    <string name="selection">Selection</string>
+    <string name="cutoff">Observation cutoff</string>
+    <string name="latest">Latest pre-kickoff</string>
+    <string name="strict">Strictly before cutoff</string>
+    <string name="reports">Frozen reports</string>
+    <string name="scenario">Edit exploratory scenario</string>
+    <string name="save">Save calculation</string>
+    <string name="history">Search saved calculations</string>
+    <string name="larger">Larger report text</string>
+    <string name="contrast">High contrast</string>
+    <string name="next">Next</string>
+    <string name="back">Previous</string>
+    <string name="apply">Apply</string>
+    <string name="fixture">Fixture context</string>
+    <string name="attest">I confirm that priced rows without status were open</string>
+    <string name="exporttitle">Export exploratory comparison</string>
+    <string name="loading">Reading local dataset…</string>
+    <string name="cancel">Cancel</string>
+    <string name="saved">Saved locally</string>
+    <string name="none">No saved calculations</string>
+    <string name="search">Search</string>
+</resources>
